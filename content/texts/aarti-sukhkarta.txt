@@ -7,12 +7,12 @@ line-ids: s1l
 refrain: every-verse
 credit: author samarth-ramdas
 lines: 15
-letters: 472
+letters: 469
 ---
 [dhrupad]
 जय देव जय देव, ¦जय मंगल मूर्ती ।
 Jai Dev Jai Dev, ¦Jai Mangal Murti |
-दर्शनमात्रे मनःकामना पूर्ती ।
+दर्शनमात्रे मनःकामना पुरती ।
 Darshan Maatre Manakaamna Purti |
 जय देव जय देव ॥ धृ. ॥
 Jai Dev Jai Dev || Dhr. ||

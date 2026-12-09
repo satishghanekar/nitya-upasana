@@ -7,11 +7,11 @@ line-ids: s3l
 refrain: every-verse
 credit: author narahari-sonar
 lines: 15
-letters: 502
+letters: 498
 ---
 [dhrupad]
-जय देवी जय देवी महिषासुरमर्दिनी ।
-Jai Devi Jai Devi Mahishasuramardini |
+जय देवी जय देवी महिषासुरमथिनी ।
+Jai Devi Jai Devi Mahishasuramathini |
 सुरवर ईश्वर वरदे तारक संजीवनी ।
 Survar Ishwara Varade Taraka Sanjivani |
 जय देवी जय देवी ॥ धृ. ॥
@@ -22,19 +22,19 @@ Jai Devi Jai Devi || Dhr. ||
 Durge Durghat Bhari Tujvin Sansari |
 अनाथनाथे अंबे करुणा विस्तारी ।
 Anathanathe Ambe Karuna Vistari |
-वारी वारी जन्ममरणाते वारी ।
-Vari Vari Janmamaranate Vari |
+वारी वारी जन्ममरणांते वारी ।
+Vari Vari Janmamaranante Vari |
 हारी पडलो आता संकट निवारी ॥
 Hari Padalo Ata Sankat Nivari ||
 
 [2]
-त्रिभुवन भुवनी पाहत तुज ऐसे नाही ।
+त्रिभुवन भुवनी पाहता तुज ऐसे नाही ।
 Tribhuvana Bhuvani Pahata Tuja Aise Nahi |
 चारी श्रमले परंतु न बोलवे काही ।
 Chari Shramale Parantu Na Bolve Kahi |
-साही विवाद करिता पडिलो प्रवाही ।
-Sahi Vivad Karita Padilo Pravahi |
-ते तूं भक्तांलागी पावसि लवलाही ॥
+साही विवाद करिता पडले प्रवाही ।
+Sahi Vivad Karita Padale Pravahi |
+ते तूं भक्तालागी पावसि लवलाही ॥
 Te Tu Bhaktalagi Pavasi Lavalahi ||
 
 [3]
@@ -42,7 +42,7 @@ Te Tu Bhaktalagi Pavasi Lavalahi ||
 Prasanna Vadane Prasanna Hosi Nijadasa |
 क्लेशांपासुनि सोडवी तोडी भवपाशा ।
 Kleshampasuni Sodavi Todi Bhavapasha |
-अंबे तुजवाचून कोण पुरवी आशा ।
-Ambe Tujvachun Kon Purvi Asha |
-नरहर तल्लीन झाला पद पंकज लेशा ॥
-Narahar Tallina Jhala Pada Pankaja Lesha ||
+अंबे तुजवाचून कोण पुरविल आशा ।
+Ambe Tujvachun Kon Puravil Asha |
+नरहरी तल्लीन झाला पद पंकज लेशा ॥
+Narahari Tallina Jhala Pada Pankaja Lesha ||

@@ -684,7 +684,7 @@ window.CONTENT = {
         "en": "Jai Dev Jai Dev, ​Jai Mangal Murti |"
        },
        {
-        "mr": "दर्शनमात्रे मनःकामना पूर्ती ।",
+        "mr": "दर्शनमात्रे मनःकामना पुरती ।",
         "en": "Darshan Maatre Manakaamna Purti |"
        },
        {
@@ -736,7 +736,7 @@ window.CONTENT = {
         {
          "l": "s1l6",
          "rf": true,
-         "mr": "दर्शनमात्रे मनःकामना पूर्ती ।",
+         "mr": "दर्शनमात्रे मनःकामना पुरती ।",
          "en": "Darshan Maatre Manakaamna Purti |"
         },
         {
@@ -789,7 +789,7 @@ window.CONTENT = {
         {
          "l": "s1l13",
          "rf": true,
-         "mr": "दर्शनमात्रे मनःकामना पूर्ती ।",
+         "mr": "दर्शनमात्रे मनःकामना पुरती ।",
          "en": "Darshan Maatre Manakaamna Purti |"
         },
         {
@@ -842,7 +842,7 @@ window.CONTENT = {
         {
          "l": "s1l20",
          "rf": true,
-         "mr": "दर्शनमात्रे मनःकामना पूर्ती ।",
+         "mr": "दर्शनमात्रे मनःकामना पुरती ।",
          "en": "Darshan Maatre Manakaamna Purti |"
         },
         {
@@ -1075,8 +1075,8 @@ window.CONTENT = {
       },
       "lines": [
        {
-        "mr": "जय देवी जय देवी महिषासुरमर्दिनी ।",
-        "en": "Jai Devi Jai Devi Mahishasuramardini |"
+        "mr": "जय देवी जय देवी महिषासुरमथिनी ।",
+        "en": "Jai Devi Jai Devi Mahishasuramathini |"
        },
        {
         "mr": "सुरवर ईश्वर वरदे तारक संजीवनी ।",
@@ -1103,8 +1103,8 @@ window.CONTENT = {
         },
         {
          "l": "s3l3",
-         "mr": "वारी वारी जन्ममरणाते वारी ।",
-         "en": "Vari Vari Janmamaranate Vari |"
+         "mr": "वारी वारी जन्ममरणांते वारी ।",
+         "en": "Vari Vari Janmamaranante Vari |"
         },
         {
          "l": "s3l4",
@@ -1125,8 +1125,8 @@ window.CONTENT = {
         {
          "l": "s3l5",
          "rf": true,
-         "mr": "जय देवी जय देवी महिषासुरमर्दिनी ।",
-         "en": "Jai Devi Jai Devi Mahishasuramardini |"
+         "mr": "जय देवी जय देवी महिषासुरमथिनी ।",
+         "en": "Jai Devi Jai Devi Mahishasuramathini |"
         },
         {
          "l": "s3l6",
@@ -1146,7 +1146,7 @@ window.CONTENT = {
        "lines": [
         {
          "l": "s3l8",
-         "mr": "त्रिभुवन भुवनी पाहत तुज ऐसे नाही ।",
+         "mr": "त्रिभुवन भुवनी पाहता तुज ऐसे नाही ।",
          "en": "Tribhuvana Bhuvani Pahata Tuja Aise Nahi |"
         },
         {
@@ -1156,12 +1156,12 @@ window.CONTENT = {
         },
         {
          "l": "s3l10",
-         "mr": "साही विवाद करिता पडिलो प्रवाही ।",
-         "en": "Sahi Vivad Karita Padilo Pravahi |"
+         "mr": "साही विवाद करिता पडले प्रवाही ।",
+         "en": "Sahi Vivad Karita Padale Pravahi |"
         },
         {
          "l": "s3l11",
-         "mr": "ते तूं भक्तांलागी पावसि लवलाही ॥",
+         "mr": "ते तूं भक्तालागी पावसि लवलाही ॥",
          "en": "Te Tu Bhaktalagi Pavasi Lavalahi ||"
         }
        ]
@@ -1178,8 +1178,8 @@ window.CONTENT = {
         {
          "l": "s3l12",
          "rf": true,
-         "mr": "जय देवी जय देवी महिषासुरमर्दिनी ।",
-         "en": "Jai Devi Jai Devi Mahishasuramardini |"
+         "mr": "जय देवी जय देवी महिषासुरमथिनी ।",
+         "en": "Jai Devi Jai Devi Mahishasuramathini |"
         },
         {
          "l": "s3l13",
@@ -1209,13 +1209,13 @@ window.CONTENT = {
         },
         {
          "l": "s3l17",
-         "mr": "अंबे तुजवाचून कोण पुरवी आशा ।",
-         "en": "Ambe Tujvachun Kon Purvi Asha |"
+         "mr": "अंबे तुजवाचून कोण पुरविल आशा ।",
+         "en": "Ambe Tujvachun Kon Puravil Asha |"
         },
         {
          "l": "s3l18",
-         "mr": "नरहर तल्लीन झाला पद पंकज लेशा ॥",
-         "en": "Narahar Tallina Jhala Pada Pankaja Lesha ||"
+         "mr": "नरहरी तल्लीन झाला पद पंकज लेशा ॥",
+         "en": "Narahari Tallina Jhala Pada Pankaja Lesha ||"
         }
        ]
       },
@@ -1231,8 +1231,8 @@ window.CONTENT = {
         {
          "l": "s3l19",
          "rf": true,
-         "mr": "जय देवी जय देवी महिषासुरमर्दिनी ।",
-         "en": "Jai Devi Jai Devi Mahishasuramardini |"
+         "mr": "जय देवी जय देवी महिषासुरमथिनी ।",
+         "en": "Jai Devi Jai Devi Mahishasuramathini |"
         },
         {
          "l": "s3l20",
@@ -1305,7 +1305,7 @@ window.CONTENT = {
         },
         {
          "l": "s4l4",
-         "mr": "तेथुनिया जल निर्मळ वाहे झुळझुळा ॥",
+         "mr": "तेथुनिया जळ निर्मळ वाहे झुळझुळा ॥",
          "en": "Tethuniya Jal Nirmal Vahe Jhulajhula ||"
         }
        ]
@@ -1704,7 +1704,7 @@ window.CONTENT = {
         },
         {
          "l": "s5l23",
-         "mr": "हारपले मन झाले उन्मन ।",
+         "mr": "हरपले मन झाले उन्मन ।",
          "en": "Harpale Man Jhale Unman |"
         },
         {
@@ -2066,13 +2066,13 @@ window.CONTENT = {
        "lines": [
         {
          "l": "s7l15",
-         "mr": "विठोबाचे राज आम्हां नित्य दिपवाळी ।",
-         "en": "Vithobache Raaj Aamha Nitya Dipavali |"
+         "mr": "विठोबाचे राज्य आम्हां नित्य दिपवाळी ।",
+         "en": "Vithobache Raajya Aamha Nitya Dipavali |"
         },
         {
          "l": "s7l16",
-         "mr": "विठोबाचे राज आम्हां नित्य दिपवाळी ।",
-         "en": "Vithobache Raaj Aamha Nitya Dipavali |"
+         "mr": "विठोबाचे राज्य आम्हां नित्य दिपवाळी ।",
+         "en": "Vithobache Raajya Aamha Nitya Dipavali |"
         },
         {
          "l": "s7l17",

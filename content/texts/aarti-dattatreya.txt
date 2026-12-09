@@ -7,7 +7,7 @@ line-ids: s5l
 refrain: every-verse
 credit: author eknath
 lines: 19
-letters: 604
+letters: 603
 ---
 [dhrupad]
 जय देव जय देव जय श्री गुरुदत्ता ।
@@ -50,7 +50,7 @@ Janmamaranacha Phera Chukavila ||
 [4]
 दत्त दत्त ऐसे लागले ध्यान ।
 Datta Datta Aise Lagale Dhyan |
-हारपले मन झाले उन्मन ।
+हरपले मन झाले उन्मन ।
 Harpale Man Jhale Unman |
 मी-तू पणाची झाली बोळवण ।
 Mi-Tu Panachi Jhali Bolvan |

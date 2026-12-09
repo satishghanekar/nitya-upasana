@@ -11799,13 +11799,13 @@ Sukhakartā Duḥkhahartā
 
 जय देव जय देव, ​जय मंगल मूर्ती ।
 
-दर्शनमात्रे मनःकामना पूर्ती ।
+दर्शनमात्रे मनःकामना पुरती ।
 
 जय देव जय देव ॥ धृ. ॥
 
 jaya deva jaya deva, jaya maṅgala mūrtī |
 
-darśanamātre manaḥkāmanā pūrtī |
+darśanamātre manaḥkāmanā puratī |
 
 jaya deva jaya deva || dhṛ. ||
 
@@ -11941,13 +11941,13 @@ gosāvīnandana niśidina guṇa gāve || 3 ||
 Devīcī Āratī
 ध्रुपद Refrain
 
-जय देवी जय देवी महिषासुरमर्दिनी ।
+जय देवी जय देवी महिषासुरमथिनी ।
 
 सुरवर ईश्वर वरदे तारक संजीवनी ।
 
 जय देवी जय देवी ॥ धृ. ॥
 
-jaya devī jaya devī mahiṣāsuramardinī |
+jaya devī jaya devī mahiṣāsuramathinī |
 
 suravara īśvara varade tāraka sañjīvanī |
 
@@ -11957,7 +11957,7 @@ jaya devī jaya devī || dhṛ. ||
 
 अनाथनाथे अंबे करुणा विस्तारी ।
 
-वारी वारी जन्ममरणाते वारी ।
+वारी वारी जन्ममरणांते वारी ।
 
 हारी पडलो आता संकट निवारी ॥ १ ॥
 
@@ -11965,27 +11965,27 @@ durge durghaṭa bhārī tujaviṇa saṃsārī |
 
 anāthanāthe ambe karuṇā vistārī |
 
-vārī vārī janmamaraṇāte vārī |
+vārī vārī janmamaraṇānte vārī |
 
 hārī paḍalo ātā saṅkaṭa nivārī || 1 ||
 
 ↻ ध्रुपदRefrain
 
-त्रिभुवन भुवनी पाहत तुज ऐसे नाही ।
+त्रिभुवन भुवनी पाहता तुज ऐसे नाही ।
 
 चारी श्रमले परंतु न बोलवे काही ।
 
-साही विवाद करिता पडिलो प्रवाही ।
+साही विवाद करिता पडले प्रवाही ।
 
-ते तूं भक्तांलागी पावसि लवलाही ॥ २ ॥
+ते तूं भक्तालागी पावसि लवलाही ॥ २ ॥
 
-tribhuvana bhuvanī pāhata tuja aise nāhī |
+tribhuvana bhuvanī pāhatā tuja aise nāhī |
 
 cārī śramale parantu na bolave kāhī |
 
-sāhī vivāda karitā paḍilo pravāhī |
+sāhī vivāda karitā paḍale pravāhī |
 
-te tūṃ bhaktāṃlāgī pāvasi lavalāhī || 2 ||
+te tūṃ bhaktālāgī pāvasi lavalāhī || 2 ||
 
 ↻ ध्रुपदRefrain
 
@@ -11993,17 +11993,17 @@ te tūṃ bhaktāṃlāgī pāvasi lavalāhī || 2 ||
 
 क्लेशांपासुनि सोडवी तोडी भवपाशा ।
 
-अंबे तुजवाचून कोण पुरवी आशा ।
+अंबे तुजवाचून कोण पुरविल आशा ।
 
-नरहर तल्लीन झाला पद पंकज लेशा ॥ ३ ॥
+नरहरी तल्लीन झाला पद पंकज लेशा ॥ ३ ॥
 
 prasanna vadane prasanna hosī nijadāsā |
 
 kleśāṃpāsuni soḍavī toḍī bhavapāśā |
 
-ambe tujavācūna koṇa puravī āśā |
+ambe tujavācūna koṇa puravila āśā |
 
-narahara tallīna jhālā pada paṅkaja leśā || 3 ||
+naraharī tallīna jhālā pada paṅkaja leśā || 3 ||
 
 ↻ ध्रुपदRefrain
 रचना : संत नरहरी सोनार ↗ (१३ वे शतक)
@@ -12031,7 +12031,7 @@ jaya deva jaya deva || dhṛ. ||
 
 लावण्य सुंदर मस्तकी बाळा ।
 
-तेथुनिया जल निर्मळ वाहे झुळझुळा ॥ १ ॥
+तेथुनिया जळ निर्मळ वाहे झुळझुळा ॥ १ ॥
 
 lavathavatī vikrāḷā brahmāṇḍī māḷā |
 
@@ -12039,7 +12039,7 @@ viṣe kaṇṭha kāḷā trinetrī jvāḷā |
 
 lāvaṇya sundara mastakī bāḷā |
 
-tethuniyā jala nirmaḷa vāhe jhuḷajhuḷā || 1 ||
+tethuniyā jaḷa nirmaḷa vāhe jhuḷajhuḷā || 1 ||
 
 ↻ ध्रुपदRefrain
 
@@ -12171,7 +12171,7 @@ janmamaraṇācā pherā cukavilā || 3 ||
 
 दत्त दत्त ऐसे लागले ध्यान ।
 
-हारपले मन झाले उन्मन ।
+हरपले मन झाले उन्मन ।
 
 मी-तू पणाची झाली बोळवण ।
 
@@ -12179,7 +12179,7 @@ janmamaraṇācā pherā cukavilā || 3 ||
 
 datta datta aise lāgale dhyāna |
 
-hārapale mana jhāle unmana |
+harapale mana jhāle unmana |
 
 mī-tū paṇācī jhālī boḷavaṇa |
 
@@ -12313,17 +12313,17 @@ ho mājhā kaivārī ālā || 3 ||
 
 ↻ ध्रुपदRefrain
 
-विठोबाचे राज आम्हां नित्य दिपवाळी ।
+विठोबाचे राज्य आम्हां नित्य दिपवाळी ।
 
-विठोबाचे राज आम्हां नित्य दिपवाळी ।
+विठोबाचे राज्य आम्हां नित्य दिपवाळी ।
 
 विष्णुदास नामा, ​विष्णुदास नामा जीवेभावे ओवाळी ।
 
 हो जीवेभावे ओवाळी ॥ ४ ॥
 
-viṭhobāce rāja āmhāṃ nitya dipavāḷī |
+viṭhobāce rājya āmhāṃ nitya dipavāḷī |
 
-viṭhobāce rāja āmhāṃ nitya dipavāḷī |
+viṭhobāce rājya āmhāṃ nitya dipavāḷī |
 
 viṣṇudāsa nāmā, viṣṇudāsa nāmā jīvebhāve ovāḷī |
 
@@ -18132,175 +18132,175 @@ gaṇapatī bāppā morayā, maṅgala mūrtī morayā
 
 gaṇapatī bāppā morayā, maṅgala mūrtī morayā ||
 
-सिद्धिविनायक मोरया, ​गिरजानंदन मोरया
+सिद्धिविनायक मोरया, ​गिरिजानंदन मोरया
 
-सिद्धिविनायक मोरया, ​गिरजानंदन मोरया
+सिद्धिविनायक मोरया, ​गिरिजानंदन मोरया
 
-सिद्धिविनायक मोरया, ​गिरजानंदन मोरया
-
-गणपती बाप्पा मोरया, ​मंगल मूर्ती मोरया
-
-गणपती बाप्पा मोरया, ​मंगल मूर्ती मोरया ॥
-
-siddhivināyaka morayā, girajānandana morayā
-
-siddhivināyaka morayā, girajānandana morayā
-
-siddhivināyaka morayā, girajānandana morayā
-
-gaṇapatī bāppā morayā, maṅgala mūrtī morayā
-
-gaṇapatī bāppā morayā, maṅgala mūrtī morayā ||
-
-एक दंत जय मोरया, ​गौरी सुत मोरया
-
-एक दंत जय मोरया, ​गौरी सुत मोरया
-
-एक दंत जय मोरया, ​गौरी सुत मोरया
-
-एक दंत जय मोरया, ​गौरी सुत मोरया
-
-जय लंबोदर मोरया, ​अग्र देव जय मोरया
-
-जय लंबोदर मोरया, ​अग्र देव जय मोरया
+सिद्धिविनायक मोरया, ​गिरिजानंदन मोरया
 
 गणपती बाप्पा मोरया, ​मंगल मूर्ती मोरया
 
 गणपती बाप्पा मोरया, ​मंगल मूर्ती मोरया ॥
 
-eka danta jaya morayā, gaurī suta morayā
+siddhivināyaka morayā, girijānandana morayā
 
-eka danta jaya morayā, gaurī suta morayā
+siddhivināyaka morayā, girijānandana morayā
 
-eka danta jaya morayā, gaurī suta morayā
-
-eka danta jaya morayā, gaurī suta morayā
-
-jaya lambodara morayā, agra deva jaya morayā
-
-jaya lambodara morayā, agra deva jaya morayā
+siddhivināyaka morayā, girijānandana morayā
 
 gaṇapatī bāppā morayā, maṅgala mūrtī morayā
 
 gaṇapatī bāppā morayā, maṅgala mūrtī morayā ||
 
-विघ्न विनाशक मोरया, ​जय धुमेश्वर मोरया
+एकदंत जय मोरया, ​गौरीसुत मोरया
 
-विघ्न विनाशक मोरया, ​जय धुमेश्वर मोरया
+एकदंत जय मोरया, ​गौरीसुत मोरया
 
-विघ्न विनाशक मोरया, ​जय धुमेश्वर मोरया
+एकदंत जय मोरया, ​गौरीसुत मोरया
 
-विघ्न विनाशक मोरया, ​जय धुमेश्वर मोरया
+एकदंत जय मोरया, ​गौरीसुत मोरया
 
-गजानना जय मोरया, ​विद्या वारिधी मोरया
+जय लंबोदर मोरया, ​अग्रदेव जय मोरया
 
-गजानना जय मोरया, ​विद्या वारिधी मोरया
+जय लंबोदर मोरया, ​अग्रदेव जय मोरया
 
 गणपती बाप्पा मोरया, ​मंगल मूर्ती मोरया
 
 गणपती बाप्पा मोरया, ​मंगल मूर्ती मोरया ॥
 
-vighna vināśaka morayā, jaya dhumeśvara morayā
+ekadanta jaya morayā, gaurīsuta morayā
 
-vighna vināśaka morayā, jaya dhumeśvara morayā
+ekadanta jaya morayā, gaurīsuta morayā
 
-vighna vināśaka morayā, jaya dhumeśvara morayā
+ekadanta jaya morayā, gaurīsuta morayā
 
-vighna vināśaka morayā, jaya dhumeśvara morayā
+ekadanta jaya morayā, gaurīsuta morayā
 
-gajānanā jaya morayā, vidyā vāridhī morayā
+jaya lambodara morayā, agradeva jaya morayā
 
-gajānanā jaya morayā, vidyā vāridhī morayā
+jaya lambodara morayā, agradeva jaya morayā
 
 gaṇapatī bāppā morayā, maṅgala mūrtī morayā
 
 gaṇapatī bāppā morayā, maṅgala mūrtī morayā ||
 
-सुख कर्ता जय मोरया, ​दुख हरता जय मोरया
+विघ्नविनाशक मोरया, ​जय धुमेश्वर मोरया
 
-सुख कर्ता जय मोरया, ​दुख हरता जय मोरया
+विघ्नविनाशक मोरया, ​जय धुमेश्वर मोरया
 
-सुख कर्ता जय मोरया, ​दुख हरता जय मोरया
+विघ्नविनाशक मोरया, ​जय धुमेश्वर मोरया
 
-सुख कर्ता जय मोरया, ​दुख हरता जय मोरया
+विघ्नविनाशक मोरया, ​जय धुमेश्वर मोरया
 
-कृपा सिंधु जय मोरया, ​बुद्धी विधाता मोरया
+गजानना जय मोरया, ​विद्यावारिधी मोरया
 
-कृपा सिंधु जय मोरया, ​बुद्धी विधाता मोरया
+गजानना जय मोरया, ​विद्यावारिधी मोरया
 
 गणपती बाप्पा मोरया, ​मंगल मूर्ती मोरया
 
 गणपती बाप्पा मोरया, ​मंगल मूर्ती मोरया ॥
 
-sukha kartā jaya morayā, dukha haratā jaya morayā
+vighnavināśaka morayā, jaya dhumeśvara morayā
 
-sukha kartā jaya morayā, dukha haratā jaya morayā
+vighnavināśaka morayā, jaya dhumeśvara morayā
 
-sukha kartā jaya morayā, dukha haratā jaya morayā
+vighnavināśaka morayā, jaya dhumeśvara morayā
 
-sukha kartā jaya morayā, dukha haratā jaya morayā
+vighnavināśaka morayā, jaya dhumeśvara morayā
 
-kṛpā sindhu jaya morayā, buddhī vidhātā morayā
+gajānanā jaya morayā, vidyāvāridhī morayā
 
-kṛpā sindhu jaya morayā, buddhī vidhātā morayā
+gajānanā jaya morayā, vidyāvāridhī morayā
 
 gaṇapatī bāppā morayā, maṅgala mūrtī morayā
 
 gaṇapatī bāppā morayā, maṅgala mūrtī morayā ||
 
-भवानी नंदन मोरया, ​जय शिव नंदन मोरया
+सुखकर्ता जय मोरया, ​दुःखहर्ता जय मोरया
 
-भवानी नंदन मोरया, ​जय शिव नंदन मोरया
+सुखकर्ता जय मोरया, ​दुःखहर्ता जय मोरया
 
-भवानी नंदन मोरया, ​जय शिव नंदन मोरया
+सुखकर्ता जय मोरया, ​दुःखहर्ता जय मोरया
 
-भवानी नंदन मोरया, ​जय शिव नंदन मोरया
+सुखकर्ता जय मोरया, ​दुःखहर्ता जय मोरया
 
-जय मोदक प्रिया मोरया, ​अष्टविनायक मोरया
+कृपासिंधु जय मोरया, ​बुद्धिविधाता मोरया
 
-जय मोदक प्रिया मोरया, ​अष्टविनायक मोरया
-
-गणपती बाप्पा मोरया, ​मंगल मूर्ती मोरया
-
-गणपती बाप्पा मोरया, ​मंगल मूर्ती मोरया
-
-सिद्धिविनायक मोरया, ​गिरजानंदन मोरया
-
-सिद्धिविनायक मोरया, ​गिरजानंदन मोरया
+कृपासिंधु जय मोरया, ​बुद्धिविधाता मोरया
 
 गणपती बाप्पा मोरया, ​मंगल मूर्ती मोरया
 
 गणपती बाप्पा मोरया, ​मंगल मूर्ती मोरया ॥
 
-bhavānī nandana morayā, jaya śiva nandana morayā
+sukhakartā jaya morayā, duḥkhahartā jaya morayā
 
-bhavānī nandana morayā, jaya śiva nandana morayā
+sukhakartā jaya morayā, duḥkhahartā jaya morayā
 
-bhavānī nandana morayā, jaya śiva nandana morayā
+sukhakartā jaya morayā, duḥkhahartā jaya morayā
 
-bhavānī nandana morayā, jaya śiva nandana morayā
+sukhakartā jaya morayā, duḥkhahartā jaya morayā
 
-jaya modaka priyā morayā, aṣṭavināyaka morayā
+kṛpāsindhu jaya morayā, buddhividhātā morayā
 
-jaya modaka priyā morayā, aṣṭavināyaka morayā
-
-gaṇapatī bāppā morayā, maṅgala mūrtī morayā
-
-gaṇapatī bāppā morayā, maṅgala mūrtī morayā
-
-siddhivināyaka morayā, girajānandana morayā
-
-siddhivināyaka morayā, girajānandana morayā
+kṛpāsindhu jaya morayā, buddhividhātā morayā
 
 gaṇapatī bāppā morayā, maṅgala mūrtī morayā
 
 gaṇapatī bāppā morayā, maṅgala mūrtī morayā ||
 
-पारंपरिक
+भवानीनंदन मोरया, ​जय शिवनंदन मोरया
+
+भवानीनंदन मोरया, ​जय शिवनंदन मोरया
+
+भवानीनंदन मोरया, ​जय शिवनंदन मोरया
+
+भवानीनंदन मोरया, ​जय शिवनंदन मोरया
+
+जय मोदकप्रिय मोरया, ​अष्टविनायक मोरया
+
+जय मोदकप्रिय मोरया, ​अष्टविनायक मोरया
+
+गणपती बाप्पा मोरया, ​मंगल मूर्ती मोरया
+
+गणपती बाप्पा मोरया, ​मंगल मूर्ती मोरया
+
+सिद्धिविनायक मोरया, ​गिरिजानंदन मोरया
+
+सिद्धिविनायक मोरया, ​गिरिजानंदन मोरया
+
+गणपती बाप्पा मोरया, ​मंगल मूर्ती मोरया
+
+गणपती बाप्पा मोरया, ​मंगल मूर्ती मोरया ॥
+
+bhavānīnandana morayā, jaya śivanandana morayā
+
+bhavānīnandana morayā, jaya śivanandana morayā
+
+bhavānīnandana morayā, jaya śivanandana morayā
+
+bhavānīnandana morayā, jaya śivanandana morayā
+
+jaya modakapriya morayā, aṣṭavināyaka morayā
+
+jaya modakapriya morayā, aṣṭavināyaka morayā
+
+gaṇapatī bāppā morayā, maṅgala mūrtī morayā
+
+gaṇapatī bāppā morayā, maṅgala mūrtī morayā
+
+siddhivināyaka morayā, girijānandana morayā
+
+siddhivināyaka morayā, girijānandana morayā
+
+gaṇapatī bāppā morayā, maṅgala mūrtī morayā
+
+gaṇapatī bāppā morayā, maṅgala mūrtī morayā ||
+
+जगजीत सिंह, श्री गणेश (२००५)
 
 ### bhajan-vande-ganapati
-2. वंदे गणपती विघ्नविनाशन
-Vande Gaṇapatī Vighnavināśana
+2. वंदे गणपति विघ्नविनाशन
+Vande Gaṇapati Vighnavināśana
 Singing
 Solo
 Group
@@ -18308,43 +18308,41 @@ My part
 Lead
 Chorus
 
-वंदे गणपती विघ्नविनाशन, ​हे लंबोदर गजानना
+वंदे गणपति विघ्नविनाशन, ​हे लंबोदर गजानना
 
-वंदे गणपती विघ्नविनाशन, ​हे लंबोदर गजानना
+वंदे गणपति विघ्नविनाशन, ​हे लंबोदर गजानना
 
-वंदे गणपती विघ्नविनाशन, ​हे लंबोदर गजानना
+वंदे गणपति विघ्नविनाशन, ​हे लंबोदर गजानना
 
-वंदे गणपती विघ्नविनाशन, ​हे लंबोदर गजानना ॥
+वंदे गणपति विघ्नविनाशन, ​हे लंबोदर गजानना ॥
 
-vande gaṇapatī vighnavināśana, he lambodara gajānanā
+vande gaṇapati vighnavināśana, he lambodara gajānanā
 
-vande gaṇapatī vighnavināśana, he lambodara gajānanā
+vande gaṇapati vighnavināśana, he lambodara gajānanā
 
-vande gaṇapatī vighnavināśana, he lambodara gajānanā
+vande gaṇapati vighnavināśana, he lambodara gajānanā
 
-vande gaṇapatī vighnavināśana, he lambodara gajānanā ||
-
-रिद्धि सिद्धि के दाता तुम हो
+vande gaṇapati vighnavināśana, he lambodara gajānanā ||
 
 रिद्धि सिद्धि के दाता तुम हो
 
-रिद्धि सिद्धि के दाता तुम हो, ​हे शशि शेखर नंदना
+रिद्धि सिद्धि के दाता तुम हो
 
-वंदे गणपती विघ्नविनाशन, ​हे लंबोदर गजानना
+रिद्धि सिद्धि के दाता तुम हो, ​हे शशिशेखर नंदना
 
-वंदे गणपती विघ्नविनाशन, ​हे लंबोदर गजानना ॥
+वंदे गणपति विघ्नविनाशन, ​हे लंबोदर गजानना
+
+वंदे गणपति विघ्नविनाशन, ​हे लंबोदर गजानना ॥
 
 riddhi siddhi ke dātā tuma ho
 
 riddhi siddhi ke dātā tuma ho
 
-riddhi siddhi ke dātā tuma ho, he śaśi śekhara nandanā
+riddhi siddhi ke dātā tuma ho, he śaśiśekhara nandanā
 
-vande gaṇapatī vighnavināśana, he lambodara gajānanā
+vande gaṇapati vighnavināśana, he lambodara gajānanā
 
-vande gaṇapatī vighnavināśana, he lambodara gajānanā ||
-
-जो ध्यावे वांछित फल पावे
+vande gaṇapati vighnavināśana, he lambodara gajānanā ||
 
 जो ध्यावे वांछित फल पावे
 
@@ -18352,19 +18350,21 @@ vande gaṇapatī vighnavināśana, he lambodara gajānanā ||
 
 जो ध्यावे वांछित फल पावे
 
-अग्र देव तुम्हे वंदना
+जो ध्यावे वांछित फल पावे
 
-अग्र देव तुम्हे वंदना
+अग्रदेव तुम्हें वंदना
 
-वंदे गणपती विघ्नविनाशन, ​हे लंबोदर गजानना
+अग्रदेव तुम्हें वंदना
 
-वंदे गणपती विघ्नविनाशन, ​हे लंबोदर गजानना
+वंदे गणपति विघ्नविनाशन, ​हे लंबोदर गजानना
 
-रिद्धि सिद्धि के दाता तुम हो, ​हे शशि शेखर नंदना
+वंदे गणपति विघ्नविनाशन, ​हे लंबोदर गजानना
 
-वंदे गणपती विघ्नविनाशन, ​हे लंबोदर गजानना
+रिद्धि सिद्धि के दाता तुम हो, ​हे शशिशेखर नंदना
 
-वंदे गणपती विघ्नविनाशन, ​हे लंबोदर गजानना ॥
+वंदे गणपति विघ्नविनाशन, ​हे लंबोदर गजानना
+
+वंदे गणपति विघ्नविनाशन, ​हे लंबोदर गजानना ॥
 
 jo dhyāve vāñchita phala pāve
 
@@ -18374,69 +18374,69 @@ jo dhyāve vāñchita phala pāve
 
 jo dhyāve vāñchita phala pāve
 
-agra deva tumhe vandanā
+agradeva tumheṃ vandanā
 
-agra deva tumhe vandanā
+agradeva tumheṃ vandanā
 
-vande gaṇapatī vighnavināśana, he lambodara gajānanā
+vande gaṇapati vighnavināśana, he lambodara gajānanā
 
-vande gaṇapatī vighnavināśana, he lambodara gajānanā
+vande gaṇapati vighnavināśana, he lambodara gajānanā
 
-riddhi siddhi ke dātā tuma ho, he śaśi śekhara nandanā
+riddhi siddhi ke dātā tuma ho, he śaśiśekhara nandanā
 
-vande gaṇapatī vighnavināśana, he lambodara gajānanā
+vande gaṇapati vighnavināśana, he lambodara gajānanā
 
-vande gaṇapatī vighnavināśana, he lambodara gajānanā ||
+vande gaṇapati vighnavināśana, he lambodara gajānanā ||
 
-काम क्रोध मद लोभ आदि हारो
+काम क्रोध मद लोभ आदि हरो
 
-काम क्रोध मद लोभ आदि हारो
+काम क्रोध मद लोभ आदि हरो
 
-काम क्रोध मद लोभ आदि हारो
+काम क्रोध मद लोभ आदि हरो
 
-काम क्रोध मद लोभ आदि हारो
+काम क्रोध मद लोभ आदि हरो
 
-निर विकार निर्मल मना
+निर्विकार निर्मल मना
 
-निर विकार निर्मल मना
+निर्विकार निर्मल मना
 
-वंदे गणपती विघ्नविनाशन, ​हे लंबोदर गजानना
+वंदे गणपति विघ्नविनाशन, ​हे लंबोदर गजानना
 
-वंदे गणपती विघ्नविनाशन, ​हे लंबोदर गजानना
+वंदे गणपति विघ्नविनाशन, ​हे लंबोदर गजानना
 
-रिद्धि सिद्धि के दाता तुम हो, ​हे शशि शेखर नंदना
+रिद्धि सिद्धि के दाता तुम हो, ​हे शशिशेखर नंदना
 
-वंदे गणपती विघ्नविनाशन, ​हे लंबोदर गजानना
+वंदे गणपति विघ्नविनाशन, ​हे लंबोदर गजानना
 
-वंदे गणपती विघ्नविनाशन, ​हे लंबोदर गजानना
+वंदे गणपति विघ्नविनाशन, ​हे लंबोदर गजानना
 
-वंदे गणपती विघ्नविनाशन, ​हे लंबोदर गजानना ॥
+वंदे गणपति विघ्नविनाशन, ​हे लंबोदर गजानना ॥
 
-kāma krodha mada lobha ādi hāro
+kāma krodha mada lobha ādi haro
 
-kāma krodha mada lobha ādi hāro
+kāma krodha mada lobha ādi haro
 
-kāma krodha mada lobha ādi hāro
+kāma krodha mada lobha ādi haro
 
-kāma krodha mada lobha ādi hāro
+kāma krodha mada lobha ādi haro
 
-nira vikāra nirmala manā
+nirvikāra nirmala manā
 
-nira vikāra nirmala manā
+nirvikāra nirmala manā
 
-vande gaṇapatī vighnavināśana, he lambodara gajānanā
+vande gaṇapati vighnavināśana, he lambodara gajānanā
 
-vande gaṇapatī vighnavināśana, he lambodara gajānanā
+vande gaṇapati vighnavināśana, he lambodara gajānanā
 
-riddhi siddhi ke dātā tuma ho, he śaśi śekhara nandanā
+riddhi siddhi ke dātā tuma ho, he śaśiśekhara nandanā
 
-vande gaṇapatī vighnavināśana, he lambodara gajānanā
+vande gaṇapati vighnavināśana, he lambodara gajānanā
 
-vande gaṇapatī vighnavināśana, he lambodara gajānanā
+vande gaṇapati vighnavināśana, he lambodara gajānanā
 
-vande gaṇapatī vighnavināśana, he lambodara gajānanā ||
+vande gaṇapati vighnavināśana, he lambodara gajānanā ||
 
-पारंपरिक
+जगजीत सिंह, श्री गणेश (२००५)
 
 ### bhajan-gaiye-ganapati-jagvandan
 3. गाइये गणपति जगवंदन
@@ -18480,13 +18480,13 @@ gāiye gaṇapati jagavandana ||
 
 gāiye gaṇapati jagavandana ||
 
-सिद्धि सदन गज वदन विनायक
+सिद्धि सदन गजवदन विनायक
 
-सिद्धि सदन गज वदन विनायक
+सिद्धि सदन गजवदन विनायक
 
-सिद्धि सदन गज वदन विनायक
+सिद्धि सदन गजवदन विनायक
 
-सिद्धि सदन गज वदन विनायक
+सिद्धि सदन गजवदन विनायक
 
 कृपा सिंधु सुंदर सब लायक
 
@@ -18498,13 +18498,13 @@ gāiye gaṇapati jagavandana ||
 
 शंकर सुवन भवानी नंदन, ​गाइये गणपति जगवंदन ॥
 
-siddhi sadana gaja vadana vināyaka
+siddhi sadana gajavadana vināyaka
 
-siddhi sadana gaja vadana vināyaka
+siddhi sadana gajavadana vināyaka
 
-siddhi sadana gaja vadana vināyaka
+siddhi sadana gajavadana vināyaka
 
-siddhi sadana gaja vadana vināyaka
+siddhi sadana gajavadana vināyaka
 
 kṛpā sindhu sundara saba lāyaka
 
@@ -18560,9 +18560,9 @@ gāiye gaṇapati jagavandana
 
 मांगत तुलसीदास कर जोरे
 
-बसहु राम सिय मानस मोरे
+बसहिं रामसिय मानस मोरे
 
-बसहु राम सिय मानस मोरे
+बसहिं रामसिय मानस मोरे
 
 शंकर सुवन भवानी नंदन, ​गाइये गणपति जगवंदन
 
@@ -18582,9 +18582,9 @@ māṅgata tulasīdāsa kara jore
 
 māṅgata tulasīdāsa kara jore
 
-basahu rāma siya mānasa more
+basahiṃ rāmasiya mānasa more
 
-basahu rāma siya mānasa more
+basahiṃ rāmasiya mānasa more
 
 śaṅkara suvana bhavānī nandana, gāiye gaṇapati jagavandana
 

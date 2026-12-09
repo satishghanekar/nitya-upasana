@@ -8,10 +8,12 @@ const T = readTiming(C.timing);
 
 describe("a text's length, as it is chanted", () => {
   // the letters chanted in SG's recordings of whole texts (shravan-model's alignments, 2026-11-15): the site's count
-  // must be the same, the dhrupad after every verse included, before the first only where the file says so
+  // must be the same, the dhrupad after every verse included, before the first only where the file says so; less the
+  // letters of the words corrected against two published collections (2026-12-08): Sukhkarta's पुरती for पूर्ती in
+  // each dhrupad (3), the Devi Aarti's महिषासुरमथिनी, पाहता, पडले, भक्तालागी, पुरविल, नरहरी, जन्ममरणांते (4)
   test.each([
-    ["aarti-sukhkarta", 472],
-    ["aarti-devi", 502],
+    ["aarti-sukhkarta", 469],
+    ["aarti-devi", 498],
     ["aarti-jayadeva-jayadeva-samartha", 542],
     ["aarti-ghalin-lotangan", 529],
     ["ashtak-thursday", 945],

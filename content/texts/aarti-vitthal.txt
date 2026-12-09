@@ -9,7 +9,7 @@ refrain: every-verse
 refrain-before-first: yes
 credit: author vishnudas-nama, also namdev
 lines: 16
-letters: 592
+letters: 596
 ---
 [dhrupad]
 येई ओ विठ्ठले माझी माऊली ये ।¦ // येई ओ विठ्ठले माझी माऊली ये ॥ धृ. ॥
@@ -46,10 +46,10 @@ Garudavari Baisoni, ¦Garudavari Baisoni Majha Kaivari Aala |
 Ho Majha Kaivari Aala ||
 
 [4]
-विठोबाचे राज आम्हां नित्य दिपवाळी ।
-Vithobache Raaj Aamha Nitya Dipavali |
-विठोबाचे राज आम्हां नित्य दिपवाळी ।
-Vithobache Raaj Aamha Nitya Dipavali |
+विठोबाचे राज्य आम्हां नित्य दिपवाळी ।
+Vithobache Raajya Aamha Nitya Dipavali |
+विठोबाचे राज्य आम्हां नित्य दिपवाळी ।
+Vithobache Raajya Aamha Nitya Dipavali |
 विष्णुदास नामा, ¦विष्णुदास नामा जीवेभावे ओवाळी ।
 Vishnudas Naama, ¦Vishnudas Naama Jivebhave Owaali |
 हो जीवेभावे ओवाळी ॥

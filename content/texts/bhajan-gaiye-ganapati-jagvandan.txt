@@ -6,7 +6,7 @@ stanza-numbers: as-written
 credit: author tulsidas
 recording: [Jagjit Singh](https://www.youtube.com/watch?v=aASYnk-eaXI&t=15)
 lines: 37
-letters: 786
+letters: 788
 ---
 [1]
 [lead]
@@ -38,17 +38,17 @@ Gaiye Ganapati Jagavandan ||
 
 [3]
 [lead]
-सिद्धि सदन गज वदन विनायक
-Siddhi Sadan Gaj Vadan Vinayak
+सिद्धि सदन गजवदन विनायक
+Siddhi Sadan Gajvadan Vinayak
 [chorus]
-सिद्धि सदन गज वदन विनायक
-Siddhi Sadan Gaj Vadan Vinayak
+सिद्धि सदन गजवदन विनायक
+Siddhi Sadan Gajvadan Vinayak
 [lead]
-सिद्धि सदन गज वदन विनायक
-Siddhi Sadan Gaj Vadan Vinayak
+सिद्धि सदन गजवदन विनायक
+Siddhi Sadan Gajvadan Vinayak
 [chorus]
-सिद्धि सदन गज वदन विनायक
-Siddhi Sadan Gaj Vadan Vinayak
+सिद्धि सदन गजवदन विनायक
+Siddhi Sadan Gajvadan Vinayak
 [lead]
 कृपा सिंधु सुंदर सब लायक
 Krupa Sindhu Sundar Sab Layak
@@ -107,11 +107,11 @@ Mangat Tulasidas Kar Jore
 मांगत तुलसीदास कर जोरे
 Mangat Tulasidas Kar Jore
 [lead]
-बसहु राम सिय मानस मोरे
-Basahu Ram Siy Manas More
+बसहिं रामसिय मानस मोरे
+Basahin Ramsiy Manas More
 [chorus]
-बसहु राम सिय मानस मोरे
-Basahu Ram Siy Manas More
+बसहिं रामसिय मानस मोरे
+Basahin Ramsiy Manas More
 [lead]
 शंकर सुवन भवानी नंदन, ¦गाइये गणपति जगवंदन
 Shankar Suvan Bhavani Nandan, ¦Gaiye Ganapati Jagavandan
