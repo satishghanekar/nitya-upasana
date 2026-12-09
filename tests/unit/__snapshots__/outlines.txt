@@ -206,6 +206,7 @@ stotra-vandu-guruchya-charanaravinda: none
 stotra-martand-bavani: none
 stotra-sadguru-vandana: none
 stotra-ganesha-pancharatnam: none
+stotra-vighneshvara-ashtottara-shatanamavali: none
 ashtak-sadguru-padukashtak: none
 ashtak-ananyata-maj-ghado: none
 ashtak-anudin-anutapen: none

@@ -38,7 +38,7 @@ test("group by default: the switch, a chorus line stepped in with its rule, toge
   // the English lines carry no second label
   expect(await style(line(page, "lead", 0, "en"), "content", "::before")).toBe("none");
   // only the words of the text are in the line (search, Follow, copying and print read them)
-  await expect(line(page, "lead")).toHaveText("वंदे गणपती विघ्नविनाशन, ​हे लंबोदर गजानना");
+  await expect(line(page, "lead")).toHaveText("वंदे गणपति विघ्नविनाशन, ​हे लंबोदर गजानना");
 });
 
 test("my part: its lines with a dot and named so, the other part's muted; tapped again, no part @chromium-only", async ({ page }) => {

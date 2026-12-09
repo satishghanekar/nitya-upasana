@@ -195,6 +195,7 @@ var SITE_PARTS = (function () {
     "texts/stotra-martand-bavani.txt",
     "texts/stotra-sadguru-vandana.txt",
     "texts/stotra-ganesha-pancharatnam.txt",
+    "texts/stotra-vighneshvara-ashtottara-shatanamavali.txt",
     "texts/ashtak-sadguru-padukashtak.txt",
     "texts/ashtak-ananyata-maj-ghado.txt",
     "texts/ashtak-anudin-anutapen.txt",

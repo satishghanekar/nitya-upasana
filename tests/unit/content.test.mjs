@@ -326,6 +326,22 @@ describe("content checks", () => {
     // the arati sung with its refrain after every verse, as the other aartis
     expect(parseText(files["aarti-jai-shiv-omkara"], "x").refrain).toBe("every-verse");
   });
+  // Shri Vighneshvara Ashtottara Shatanamavali (Satish, 2026-12-08), as sanskritdocuments.org prints it: 111 names, two
+  // of them twice (Dvijapriyaya, Shantaya), two to a line to save space, numbered every ten and at the end, after the
+  // Ganesha Pancharatnam
+  test("the Vighneshvara Ashtottara: its 111 names, two to a line, numbered every ten, after the Ganesha Pancharatnam", () => {
+    const id = "stotra-vighneshvara-ashtottara-shatanamavali";
+    const lines = parseText(files[id], "x").blocks.flatMap((b) => b.lines.map((l) => l.orig));
+    expect(lines).toHaveLength(56);
+    const names = lines.flatMap((l) => l.split(/(?<=[।॥])\s+(?=ॐ)/));
+    expect(names).toHaveLength(111);
+    expect(names.every((l) => l.startsWith("ॐ ") && /नमः/.test(l))).toBe(true);
+    expect(new Set(names.map((l) => l.replace(/[।॥०-९ ]/g, ""))).size).toBe(109);
+    expect(lines[0]).toBe("ॐ विनायकाय नमः । ॐ विघ्नराजाय नमः ।");
+    expect(lines[4]).toBe("ॐ अध्यक्षाय नमः । ॐ द्विजप्रियाय नमः ॥ १० ॥");
+    expect(names[110]).toBe("ॐ सर्वसिद्धिप्रदायकाय नमः ॥ १११ ॥");
+    expect(IDS.indexOf(id)).toBe(IDS.indexOf("stotra-ganesha-pancharatnam") + 1);
+  });
   test("categories: Vedic Chant, Aarti, Stotra, Ashtak, Bhajan", () => {
     expect(LIBRARY.categories.map((c) => c.id)).toEqual(["vedic-chant", "aarti", "stotra", "ashtak", "bhajan"]);
   });

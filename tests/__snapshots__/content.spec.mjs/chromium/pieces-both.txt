@@ -11799,7 +11799,7 @@ Sukhkarta Dukhharta
 
 जय देव जय देव, ​जय मंगल मूर्ती ।
 
-दर्शनमात्रे मनःकामना पूर्ती ।
+दर्शनमात्रे मनःकामना पुरती ।
 
 जय देव जय देव ॥ धृ. ॥
 
@@ -11941,13 +11941,13 @@ Gosavinandan Nishidin Gun Gave || 3 ||
 Devi Aarti
 ध्रुपद Refrain
 
-जय देवी जय देवी महिषासुरमर्दिनी ।
+जय देवी जय देवी महिषासुरमथिनी ।
 
 सुरवर ईश्वर वरदे तारक संजीवनी ।
 
 जय देवी जय देवी ॥ धृ. ॥
 
-Jai Devi Jai Devi Mahishasuramardini |
+Jai Devi Jai Devi Mahishasuramathini |
 
 Survar Ishwara Varade Taraka Sanjivani |
 
@@ -11957,7 +11957,7 @@ Jai Devi Jai Devi || Dhr. ||
 
 अनाथनाथे अंबे करुणा विस्तारी ।
 
-वारी वारी जन्ममरणाते वारी ।
+वारी वारी जन्ममरणांते वारी ।
 
 हारी पडलो आता संकट निवारी ॥ १ ॥
 
@@ -11965,25 +11965,25 @@ Durge Durghat Bhari Tujvin Sansari |
 
 Anathanathe Ambe Karuna Vistari |
 
-Vari Vari Janmamaranate Vari |
+Vari Vari Janmamaranante Vari |
 
 Hari Padalo Ata Sankat Nivari || 1 ||
 
 ↻ ध्रुपदRefrain
 
-त्रिभुवन भुवनी पाहत तुज ऐसे नाही ।
+त्रिभुवन भुवनी पाहता तुज ऐसे नाही ।
 
 चारी श्रमले परंतु न बोलवे काही ।
 
-साही विवाद करिता पडिलो प्रवाही ।
+साही विवाद करिता पडले प्रवाही ।
 
-ते तूं भक्तांलागी पावसि लवलाही ॥ २ ॥
+ते तूं भक्तालागी पावसि लवलाही ॥ २ ॥
 
 Tribhuvana Bhuvani Pahata Tuja Aise Nahi |
 
 Chari Shramale Parantu Na Bolve Kahi |
 
-Sahi Vivad Karita Padilo Pravahi |
+Sahi Vivad Karita Padale Pravahi |
 
 Te Tu Bhaktalagi Pavasi Lavalahi || 2 ||
 
@@ -11993,17 +11993,17 @@ Te Tu Bhaktalagi Pavasi Lavalahi || 2 ||
 
 क्लेशांपासुनि सोडवी तोडी भवपाशा ।
 
-अंबे तुजवाचून कोण पुरवी आशा ।
+अंबे तुजवाचून कोण पुरविल आशा ।
 
-नरहर तल्लीन झाला पद पंकज लेशा ॥ ३ ॥
+नरहरी तल्लीन झाला पद पंकज लेशा ॥ ३ ॥
 
 Prasanna Vadane Prasanna Hosi Nijadasa |
 
 Kleshampasuni Sodavi Todi Bhavapasha |
 
-Ambe Tujvachun Kon Purvi Asha |
+Ambe Tujvachun Kon Puravil Asha |
 
-Narahar Tallina Jhala Pada Pankaja Lesha || 3 ||
+Narahari Tallina Jhala Pada Pankaja Lesha || 3 ||
 
 ↻ ध्रुपदRefrain
 रचना : संत नरहरी सोनार ↗ (१३ वे शतक)
@@ -12031,7 +12031,7 @@ Jai Dev Jai Dev || Dhr. ||
 
 लावण्य सुंदर मस्तकी बाळा ।
 
-तेथुनिया जल निर्मळ वाहे झुळझुळा ॥ १ ॥
+तेथुनिया जळ निर्मळ वाहे झुळझुळा ॥ १ ॥
 
 Lavathavati Vikrala Brahmandi Mala |
 
@@ -12171,7 +12171,7 @@ Janmamaranacha Phera Chukavila || 3 ||
 
 दत्त दत्त ऐसे लागले ध्यान ।
 
-हारपले मन झाले उन्मन ।
+हरपले मन झाले उन्मन ।
 
 मी-तू पणाची झाली बोळवण ।
 
@@ -12305,17 +12305,17 @@ Ho Majha Kaivari Aala || 3 ||
 
 ↻ ध्रुपदRefrain
 
-विठोबाचे राज आम्हां नित्य दिपवाळी ।
+विठोबाचे राज्य आम्हां नित्य दिपवाळी ।
 
-विठोबाचे राज आम्हां नित्य दिपवाळी ।
+विठोबाचे राज्य आम्हां नित्य दिपवाळी ।
 
 विष्णुदास नामा, ​विष्णुदास नामा जीवेभावे ओवाळी ।
 
 हो जीवेभावे ओवाळी ॥ ४ ॥
 
-Vithobache Raaj Aamha Nitya Dipavali |
+Vithobache Raajya Aamha Nitya Dipavali |
 
-Vithobache Raaj Aamha Nitya Dipavali |
+Vithobache Raajya Aamha Nitya Dipavali |
 
 Vishnudas Naama, Vishnudas Naama Jivebhave Owaali |
 
@@ -15633,6 +15633,234 @@ Samahitayu Rashtabhuti Mabhyupaiti Sochirat || 6 ||
 ↻ ध्रुपदRefrain
 आदि शंकराचार्य ↗ यांचे मानले जाते
 
+### stotra-vighneshvara-ashtottara-shatanamavali
+15. श्री विघ्नेश्वराष्टोत्तरशतनामावलिः
+Shri Vighneshvara Ashtottara Shatanamavali
+
+ॐ विनायकाय नमः । ॐ विघ्नराजाय नमः ।
+
+ॐ गौरीपुत्राय नमः । ॐ गणेश्वराय नमः ।
+
+ॐ स्कन्दाग्रजाय नमः । ॐ अव्ययाय नमः ।
+
+ॐ पूताय नमः । ॐ दक्षाय नमः ।
+
+ॐ अध्यक्षाय नमः । ॐ द्विजप्रियाय नमः ॥ १० ॥
+
+Om Vinayakaya Namah | Om Vighnarajaya Namah |
+
+Om Gauriputraya Namah | Om Ganeshvaraya Namah |
+
+Om Skandagrajaya Namah | Om Avyayaya Namah |
+
+Om Putaya Namah | Om Dakshaya Namah |
+
+Om Adhyakshaya Namah | Om Dvijapriyaya Namah || 10 ||
+
+ॐ अग्निगर्भच्छिदे नमः । ॐ इन्द्रश्रीप्रदाय नमः ।
+
+ॐ वाणीबलप्रदाय नमः । ॐ सर्वसिद्धिप्रदाय नमः ।
+
+ॐ शर्वतनयाय नमः । ॐ शर्वरीप्रियाय नमः ।
+
+ॐ सर्वात्मकाय नमः । ॐ सृष्टिकर्त्रे नमः ।
+
+ॐ देवाय नमः । ॐ अनेकार्चिताय नमः ॥ २० ॥
+
+Om Agnigarbhachchhide Namah | Om Indrashripradaya Namah |
+
+Om Vanibalapradaya Namah | Om Sarvasiddhipradaya Namah |
+
+Om Sharvatanayaya Namah | Om Sharvaripriyaya Namah |
+
+Om Sarvatmakaya Namah | Om Srishtikartre Namah |
+
+Om Devaya Namah | Om Anekarchitaya Namah || 20 ||
+
+ॐ शिवाय नमः । ॐ शुद्धाय नमः ।
+
+ॐ बुद्धिप्रियाय नमः । ॐ शान्ताय नमः ।
+
+ॐ ब्रह्मचारिणे नमः । ॐ गजाननाय नमः ।
+
+ॐ द्वैमात्रेयाय नमः । ॐ मुनिस्तुत्याय नमः ।
+
+ॐ भक्तविघ्नविनाशनाय नमः । ॐ एकदन्ताय नमः ॥ ३० ॥
+
+Om Shivaya Namah | Om Shuddhaya Namah |
+
+Om Buddhipriyaya Namah | Om Shantaya Namah |
+
+Om Brahmacharine Namah | Om Gajananaya Namah |
+
+Om Dvaimatreyaya Namah | Om Munistutyaya Namah |
+
+Om Bhaktavighnavinashanaya Namah | Om Ekadantaya Namah || 30 ||
+
+ॐ चतुर्बाहवे नमः । ॐ चतुराय नमः ।
+
+ॐ शक्तिसंयुताय नमः । ॐ लम्बोदराय नमः ।
+
+ॐ शूर्पकर्णाय नमः । ॐ हरये नमः ।
+
+ॐ ब्रह्मविदे नमः । ॐ उत्तमाय नमः ।
+
+ॐ कालाय नमः । ॐ ग्रहपतये नमः ॥ ४० ॥
+
+Om Chaturbahave Namah | Om Chaturaya Namah |
+
+Om Shaktisamyutaya Namah | Om Lambodaraya Namah |
+
+Om Shurpakarnaya Namah | Om Haraye Namah |
+
+Om Brahmavide Namah | Om Uttamaya Namah |
+
+Om Kalaya Namah | Om Grahapataye Namah || 40 ||
+
+ॐ कामिने नमः । ॐ सोमसूर्याग्निलोचनाय नमः ।
+
+ॐ पाशाङ्कुशधराय नमः । ॐ चण्डाय नमः ।
+
+ॐ गुणातीताय नमः । ॐ निरञ्जनाय नमः ।
+
+ॐ अकल्मषाय नमः । ॐ स्वयंसिद्धाय नमः ।
+
+ॐ सिद्धार्चितपदाम्बुजाय नमः । ॐ बीजपूरफलासक्ताय नमः ॥ ५० ॥
+
+Om Kamine Namah | Om Somasuryagnilochanaya Namah |
+
+Om Pashankushadharaya Namah | Om Chandaya Namah |
+
+Om Gunatitaya Namah | Om Niranjanaya Namah |
+
+Om Akalmashaya Namah | Om Svayamsiddhaya Namah |
+
+Om Siddharchitapadambujaya Namah | Om Bijapuraphalasaktaya Namah || 50 ||
+
+ॐ वरदाय नमः । ॐ शाश्वताय नमः ।
+
+ॐ कृतये नमः । ॐ द्विजप्रियाय नमः ।
+
+ॐ वीतभयाय नमः । ॐ गदिने नमः ।
+
+ॐ चक्रिणे नमः । ॐ इक्षुचापधृते नमः ।
+
+ॐ विद्वत्प्रियाय नमः । ॐ श्रीदाय नमः ॥ ६० ॥
+
+Om Varadaya Namah | Om Shashvataya Namah |
+
+Om Kritaye Namah | Om Dvijapriyaya Namah |
+
+Om Vitabhayaya Namah | Om Gadine Namah |
+
+Om Chakrine Namah | Om Ikshuchapadhrite Namah |
+
+Om Vidvatpriyaya Namah | Om Shridaya Namah || 60 ||
+
+ॐ अजाय नमः । ॐ उत्पलकराय नमः ।
+
+ॐ श्रीपतये नमः । ॐ स्तुतिहर्षिताय नमः ।
+
+ॐ कुलाद्रिभेत्त्रे नमः । ॐ जटिलाय नमः ।
+
+ॐ कलिकल्मषनाशनाय नमः । ॐ चन्द्रचूडामणये नमः ।
+
+ॐ कान्ताय नमः । ॐ पापहारिणे नमः ॥ ७० ॥
+
+Om Ajaya Namah | Om Utpalakaraya Namah |
+
+Om Shripataye Namah | Om Stutiharshitaya Namah |
+
+Om Kuladribhettre Namah | Om Jatilaya Namah |
+
+Om Kalikalmashanashanaya Namah | Om Chandrachudamanaye Namah |
+
+Om Kantaya Namah | Om Papaharine Namah || 70 ||
+
+ॐ समाहिताय नमः । ॐ आश्रिताय नमः ।
+
+ॐ श्रीकराय नमः । ॐ सौम्याय नमः ।
+
+ॐ भक्तवाञ्छितदायकाय नमः । ॐ शान्ताय नमः ।
+
+ॐ कैवल्यसुखदाय नमः । ॐ सच्चिदानन्दविग्रहाय नमः ।
+
+ॐ ज्ञानिने नमः । ॐ दयायुताय नमः ॥ ८० ॥
+
+Om Samahitaya Namah | Om Ashritaya Namah |
+
+Om Shrikaraya Namah | Om Saumyaya Namah |
+
+Om Bhaktavanchhitadayakaya Namah | Om Shantaya Namah |
+
+Om Kaivalyasukhadaya Namah | Om Sachchidanandavigrahaya Namah |
+
+Om Jnanine Namah | Om Dayayutaya Namah || 80 ||
+
+ॐ दान्ताय नमः । ॐ ब्रह्मणे नमः ।
+
+ॐ द्वेषविवर्जिताय नमः । ॐ प्रमत्तदैत्यभयदाय नमः ।
+
+ॐ श्रीकण्ठाय नमः । ॐ विबुधेश्वराय नमः ।
+
+ॐ रमार्चिताय नमः । ॐ विधये नमः ।
+
+ॐ नागराजयज्ञोपवीतकाय नमः । ॐ स्थूलकण्ठाय नमः ॥ ९० ॥
+
+Om Dantaya Namah | Om Brahmane Namah |
+
+Om Dveshavivarjitaya Namah | Om Pramattadaityabhayadaya Namah |
+
+Om Shrikanthaya Namah | Om Vibudheshvaraya Namah |
+
+Om Ramarchitaya Namah | Om Vidhaye Namah |
+
+Om Nagarajayajnopavitakaya Namah | Om Sthulakanthaya Namah || 90 ||
+
+ॐ स्वयङ्कर्त्रे नमः । ॐ सामघोषप्रियाय नमः ।
+
+ॐ पराय नमः । ॐ स्थूलतुण्डाय नमः ।
+
+ॐ अग्रण्ये नमः । ॐ धीराय नमः ।
+
+ॐ वागीशाय नमः । ॐ सिद्धिदायकाय नमः ।
+
+ॐ दूर्वाबिल्वप्रियाय नमः । ॐ अव्यक्तमूर्तये नमः ॥ १०० ॥
+
+Om Svayankartre Namah | Om Samaghoshapriyaya Namah |
+
+Om Paraya Namah | Om Sthulatundaya Namah |
+
+Om Agranye Namah | Om Dhiraya Namah |
+
+Om Vagishaya Namah | Om Siddhidayakaya Namah |
+
+Om Durvabilvapriyaya Namah | Om Avyaktamurtaye Namah || 100 ||
+
+ॐ अद्भुतमूर्तिमते नमः । ॐ शैलेन्द्रतनुजोत्सङ्गखेलनोत्सुकमानसाय नमः ।
+
+ॐ स्वलावण्यसुधासाराय नमः । ॐ जितमन्मथविग्रहाय नमः ।
+
+ॐ समस्तजगदाधाराय नमः । ॐ मायिने नमः ।
+
+ॐ मूषकवाहनाय नमः । ॐ हृष्टाय नमः ।
+
+ॐ तुष्टाय नमः । ॐ प्रसन्नात्मने नमः ॥ ११० ॥
+
+Om Adbhutamurtimate Namah | Om Shailendratanujotsangakhelanotsukamanasaya Namah |
+
+Om Svalavanyasudhasaraya Namah | Om Jitamanmathavigrahaya Namah |
+
+Om Samastajagadadharaya Namah | Om Mayine Namah |
+
+Om Mushakavahanaya Namah | Om Hrishtaya Namah |
+
+Om Tushtaya Namah | Om Prasannatmane Namah || 110 ||
+
+ॐ सर्वसिद्धिप्रदायकाय नमः ॥ १११ ॥
+
+Om Sarvasiddhipradayakaya Namah || 111 ||
+
 ### ashtak-sadguru-padukashtak
 1. श्रीसद्गुरुपादुकाष्टक
 Shri Sadguru Padukashtak
@@ -18124,174 +18352,174 @@ Ganapati Bappa Morya, Mangal Murti Morya
 
 Ganapati Bappa Morya, Mangal Murti Morya ||
 
-सिद्धिविनायक मोरया, ​गिरजानंदन मोरया
+सिद्धिविनायक मोरया, ​गिरिजानंदन मोरया
 
-सिद्धिविनायक मोरया, ​गिरजानंदन मोरया
+सिद्धिविनायक मोरया, ​गिरिजानंदन मोरया
 
-सिद्धिविनायक मोरया, ​गिरजानंदन मोरया
-
-गणपती बाप्पा मोरया, ​मंगल मूर्ती मोरया
-
-गणपती बाप्पा मोरया, ​मंगल मूर्ती मोरया ॥
-
-Siddhivinayak Morya, Girajanandan Morya
-
-Siddhivinayak Morya, Girajanandan Morya
-
-Siddhivinayak Morya, Girajanandan Morya
-
-Ganapati Bappa Morya, Mangal Murti Morya
-
-Ganapati Bappa Morya, Mangal Murti Morya ||
-
-एक दंत जय मोरया, ​गौरी सुत मोरया
-
-एक दंत जय मोरया, ​गौरी सुत मोरया
-
-एक दंत जय मोरया, ​गौरी सुत मोरया
-
-एक दंत जय मोरया, ​गौरी सुत मोरया
-
-जय लंबोदर मोरया, ​अग्र देव जय मोरया
-
-जय लंबोदर मोरया, ​अग्र देव जय मोरया
+सिद्धिविनायक मोरया, ​गिरिजानंदन मोरया
 
 गणपती बाप्पा मोरया, ​मंगल मूर्ती मोरया
 
 गणपती बाप्पा मोरया, ​मंगल मूर्ती मोरया ॥
 
-Ek Dant Jay Morya, Gauri Sut Morya
+Siddhivinayak Morya, Girijanandan Morya
 
-Ek Dant Jay Morya, Gauri Sut Morya
+Siddhivinayak Morya, Girijanandan Morya
 
-Ek Dant Jay Morya, Gauri Sut Morya
-
-Ek Dant Jay Morya, Gauri Sut Morya
-
-Jay Lambodar Morya, Agra Dev Jay Morya
-
-Jay Lambodar Morya, Agra Dev Jay Morya
+Siddhivinayak Morya, Girijanandan Morya
 
 Ganapati Bappa Morya, Mangal Murti Morya
 
 Ganapati Bappa Morya, Mangal Murti Morya ||
 
-विघ्न विनाशक मोरया, ​जय धुमेश्वर मोरया
+एकदंत जय मोरया, ​गौरीसुत मोरया
 
-विघ्न विनाशक मोरया, ​जय धुमेश्वर मोरया
+एकदंत जय मोरया, ​गौरीसुत मोरया
 
-विघ्न विनाशक मोरया, ​जय धुमेश्वर मोरया
+एकदंत जय मोरया, ​गौरीसुत मोरया
 
-विघ्न विनाशक मोरया, ​जय धुमेश्वर मोरया
+एकदंत जय मोरया, ​गौरीसुत मोरया
 
-गजानना जय मोरया, ​विद्या वारिधी मोरया
+जय लंबोदर मोरया, ​अग्रदेव जय मोरया
 
-गजानना जय मोरया, ​विद्या वारिधी मोरया
+जय लंबोदर मोरया, ​अग्रदेव जय मोरया
 
 गणपती बाप्पा मोरया, ​मंगल मूर्ती मोरया
 
 गणपती बाप्पा मोरया, ​मंगल मूर्ती मोरया ॥
 
-Vighna Vinashak Morya, Jay Dhumeshvar Morya
+Ekdant Jay Morya, Gaurisut Morya
 
-Vighna Vinashak Morya, Jay Dhumeshvar Morya
+Ekdant Jay Morya, Gaurisut Morya
 
-Vighna Vinashak Morya, Jay Dhumeshvar Morya
+Ekdant Jay Morya, Gaurisut Morya
 
-Vighna Vinashak Morya, Jay Dhumeshvar Morya
+Ekdant Jay Morya, Gaurisut Morya
 
-Gajanana Jay Morya, Vidya Varidhi Morya
+Jay Lambodar Morya, Agradev Jay Morya
 
-Gajanana Jay Morya, Vidya Varidhi Morya
+Jay Lambodar Morya, Agradev Jay Morya
 
 Ganapati Bappa Morya, Mangal Murti Morya
 
 Ganapati Bappa Morya, Mangal Murti Morya ||
 
-सुख कर्ता जय मोरया, ​दुख हरता जय मोरया
+विघ्नविनाशक मोरया, ​जय धुमेश्वर मोरया
 
-सुख कर्ता जय मोरया, ​दुख हरता जय मोरया
+विघ्नविनाशक मोरया, ​जय धुमेश्वर मोरया
 
-सुख कर्ता जय मोरया, ​दुख हरता जय मोरया
+विघ्नविनाशक मोरया, ​जय धुमेश्वर मोरया
 
-सुख कर्ता जय मोरया, ​दुख हरता जय मोरया
+विघ्नविनाशक मोरया, ​जय धुमेश्वर मोरया
 
-कृपा सिंधु जय मोरया, ​बुद्धी विधाता मोरया
+गजानना जय मोरया, ​विद्यावारिधी मोरया
 
-कृपा सिंधु जय मोरया, ​बुद्धी विधाता मोरया
+गजानना जय मोरया, ​विद्यावारिधी मोरया
 
 गणपती बाप्पा मोरया, ​मंगल मूर्ती मोरया
 
 गणपती बाप्पा मोरया, ​मंगल मूर्ती मोरया ॥
 
-Sukh Karta Jay Morya, Dukh Harata Jay Morya
+Vighnavinashak Morya, Jay Dhumeshvar Morya
 
-Sukh Karta Jay Morya, Dukh Harata Jay Morya
+Vighnavinashak Morya, Jay Dhumeshvar Morya
 
-Sukh Karta Jay Morya, Dukh Harata Jay Morya
+Vighnavinashak Morya, Jay Dhumeshvar Morya
 
-Sukh Karta Jay Morya, Dukh Harata Jay Morya
+Vighnavinashak Morya, Jay Dhumeshvar Morya
 
-Krupa Sindhu Jay Morya, Buddhi Vidhata Morya
+Gajanana Jay Morya, Vidyavaridhi Morya
 
-Krupa Sindhu Jay Morya, Buddhi Vidhata Morya
+Gajanana Jay Morya, Vidyavaridhi Morya
 
 Ganapati Bappa Morya, Mangal Murti Morya
 
 Ganapati Bappa Morya, Mangal Murti Morya ||
 
-भवानी नंदन मोरया, ​जय शिव नंदन मोरया
+सुखकर्ता जय मोरया, ​दुःखहर्ता जय मोरया
 
-भवानी नंदन मोरया, ​जय शिव नंदन मोरया
+सुखकर्ता जय मोरया, ​दुःखहर्ता जय मोरया
 
-भवानी नंदन मोरया, ​जय शिव नंदन मोरया
+सुखकर्ता जय मोरया, ​दुःखहर्ता जय मोरया
 
-भवानी नंदन मोरया, ​जय शिव नंदन मोरया
+सुखकर्ता जय मोरया, ​दुःखहर्ता जय मोरया
 
-जय मोदक प्रिया मोरया, ​अष्टविनायक मोरया
+कृपासिंधु जय मोरया, ​बुद्धिविधाता मोरया
 
-जय मोदक प्रिया मोरया, ​अष्टविनायक मोरया
-
-गणपती बाप्पा मोरया, ​मंगल मूर्ती मोरया
-
-गणपती बाप्पा मोरया, ​मंगल मूर्ती मोरया
-
-सिद्धिविनायक मोरया, ​गिरजानंदन मोरया
-
-सिद्धिविनायक मोरया, ​गिरजानंदन मोरया
+कृपासिंधु जय मोरया, ​बुद्धिविधाता मोरया
 
 गणपती बाप्पा मोरया, ​मंगल मूर्ती मोरया
 
 गणपती बाप्पा मोरया, ​मंगल मूर्ती मोरया ॥
 
-Bhavani Nandan Morya, Jay Shiv Nandan Morya
+Sukhkarta Jay Morya, Dukhharta Jay Morya
 
-Bhavani Nandan Morya, Jay Shiv Nandan Morya
+Sukhkarta Jay Morya, Dukhharta Jay Morya
 
-Bhavani Nandan Morya, Jay Shiv Nandan Morya
+Sukhkarta Jay Morya, Dukhharta Jay Morya
 
-Bhavani Nandan Morya, Jay Shiv Nandan Morya
+Sukhkarta Jay Morya, Dukhharta Jay Morya
 
-Jay Modak Priya Morya, Ashtavinayak Morya
+Krupasindhu Jay Morya, Buddhividhata Morya
 
-Jay Modak Priya Morya, Ashtavinayak Morya
-
-Ganapati Bappa Morya, Mangal Murti Morya
-
-Ganapati Bappa Morya, Mangal Murti Morya
-
-Siddhivinayak Morya, Girajanandan Morya
-
-Siddhivinayak Morya, Girajanandan Morya
+Krupasindhu Jay Morya, Buddhividhata Morya
 
 Ganapati Bappa Morya, Mangal Murti Morya
 
 Ganapati Bappa Morya, Mangal Murti Morya ||
 
-पारंपरिक
+भवानीनंदन मोरया, ​जय शिवनंदन मोरया
+
+भवानीनंदन मोरया, ​जय शिवनंदन मोरया
+
+भवानीनंदन मोरया, ​जय शिवनंदन मोरया
+
+भवानीनंदन मोरया, ​जय शिवनंदन मोरया
+
+जय मोदकप्रिय मोरया, ​अष्टविनायक मोरया
+
+जय मोदकप्रिय मोरया, ​अष्टविनायक मोरया
+
+गणपती बाप्पा मोरया, ​मंगल मूर्ती मोरया
+
+गणपती बाप्पा मोरया, ​मंगल मूर्ती मोरया
+
+सिद्धिविनायक मोरया, ​गिरिजानंदन मोरया
+
+सिद्धिविनायक मोरया, ​गिरिजानंदन मोरया
+
+गणपती बाप्पा मोरया, ​मंगल मूर्ती मोरया
+
+गणपती बाप्पा मोरया, ​मंगल मूर्ती मोरया ॥
+
+Bhavaninandan Morya, Jay Shivnandan Morya
+
+Bhavaninandan Morya, Jay Shivnandan Morya
+
+Bhavaninandan Morya, Jay Shivnandan Morya
+
+Bhavaninandan Morya, Jay Shivnandan Morya
+
+Jay Modakpriya Morya, Ashtavinayak Morya
+
+Jay Modakpriya Morya, Ashtavinayak Morya
+
+Ganapati Bappa Morya, Mangal Murti Morya
+
+Ganapati Bappa Morya, Mangal Murti Morya
+
+Siddhivinayak Morya, Girijanandan Morya
+
+Siddhivinayak Morya, Girijanandan Morya
+
+Ganapati Bappa Morya, Mangal Murti Morya
+
+Ganapati Bappa Morya, Mangal Murti Morya ||
+
+जगजीत सिंह, श्री गणेश (२००५)
 
 ### bhajan-vande-ganapati
-2. वंदे गणपती विघ्नविनाशन
+2. वंदे गणपति विघ्नविनाशन
 Vande Ganapati Vighnavinashan
 Singing
 Solo
@@ -18300,13 +18528,13 @@ My part
 Lead
 Chorus
 
-वंदे गणपती विघ्नविनाशन, ​हे लंबोदर गजानना
+वंदे गणपति विघ्नविनाशन, ​हे लंबोदर गजानना
 
-वंदे गणपती विघ्नविनाशन, ​हे लंबोदर गजानना
+वंदे गणपति विघ्नविनाशन, ​हे लंबोदर गजानना
 
-वंदे गणपती विघ्नविनाशन, ​हे लंबोदर गजानना
+वंदे गणपति विघ्नविनाशन, ​हे लंबोदर गजानना
 
-वंदे गणपती विघ्नविनाशन, ​हे लंबोदर गजानना ॥
+वंदे गणपति विघ्नविनाशन, ​हे लंबोदर गजानना ॥
 
 Vande Ganapati Vighnavinashan, He Lambodar Gajanana
 
@@ -18320,17 +18548,17 @@ Vande Ganapati Vighnavinashan, He Lambodar Gajanana ||
 
 रिद्धि सिद्धि के दाता तुम हो
 
-रिद्धि सिद्धि के दाता तुम हो, ​हे शशि शेखर नंदना
+रिद्धि सिद्धि के दाता तुम हो, ​हे शशिशेखर नंदना
 
-वंदे गणपती विघ्नविनाशन, ​हे लंबोदर गजानना
+वंदे गणपति विघ्नविनाशन, ​हे लंबोदर गजानना
 
-वंदे गणपती विघ्नविनाशन, ​हे लंबोदर गजानना ॥
-
-Riddhi Siddhi Ke Data Tum Ho
+वंदे गणपति विघ्नविनाशन, ​हे लंबोदर गजानना ॥
 
 Riddhi Siddhi Ke Data Tum Ho
 
-Riddhi Siddhi Ke Data Tum Ho, He Shashi Shekhar Nandana
+Riddhi Siddhi Ke Data Tum Ho
+
+Riddhi Siddhi Ke Data Tum Ho, He Shashishekhar Nandana
 
 Vande Ganapati Vighnavinashan, He Lambodar Gajanana
 
@@ -18344,21 +18572,19 @@ Vande Ganapati Vighnavinashan, He Lambodar Gajanana ||
 
 जो ध्यावे वांछित फल पावे
 
-अग्र देव तुम्हे वंदना
+अग्रदेव तुम्हें वंदना
 
-अग्र देव तुम्हे वंदना
+अग्रदेव तुम्हें वंदना
 
-वंदे गणपती विघ्नविनाशन, ​हे लंबोदर गजानना
+वंदे गणपति विघ्नविनाशन, ​हे लंबोदर गजानना
 
-वंदे गणपती विघ्नविनाशन, ​हे लंबोदर गजानना
+वंदे गणपति विघ्नविनाशन, ​हे लंबोदर गजानना
 
-रिद्धि सिद्धि के दाता तुम हो, ​हे शशि शेखर नंदना
+रिद्धि सिद्धि के दाता तुम हो, ​हे शशिशेखर नंदना
 
-वंदे गणपती विघ्नविनाशन, ​हे लंबोदर गजानना
+वंदे गणपति विघ्नविनाशन, ​हे लंबोदर गजानना
 
-वंदे गणपती विघ्नविनाशन, ​हे लंबोदर गजानना ॥
-
-Jo Dhyave Vanchhit Phal Pave
+वंदे गणपति विघ्नविनाशन, ​हे लंबोदर गजानना ॥
 
 Jo Dhyave Vanchhit Phal Pave
 
@@ -18366,45 +18592,45 @@ Jo Dhyave Vanchhit Phal Pave
 
 Jo Dhyave Vanchhit Phal Pave
 
-Agra Dev Tumhe Vandana
+Jo Dhyave Vanchhit Phal Pave
 
-Agra Dev Tumhe Vandana
+Agradev Tumhen Vandana
+
+Agradev Tumhen Vandana
 
 Vande Ganapati Vighnavinashan, He Lambodar Gajanana
 
 Vande Ganapati Vighnavinashan, He Lambodar Gajanana
 
-Riddhi Siddhi Ke Data Tum Ho, He Shashi Shekhar Nandana
+Riddhi Siddhi Ke Data Tum Ho, He Shashishekhar Nandana
 
 Vande Ganapati Vighnavinashan, He Lambodar Gajanana
 
 Vande Ganapati Vighnavinashan, He Lambodar Gajanana ||
 
-काम क्रोध मद लोभ आदि हारो
+काम क्रोध मद लोभ आदि हरो
 
-काम क्रोध मद लोभ आदि हारो
+काम क्रोध मद लोभ आदि हरो
 
-काम क्रोध मद लोभ आदि हारो
+काम क्रोध मद लोभ आदि हरो
 
-काम क्रोध मद लोभ आदि हारो
+काम क्रोध मद लोभ आदि हरो
 
-निर विकार निर्मल मना
+निर्विकार निर्मल मना
 
-निर विकार निर्मल मना
+निर्विकार निर्मल मना
 
-वंदे गणपती विघ्नविनाशन, ​हे लंबोदर गजानना
+वंदे गणपति विघ्नविनाशन, ​हे लंबोदर गजानना
 
-वंदे गणपती विघ्नविनाशन, ​हे लंबोदर गजानना
+वंदे गणपति विघ्नविनाशन, ​हे लंबोदर गजानना
 
-रिद्धि सिद्धि के दाता तुम हो, ​हे शशि शेखर नंदना
+रिद्धि सिद्धि के दाता तुम हो, ​हे शशिशेखर नंदना
 
-वंदे गणपती विघ्नविनाशन, ​हे लंबोदर गजानना
+वंदे गणपति विघ्नविनाशन, ​हे लंबोदर गजानना
 
-वंदे गणपती विघ्नविनाशन, ​हे लंबोदर गजानना
+वंदे गणपति विघ्नविनाशन, ​हे लंबोदर गजानना
 
-वंदे गणपती विघ्नविनाशन, ​हे लंबोदर गजानना ॥
-
-Kam Krodh Mad Lobh Adi Haro
+वंदे गणपति विघ्नविनाशन, ​हे लंबोदर गजानना ॥
 
 Kam Krodh Mad Lobh Adi Haro
 
@@ -18412,15 +18638,17 @@ Kam Krodh Mad Lobh Adi Haro
 
 Kam Krodh Mad Lobh Adi Haro
 
-Nir Vikar Nirmal Mana
+Kam Krodh Mad Lobh Adi Haro
 
-Nir Vikar Nirmal Mana
+Nirvikar Nirmal Mana
+
+Nirvikar Nirmal Mana
 
 Vande Ganapati Vighnavinashan, He Lambodar Gajanana
 
 Vande Ganapati Vighnavinashan, He Lambodar Gajanana
 
-Riddhi Siddhi Ke Data Tum Ho, He Shashi Shekhar Nandana
+Riddhi Siddhi Ke Data Tum Ho, He Shashishekhar Nandana
 
 Vande Ganapati Vighnavinashan, He Lambodar Gajanana
 
@@ -18428,7 +18656,7 @@ Vande Ganapati Vighnavinashan, He Lambodar Gajanana
 
 Vande Ganapati Vighnavinashan, He Lambodar Gajanana ||
 
-पारंपरिक
+जगजीत सिंह, श्री गणेश (२००५)
 
 ### bhajan-gaiye-ganapati-jagvandan
 3. गाइये गणपति जगवंदन
@@ -18472,13 +18700,13 @@ Shankar Suvan Bhavani Nandan
 
 Gaiye Ganapati Jagavandan ||
 
-सिद्धि सदन गज वदन विनायक
+सिद्धि सदन गजवदन विनायक
 
-सिद्धि सदन गज वदन विनायक
+सिद्धि सदन गजवदन विनायक
 
-सिद्धि सदन गज वदन विनायक
+सिद्धि सदन गजवदन विनायक
 
-सिद्धि सदन गज वदन विनायक
+सिद्धि सदन गजवदन विनायक
 
 कृपा सिंधु सुंदर सब लायक
 
@@ -18490,13 +18718,13 @@ Gaiye Ganapati Jagavandan ||
 
 शंकर सुवन भवानी नंदन, ​गाइये गणपति जगवंदन ॥
 
-Siddhi Sadan Gaj Vadan Vinayak
+Siddhi Sadan Gajvadan Vinayak
 
-Siddhi Sadan Gaj Vadan Vinayak
+Siddhi Sadan Gajvadan Vinayak
 
-Siddhi Sadan Gaj Vadan Vinayak
+Siddhi Sadan Gajvadan Vinayak
 
-Siddhi Sadan Gaj Vadan Vinayak
+Siddhi Sadan Gajvadan Vinayak
 
 Krupa Sindhu Sundar Sab Layak
 
@@ -18552,9 +18780,9 @@ Shankar Suvan Bhavani Nandan, Gaiye Ganapati Jagavandan ||
 
 मांगत तुलसीदास कर जोरे
 
-बसहु राम सिय मानस मोरे
+बसहिं रामसिय मानस मोरे
 
-बसहु राम सिय मानस मोरे
+बसहिं रामसिय मानस मोरे
 
 शंकर सुवन भवानी नंदन, ​गाइये गणपति जगवंदन
 
@@ -18574,9 +18802,9 @@ Mangat Tulasidas Kar Jore
 
 Mangat Tulasidas Kar Jore
 
-Basahu Ram Siy Manas More
+Basahin Ramsiy Manas More
 
-Basahu Ram Siy Manas More
+Basahin Ramsiy Manas More
 
 Shankar Suvan Bhavani Nandan, Gaiye Ganapati Jagavandan
 

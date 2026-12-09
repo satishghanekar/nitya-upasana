@@ -1,25 +1,25 @@
 id: bhajan-vande-ganapati
-title: वंदे गणपती विघ्नविनाशन
+title: वंदे गणपति विघ्नविनाशन
 title-en: Vande Ganapati Vighnavinashan
 language: hi
 stanza-numbers: as-written
-credit: traditional
+credit: source jagjit-singh-shri-ganesh
 recording: [Jagjit Singh](https://www.youtube.com/watch?v=mt-vSIgsaxU&t=15)
 lines: 32
 letters: 897
 ---
 [1]
 [lead]
-वंदे गणपती विघ्नविनाशन, ¦हे लंबोदर गजानना
+वंदे गणपति विघ्नविनाशन, ¦हे लंबोदर गजानना
 Vande Ganapati Vighnavinashan, ¦He Lambodar Gajanana
 [chorus]
-वंदे गणपती विघ्नविनाशन, ¦हे लंबोदर गजानना
+वंदे गणपति विघ्नविनाशन, ¦हे लंबोदर गजानना
 Vande Ganapati Vighnavinashan, ¦He Lambodar Gajanana
 [lead]
-वंदे गणपती विघ्नविनाशन, ¦हे लंबोदर गजानना
+वंदे गणपति विघ्नविनाशन, ¦हे लंबोदर गजानना
 Vande Ganapati Vighnavinashan, ¦He Lambodar Gajanana
 [chorus]
-वंदे गणपती विघ्नविनाशन, ¦हे लंबोदर गजानना ॥
+वंदे गणपति विघ्नविनाशन, ¦हे लंबोदर गजानना ॥
 Vande Ganapati Vighnavinashan, ¦He Lambodar Gajanana ||
 
 [2]
@@ -30,12 +30,12 @@ Riddhi Siddhi Ke Data Tum Ho
 रिद्धि सिद्धि के दाता तुम हो
 Riddhi Siddhi Ke Data Tum Ho
 [lead]
-रिद्धि सिद्धि के दाता तुम हो, ¦हे शशि शेखर नंदना
-Riddhi Siddhi Ke Data Tum Ho, ¦He Shashi Shekhar Nandana
-वंदे गणपती विघ्नविनाशन, ¦हे लंबोदर गजानना
+रिद्धि सिद्धि के दाता तुम हो, ¦हे शशिशेखर नंदना
+Riddhi Siddhi Ke Data Tum Ho, ¦He Shashishekhar Nandana
+वंदे गणपति विघ्नविनाशन, ¦हे लंबोदर गजानना
 Vande Ganapati Vighnavinashan, ¦He Lambodar Gajanana
 [chorus]
-वंदे गणपती विघ्नविनाशन, ¦हे लंबोदर गजानना ॥
+वंदे गणपति विघ्नविनाशन, ¦हे लंबोदर गजानना ॥
 Vande Ganapati Vighnavinashan, ¦He Lambodar Gajanana ||
 
 [3]
@@ -52,58 +52,58 @@ Jo Dhyave Vanchhit Phal Pave
 जो ध्यावे वांछित फल पावे
 Jo Dhyave Vanchhit Phal Pave
 [lead]
-अग्र देव तुम्हे वंदना
-Agra Dev Tumhe Vandana
+अग्रदेव तुम्हें वंदना
+Agradev Tumhen Vandana
 [chorus]
-अग्र देव तुम्हे वंदना
-Agra Dev Tumhe Vandana
+अग्रदेव तुम्हें वंदना
+Agradev Tumhen Vandana
 [lead]
-वंदे गणपती विघ्नविनाशन, ¦हे लंबोदर गजानना
+वंदे गणपति विघ्नविनाशन, ¦हे लंबोदर गजानना
 Vande Ganapati Vighnavinashan, ¦He Lambodar Gajanana
 [chorus]
-वंदे गणपती विघ्नविनाशन, ¦हे लंबोदर गजानना
+वंदे गणपति विघ्नविनाशन, ¦हे लंबोदर गजानना
 Vande Ganapati Vighnavinashan, ¦He Lambodar Gajanana
 [lead]
-रिद्धि सिद्धि के दाता तुम हो, ¦हे शशि शेखर नंदना
-Riddhi Siddhi Ke Data Tum Ho, ¦He Shashi Shekhar Nandana
-वंदे गणपती विघ्नविनाशन, ¦हे लंबोदर गजानना
+रिद्धि सिद्धि के दाता तुम हो, ¦हे शशिशेखर नंदना
+Riddhi Siddhi Ke Data Tum Ho, ¦He Shashishekhar Nandana
+वंदे गणपति विघ्नविनाशन, ¦हे लंबोदर गजानना
 Vande Ganapati Vighnavinashan, ¦He Lambodar Gajanana
 [chorus]
-वंदे गणपती विघ्नविनाशन, ¦हे लंबोदर गजानना ॥
+वंदे गणपति विघ्नविनाशन, ¦हे लंबोदर गजानना ॥
 Vande Ganapati Vighnavinashan, ¦He Lambodar Gajanana ||
 
 [4]
 [lead]
-काम क्रोध मद लोभ आदि हारो
+काम क्रोध मद लोभ आदि हरो
 Kam Krodh Mad Lobh Adi Haro
 [chorus]
-काम क्रोध मद लोभ आदि हारो
+काम क्रोध मद लोभ आदि हरो
 Kam Krodh Mad Lobh Adi Haro
 [lead]
-काम क्रोध मद लोभ आदि हारो
+काम क्रोध मद लोभ आदि हरो
 Kam Krodh Mad Lobh Adi Haro
 [chorus]
-काम क्रोध मद लोभ आदि हारो
+काम क्रोध मद लोभ आदि हरो
 Kam Krodh Mad Lobh Adi Haro
 [lead]
-निर विकार निर्मल मना
-Nir Vikar Nirmal Mana
+निर्विकार निर्मल मना
+Nirvikar Nirmal Mana
 [chorus]
-निर विकार निर्मल मना
-Nir Vikar Nirmal Mana
+निर्विकार निर्मल मना
+Nirvikar Nirmal Mana
 [lead]
-वंदे गणपती विघ्नविनाशन, ¦हे लंबोदर गजानना
+वंदे गणपति विघ्नविनाशन, ¦हे लंबोदर गजानना
 Vande Ganapati Vighnavinashan, ¦He Lambodar Gajanana
 [chorus]
-वंदे गणपती विघ्नविनाशन, ¦हे लंबोदर गजानना
+वंदे गणपति विघ्नविनाशन, ¦हे लंबोदर गजानना
 Vande Ganapati Vighnavinashan, ¦He Lambodar Gajanana
 [lead]
-रिद्धि सिद्धि के दाता तुम हो, ¦हे शशि शेखर नंदना
-Riddhi Siddhi Ke Data Tum Ho, ¦He Shashi Shekhar Nandana
+रिद्धि सिद्धि के दाता तुम हो, ¦हे शशिशेखर नंदना
+Riddhi Siddhi Ke Data Tum Ho, ¦He Shashishekhar Nandana
 [together]
-वंदे गणपती विघ्नविनाशन, ¦हे लंबोदर गजानना
+वंदे गणपति विघ्नविनाशन, ¦हे लंबोदर गजानना
 Vande Ganapati Vighnavinashan, ¦He Lambodar Gajanana
-वंदे गणपती विघ्नविनाशन, ¦हे लंबोदर गजानना
+वंदे गणपति विघ्नविनाशन, ¦हे लंबोदर गजानना
 Vande Ganapati Vighnavinashan, ¦He Lambodar Gajanana
-वंदे गणपती विघ्नविनाशन, ¦हे लंबोदर गजानना ॥
+वंदे गणपति विघ्नविनाशन, ¦हे लंबोदर गजानना ॥
 Vande Ganapati Vighnavinashan, ¦He Lambodar Gajanana ||
