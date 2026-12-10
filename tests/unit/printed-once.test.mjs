@@ -28,9 +28,11 @@ describe("every bhajan marked with who sings", () => {
       const p = printedOnce(t);
       test("is written as an aarti: the refrain, then the verses numbered from 1, its refrain after every verse", () => {
         expect(p.refrain).toBe("every-verse");
-        expect(p.blocks[0].kind).toBe("dhrupad");
-        expect(p.blocks.slice(1).map((b) => [b.kind, b.n])).toEqual(p.blocks.slice(1).map((_, i) => ["stanza", i + 1]));
-        expect(p.blocks.length).toBeGreaterThan(1);
+        // an opening sung once may come first ([once], गाइये गणपति जगवंदन)
+        const d = p.blocks.findIndex((b) => b.kind !== "once");
+        expect(p.blocks[d].kind).toBe("dhrupad");
+        expect(p.blocks.slice(d + 1).map((b) => [b.kind, b.n])).toEqual(p.blocks.slice(d + 1).map((_, i) => ["stanza", i + 1]));
+        expect(p.blocks.length).toBeGreaterThan(d + 1);
         expect(p.stanzaNumbers).toBeUndefined();
       });
       test("names no one", () => {
@@ -46,10 +48,10 @@ describe("every bhajan marked with who sings", () => {
       test("keeps each line's English beside it, phrase for phrase", () => {
         for (const l of p.blocks.flatMap((b) => b.lines)) expect(phrases(l.en, "en").length, l.orig).toBe(phrases(l.orig, "orig").length);
       });
-      test("ends each line with a danda and each block with a double one", () => {
+      test("ends each line with a danda and each block with a double one (an opening leads into the refrain: one)", () => {
         for (const b of p.blocks)
           b.lines.forEach((l, i) => {
-            const last = i === b.lines.length - 1;
+            const last = i === b.lines.length - 1 && b.kind !== "once";
             expect(l.orig).toMatch(last ? / ॥$/ : / ।$/);
             expect(l.en).toMatch(last ? / \|\|$/ : / \|$/);
             expect(l.orig).not.toMatch(/,\s*[।॥]$/);
@@ -59,6 +61,14 @@ describe("every bhajan marked with who sings", () => {
 });
 
 describe("the rule", () => {
+  test("[once] blocks first are an opening, printed once above the refrain, ending with a single danda", () => {
+    const t = parse("[once]\n[together]\nक ख\nKa Kha\n\n[1]\n[together]\nग घ, ¦क ख ॥\nGa Gha, ¦Ka Kha ||\n\n[2]\n[lead]\nच छ ॥\nCha Chha ||\n");
+    expect(printedOnce(t).blocks.map((b) => [b.kind, b.lines.map((l) => l.orig)])).toEqual([
+      ["once", ["क ख ।"]],
+      ["dhrupad", ["ग घ, ¦क ख ॥"]],
+      ["stanza", ["च छ ॥"]],
+    ]);
+  });
   test("a line sung by the lead, the chorus and everyone prints once; a block with nothing new is left out", () => {
     const t = parse(
       "[1]\n[lead]\nक ख\nKa Kha\n[chorus]\nक ख ॥\nKa Kha ||\n\n" +

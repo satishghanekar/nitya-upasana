@@ -7,8 +7,8 @@
 // (tests/tools/book/build.mjs) print it as they print an aarti. One rule for both, so they never differ.
 //
 // The rule, phrase by phrase (a phrase: the words between commas, or between dandas inside a line):
-// - the refrain is the first block, or the first n with "refrain-blocks: n" (गाइये गणपति जगवंदन: its refrain's two
-//   lines are two blocks in the file);
+// - the refrain is the first block, or the first n with "refrain-blocks: n"; [once] blocks before it are an opening,
+//   printed once above the refrain (गाइये गणपति जगवंदन, before its dhrupad शंकर सुवन भवानी नंदन, गाइये गणपति जगवंदन);
 // - a line already sung (by the lead, then the chorus, then everyone, or a line that leads back to the refrain) is
 //   printed once, where it is first sung: a line whose phrases have all been sung before is left out, and a line that
 //   starts with phrases sung before and goes on with new ones (रिद्धि सिद्धि के दाता तुम हो, हे शशिशेखर नंदना after
@@ -110,10 +110,23 @@ export function printedOnce(t) {
     });
     return out;
   }
+  // an opening sung once before the refrain ([once] blocks first in the file: गाइये गणपति जगवंदन before its dhrupad)
+  var lead = 0;
+  while (t.blocks[lead] && t.blocks[lead].kind === "once") lead++;
   /** @type {Block[]} */
-  var blocks = [{ kind: "dhrupad", lines: once(t.blocks.slice(0, n)) }],
-    v = 0;
-  t.blocks.slice(n).forEach(function (b) {
+  var blocks = [];
+  t.blocks.slice(0, lead).forEach(function (b) {
+    var ls = once([b]);
+    // it leads into the refrain, so it ends with a single danda
+    ls.forEach(function (l) {
+      l.orig = l.orig.replace(/ ॥$/, " ।");
+      l.en = l.en.replace(/ \|\|$/, " |");
+    });
+    if (ls.length) blocks.push({ kind: "once", lines: ls });
+  });
+  blocks.push({ kind: "dhrupad", lines: once(t.blocks.slice(lead, lead + n)) });
+  var v = 0;
+  t.blocks.slice(lead + n).forEach(function (b) {
     var ls = once([b]);
     if (ls.length) blocks.push({ kind: "stanza", n: ++v, lines: ls });
   });
