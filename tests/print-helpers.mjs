@@ -371,8 +371,10 @@ export function sourceLines(page) {
       window.CONTENT.categories.flatMap((c) =>
         c.pieces.map((p) => [
           p.id,
-          // (a dhrupad line typed into a verse, rf, prints only with the dhrupad after every verse)
-          [...(p.refrain ? p.refrain.lines : []), ...p.items.flatMap((i) => i.lines || []).filter((l) => !l.rf)]
+          // (a dhrupad line typed into a verse, rf, prints only with the dhrupad after every verse; a bhajan marked with
+          // who sings prints its printed piece, each line once: tests/unit/printed-once.test.mjs checks that it keeps
+          // every phrase of the text)
+          [...((p.print || p).refrain ? (p.print || p).refrain.lines : []), ...(p.print || p).items.flatMap((i) => i.lines || []).filter((l) => !l.rf)]
             .flatMap((l) => String(l.en || "").split(/<br\s*\/?>/))
             .map((t) =>
               t

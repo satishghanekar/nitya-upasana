@@ -14,6 +14,7 @@
 // - the credit links: [name](address) becomes a link that opens in a new tab, with its label and ↗.
 
 import { parseText, RECORDING, toHtml } from "./format.js";
+import { marked, printedOnce } from "./printed-once.js";
 import { LANGUAGES, pageFor, wikiLabel } from "../core/wiki.js";
 
 // The language the page is in: index.html's <html lang="mr"> (tests/unit/content.test.mjs checks they agree). A text
@@ -48,7 +49,7 @@ var SCRIPTS = LANGUAGES.filter(function (l) {
  *   ↻ ३ वेळा), which is part of the text and always shown, whatever the dhrupad setting
  * @typedef {{ id: string, text: string, lang?: string, cls?: string, prose?: true, no: Pair, title: Pair, tag: Pair,
  *   lead?: Item[], refrain?: { label: Pair, lines: Pair[] }, items: Item[], credit: string, listen?: string, partName?: Pair,
- *   ver?: string }} Piece
+ *   ver?: string, print?: Piece }} Piece   print: a bhajan marked with who sings, as it is printed (js/text/printed-once.js)
  *   lead: what comes before the dhrupad at the top (refrain), [once] lines and [note]s, shown above it; ver: in a text
  *   with versions, the file this one is from (its id is the text's, so the Library, sessions and Follow never see a
  *   difference)
@@ -394,6 +395,7 @@ export function buildContent(lib, files, more) {
   var versions = {};
   /** a version's entry; each needs a name for the switch @param {import("./format.js").Text} t @param {Piece} p @param {string} file */
   function version(t, p, file) {
+    printed(t, p);
     if (!t.versionName) throw new Error(file + ": a text with versions needs a version-name");
     var n = t.versionName.split(" | ");
     p.ver = t.id;
@@ -408,8 +410,18 @@ export function buildContent(lib, files, more) {
       if (t.id !== id) throw new Error(file + ': its id is "' + t.id + '", library.json says "' + id + '"');
       var q = toPiece(t, 0, ctx);
       Object.assign(q, { id: p.id, text: p.text, no: p.no });
+      printed(t, q);
       return version(t, q, file);
     };
+  }
+  /**
+   * A bhajan marked with who sings also as it is printed, each line once (js/text/printed-once.js): the piece the
+   * printout is built from (js/print/compose.js), with the reading piece's place in the page (its id, number and text)
+   * @param {import("./format.js").Text} t @param {Piece} p
+   */
+  function printed(t, p) {
+    if (!marked(t)) return;
+    p.print = Object.assign(toPiece(printedOnce(t), 0, ctx), { id: p.id, text: p.text, no: p.no });
   }
   var categories = lib.categories.map(function (c) {
     return {
@@ -426,6 +438,7 @@ export function buildContent(lib, files, more) {
         // a recording to hear (Play mode, js/features/play.js): its header's line, as js/text/format.js checked it
         if (t.recording) facts[id].recording = t.recording;
         var p = toPiece(t, i + 1, ctx);
+        printed(t, p);
         if (lib.versions && lib.versions[id]) versions[id] = [version(t, p, file)].concat(lib.versions[id].map(other(p)));
         return p;
       }),
