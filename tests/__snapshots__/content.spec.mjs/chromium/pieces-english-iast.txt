@@ -5886,7 +5886,7 @@ viṣṇupatnīṃ kṣamāṃ devīṃ mādhavīṃ mādhavapriyām |
 
 viṣṇoḥ priyasakhīmm devīṃ namāmyacyutavallabhām ||
 
-mahālakṣmī ca vidmahe viṣṇupatnī ca dhīmahī |
+mahālakṣmyai ca vidmahe viṣṇupatnyai ca dhīmahi |
 
 tanno lakṣmīḥ pracodayāt ||
 
@@ -5967,7 +5967,7 @@ By Samarth Ramdas ↗ (1608–1682)
 2. Śendura Lāla Caṛhāyo
 Refrain (sung after every verse)
 
-jaya jaya śrī gaṇarāja vidyā sukhadātā |
+jaya jaya śrī gaṇarāja vidyāsukhadātā |
 
 dhanya tumhārā darśana merā mana ramatā |
 
@@ -7686,7 +7686,7 @@ vandū gurucyā caraṇāravindā | agādha jyācā mahimā prabuddhā |
 
 na jāṇate mī ajāṇa bāḷa | māte parī tū majalāgī pāḷa || 1 ||
 
-saṃsārarupī bhavasāgarāta | tārāvayā eka guru samartha |
+saṃsārarūpī bhavasāgarāta | tārāvayā eka guru samartha |
 
 jyācā svaye sadaguru karṇadhāra | tyācyā ādhāre bhava hoī pāra || 2 ||
 
@@ -7694,15 +7694,15 @@ hā mānavī janma ase variṣṭha | parī sadaguru pāhije tetha śreṣṭha 
 
 guruvīṇa nāhī gatī jñāna jīvā | guruvīṇa to śīṇa hā hota jīvā || 3 ||
 
-tujhā manī ekacī dhyāsa rāho | netrī tujheṃ rupa bharonī rāho |
+tujhā manī ekacī dhyāsa rāho | netrī tujheṃ rūpa bharonī rāho |
 
 līlā tujhī vāṇī rasāḷa gāvo | tū tuṣṭasi karma tulācī pāvo || 4 ||
 
-ānandarupī nimagna dehi | śiṣya prabodhī samartha pāhī |
+ānandarūpī nimagna dehi | śiṣya prabodhī samartha pāhī |
 
 jñānāmṛtācī adhikāra vāṇī | jethe nivāle jaḍa mūḍha jñānī || 5 ||
 
-nānā ase nāṃva jayāsī dehī | nānārupe bhakta jayāta pāhī |
+nānā ase nāṃva jayāsī dehī | nānārūpe bhakta jayāta pāhī |
 
 nānāparī oḷakha antarīcī | nānākhuṇā granthi pahā pracitī || 6 ||
 
@@ -7723,7 +7723,7 @@ jaya guru nānā dīna dayāla, tuma bhakto ke nātha kṛpāla |
 
 smartṛgāmī tuma jagadādhāra, antaryāmī sukha sākāra ||
 
-rupa tumhārā nitya sanātana, dattaguru ke tuma priya bhūṣaṇa |
+rūpa tumhārā nitya sanātana, dattaguru ke tuma priya bhūṣaṇa |
 
 tuma śāntī ke athāṅga sāgara, mahimā terī śrutī agocara ||
 
@@ -7741,7 +7741,7 @@ hāsya tumhārā mana hara letā, paga paga para jīva sukha pātā ||
 
 jalabina machalī ho niṣprāṇa, tumabina vaisā tana dhana māna |
 
-sūkṣma rupa se līlā adbhūta, āpakī karanī āpa hī jānata ||
+sūkṣma rūpa se līlā adbhūta, āpakī karanī āpa hī jānata ||
 
 bhaktavatsala tuma dīna dayāla, hataprabha hove kāla karāla |
 
@@ -7751,7 +7751,7 @@ yoga premī ko yogī dikhate, jñānapremī ko jñānī dikhate |
 
 bhaktipremī ko dikhate bhakta, līlā āpakī yaha adbhūta ||
 
-santo ke tuma sādara premī, nānā rupe tumhī anāmī |
+santo ke tuma sādara premī, nānā rūpe tumhī anāmī |
 
 jo koī āve śaraṇa tumhāre, pūraṇa hote kāma adhūre ||
 
@@ -7775,7 +7775,7 @@ anasūyā ne diyā prasāda, milatā hai prīti kā svāda |
 
 śaṅkarajī kā mahāna darśana, phala yātrā kā milatā pāvana ||
 
-āṭha rupa jaba huā vihāra, ādhivyādhikā ho saṃhāra |
+āṭha rūpa jaba huā vihāra, ādhivyādhikā ho saṃhāra |
 
 avadhūtajī ne kiyā prahāra, tīna tāpa kā ho saṃhāra ||
 
@@ -7791,7 +7791,7 @@ teja dṛṣṭi kā prabho śubhaṅkara, kuṇḍa meṃ āyā śrī vaiśvān
 
 sapanoṃ meṃ jaba pāyā darśana, guṅgā bole madhura vacana ||
 
-śvānarupa me bhairava āe, roṭī khākara tṛpta ho gae |
+śvānarūpa me bhairava āe, roṭī khākara tṛpta ho gae |
 
 pūrṇa kāmanā rāmabāī kī, dekhī jhāṅkī sītārāma kī ||
 
@@ -7836,27 +7836,27 @@ pāhatāṃ tava caraṇa kamale, citta pāyī guntale |
 
 bhakti sumane arpūnī, tuja namra bhāve vandile || 2 ||
 
-kirtī tujhī aikonī ālo, tārisī dina-vatsalā |
+kīrtī tujhī aikonī ālo, tārisī dīna-vatsalā |
 
-tārī tārī dīna dāsā, jāga āpulyā kirtīlā || 3 ||
+tārī tārī dīna dāsā, jāga āpulyā kīrtīlā || 3 ||
 
 mahimā tujhā varṇu kasā, ajñāna mī tava lekaruṃ |
 
-sphūrtī deī kirtī gāyā, ṭhevūni śirī tava karuṃ || 4 ||
+sphūrtī deī kīrtī gāyā, ṭhevūni śirī tava karuṃ || 4 ||
 
 smaraṇa mātre dhāvasī an, pāvasī śaraṇāṅgatā |
 
 kā uśīra kelā āja yeṇyā, kavaṇa kāryī guntalā || 5 ||
 
-he nā khare saṅkalpamātre, dharilī tvāṃ rupe kitī |
+he nā khare saṅkalpamātre, dharilī tvāṃ rūpe kitī |
 
 kāya tava varṇū līlā, kuṇṭhīta hote mama matī || 6 ||
 
 kā alpa-sevā mhaṇunī majasi, dūra kā ho ṭhevile |
 
-he satya kaise mānū kī, tava rupa antarī dāṭale || 7 ||
+he satya kaise mānū kī, tava rūpa antarī dāṭale || 7 ||
 
-ātmarupī nitya sthita tū, dehī asūna mukta tū |
+ātmarūpī nitya sthita tū, dehī asūna mukta tū |
 
 saṅgī-asaṅgī asūni naṭasī, brahma māyā tūca tū || 8 ||
 
@@ -7890,11 +7890,11 @@ agaṇīta bhaktāṃ āja tumace, chatra mhaṇūni lābhale || 15 ||
 
 sākāra jhālī śānti yethe, mānavī tanu pāvalī |
 
-bhakta uddhārārtha mahivarī, rupa gheūni pāvalī || 16 ||
+bhakta uddhārārtha mahivarī, rūpa gheūni pāvalī || 16 ||
 
-nāhī jayāsī rupa-guṇa ākāra nāhī nāmahī |
+nāhī jayāsī rūpa-guṇa ākāra nāhī nāmahī |
 
-nānā-rupe sākāra jhāle, teca nirguṇa brahmahī || 17 ||
+nānā-rūpe sākāra jhāle, teca nirguṇa brahmahī || 17 ||
 
 sañcita vilayā āja gele, caraṇī hṛdayī pūjitāṃ |
 
@@ -7908,15 +7908,15 @@ chatra lābho tava kṛpece, ātmaraṅgī raṅgū de |
 
 karuṇā karī bā māyabāpā, bhāgya ituke lābhū de || 20 ||
 
-ānandakandā gurusvarupā, pādapadmī prārthanā |
+ānandakandā gurusvarūpā, pādapadmī prārthanā |
 
 ruju karuni ghyāvī kāvya sevā, gātase tava vandanā || 21 ||
 
-ānandakandā dattasvarupā, pādapadmī prārthanā |
+ānandakandā dattasvarūpā, pādapadmī prārthanā |
 
 ruju karuni ghyāvī kāvya sevā, gātase tava vandanā || 22 ||
 
-ānandakandā dattasvarupā, pādapadmī prārthanā |
+ānandakandā dattasvarūpā, pādapadmī prārthanā |
 
 ruju karuni ghyāvī kāvya sevā, gātase tava vandanā || 23 ||
 
@@ -8147,7 +8147,7 @@ visarūṃ kasā mī gurupādukāṃlā || 4 ||
 
 ananta mājhe aparādha koṭī |
 
-nāṇī marnīṃ, ghāluni sarva poṭīṃ |
+nāṇī manīṃ, ghāluni sarva poṭīṃ |
 
 prabodha karitāṃ śrama phāra jhālā |
 
@@ -8165,7 +8165,7 @@ mājhā ahambhāva ase śarīrīṃ |
 
 tathāpi to sadguru aṅgikārī |
 
-nāhīṃ marnīṃ alpa vikāra jyālā |
+nāhīṃ manīṃ alpa vikāra jyālā |
 
 visarūṃ kasā mī gurupādukāṃlā || 7 ||
 
@@ -8181,7 +8181,7 @@ jayā vānitāṃ vānitāṃ vedavāṇī |
 
 mhaṇe ‘neti netī’ ti, lāje durūnī |
 
-navhe anta nā pāra jyācyā rupālā |
+navhe anta nā pāra jyācyā rūpālā |
 
 visarūṃ kasā mī gurupādukāṃlā || 9 ||
 
@@ -8380,7 +8380,7 @@ jetheṃ pāhoṃ tetheṃ rāghobāceṃ ṭhāṇa |
 
 karīṃ cāpabāṇa śobhatase || 2 ||
 
-rāma mājhe marnīṃ rāma mājhe dhyānīṃ |
+rāma mājhe manīṃ rāma mājhe dhyānīṃ |
 
 śobhe siṃhāsanīṃ rāma mājhā || 3 ||
 
@@ -8603,7 +8603,7 @@ uṭho āvaḍī bhaktipantheñci jātāṃ |
 
 raghūnāyakā māgaṇeṃ heñci ātāṃ || 2 ||
 
-marnīṃ vāsanā bhakti tūjhī karāvī |
+manīṃ vāsanā bhakti tūjhī karāvī |
 
 kṛpāḷūpaṇeṃ rāghaveṃ pūravāvī |
 
@@ -8635,7 +8635,7 @@ maja saṅkaṭīṃ soḍavāveṃ samarthā |
 
 raghūnāyakā māgaṇeṃ heñci ātāṃ || 6 ||
 
-marnīṃ kāmanā kalpanā te nasāvī |
+manīṃ kāmanā kalpanā te nasāvī |
 
 kubuddhī kuḍī vāsanā nīrasāvī |
 
@@ -8645,7 +8645,7 @@ raghūnāyakā māgaṇeṃ heñci ātāṃ || 7 ||
 
 samarthāpuḍheṃ kāya māgoṃ kaḷenā |
 
-durāśā marnīṃ baisalī he ḍhaḷenā |
+durāśā manīṃ baisalī he ḍhaḷenā |
 
 pure saṃśayo, nīrasīṃ sarva cintā |
 
@@ -8765,7 +8765,7 @@ navhe dhīra, nayanīṃ sadā nīra loṭe |
 
 udāsīna hā kāḷa koṭheṃ na kaṇṭhe || 3 ||
 
-avasthā marnīṃ lāgalī, kāya sāṅgoṃ |
+avasthā manīṃ lāgalī, kāya sāṅgoṃ |
 
 guṇīṃ guntalā heta, koṇāsa māgoṃ |
 
@@ -8789,7 +8789,7 @@ bahūtāmmadheṃ cūkatāṃ tūka tūṭe |
 
 udāsīna hā kāḷa koṭheṃ na kaṇṭhe || 6 ||
 
-samarthā marnīṃ sāṇḍi mājhī nasāvī |
+samarthā manīṃ sāṇḍi mājhī nasāvī |
 
 sadā sarvadā bhaktacintā asāvī |
 
@@ -8842,7 +8842,7 @@ ghaḍīneṃ ghaḍī citta kītī dharāveṃ |
 
 raghūnāyakā kāya kaiseṃ karāveṃ ? || 2 ||
 
-avasthā marnīṃ hoya nānā parīñcī |
+avasthā manīṃ hoya nānā parīñcī |
 
 kitī kāya sāṅgoṃ gatī antarīñcī ? ||
 
@@ -8928,7 +8928,7 @@ sadā premarāsī tayā bheṭalāsī |
 
 tujhyā darśaneṃ sparśaneṃ puṇyarāsī |
 
-ahantā marnīṃ, śabdajñāneṃ buḍāloṃ |
+ahantā manīṃ, śabdajñāneṃ buḍāloṃ |
 
 tujhā dāsa mī vyartha janmāsi āloṃ || 3 ||
 
@@ -9011,7 +9011,7 @@ hāci subodha gurūñcā, kheḷāaisā prapañca mānāvā || 8 ||
 
 dātā rāma sukhācā, saṃsārā māna tūṃ prabhūsevā |
 
-hāci subodha gurūñcā, santoṣā sarvadā marnīṃ ṭhevā || 9 ||
+hāci subodha gurūñcā, santoṣā sarvadā manīṃ ṭhevā || 9 ||
 
 svārtha kharā sādhā re, nitya tumhī nāmagāyanīṃ jāgā |
 
@@ -9661,7 +9661,7 @@ kartavyāce pālana rāma
 
 śrīrāma jayarāma jayajaya rāma
 
-du:kha nivāraka āhe rāma
+duḥkha nivāraka āhe rāma
 
 śrīrāma jayarāma jayajaya rāma ||
 

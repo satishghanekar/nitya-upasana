@@ -3,7 +3,7 @@ title: मंगळवार – उदासीन हे वृत्ति
 title-en: Tuesday – Udasin He Vrutti
 language: mr
 lines: 37
-letters: 877
+letters: 871
 ---
 [1]
 उदासीन हे वृत्ति जीवीं धरावी ।
@@ -26,8 +26,8 @@ Utho Aavadi Bhaktipanthenchi Jatan |
 Raghunayaka Maganen Henchi Aatan
 
 [3]
-मर्नीं वासना भक्ति तूझी करावी ।
-Marnin Vasana Bhakti Tujhi Karavi |
+मनीं वासना भक्ति तूझी करावी ।
+Manin Vasana Bhakti Tujhi Karavi |
 कृपाळूपणें राघवें पूरवावी ।
 Krupalupanen Raghaven Puravavi |
 वसावें मज अंतरीं नाम घेतां ।
@@ -66,8 +66,8 @@ Maj Sankatin Sodavaven Samartha |
 Raghunayaka Maganen Henchi Aatan
 
 [7]
-मर्नीं कामना कल्पना ते नसावी ।
-Marnin Kamana Kalpana Te Nasavi |
+मनीं कामना कल्पना ते नसावी ।
+Manin Kamana Kalpana Te Nasavi |
 कुबुद्धी कुडी वासना नीरसावी ।
 Kubuddhi Kudi Vasana Nirasavi |
 नको संशयो, ¦तोडिं संसारव्यथा ।
@@ -78,8 +78,8 @@ Raghunayaka Maganen Henchi Aatan
 [8]
 समर्थापुढें काय मागों कळेना ।
 Samarthapudhen Kay Magon Kalena |
-दुराशा मर्नीं बैसली हे ढळेना ।
-Durasha Marnin Baisali He Dhalena |
+दुराशा मनीं बैसली हे ढळेना ।
+Durasha Manin Baisali He Dhalena |
 पुरे संशयो, ¦नीरसीं सर्व चिंता ।
 Pure Sanshayo, ¦Nirasin Sarva Chinta |
 रघूनायका मागणें हेंचि आतां

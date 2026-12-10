@@ -4,7 +4,7 @@ title-en: Thursday – Samadhan Sadhujanacheni Yogen
 language: mr
 stanza-numbers: as-written
 lines: 41
-letters: 945
+letters: 941
 ---
 [1]
 समाधान साधूजनाचेनि योगें ।
@@ -37,8 +37,8 @@ Navhe Dhir, ¦Nayanin Sada Nir Lote |
 Udasin Ha Kal Kothen Na Kanthe || 3 ||
 
 [4]
-अवस्था मर्नीं लागली, ¦काय सांगों ।
-Avastha Marnin Lagali, ¦Kay Sangon |
+अवस्था मनीं लागली, ¦काय सांगों ।
+Avastha Manin Lagali, ¦Kay Sangon |
 गुणीं गुंतला हेत, ¦कोणास मागों ।
 Gunin Guntala Het, ¦Konas Magon |
 बहूसाल भेटावया प्राण फूटे ।
@@ -67,8 +67,8 @@ Bahutammadhen Chukatan Tuk Tute |
 Udasin Ha Kal Kothen Na Kanthe || 6 ||
 
 [7]
-समर्था मर्नीं सांडि माझी नसावी ।
-Samartha Marnin Sandi Majhi Nasavi |
+समर्था मनीं सांडि माझी नसावी ।
+Samartha Manin Sandi Majhi Nasavi |
 सदा सर्वदा भक्तचिंता असावी ।
 Sada Sarvada Bhaktachinta Asavi |
 घडेना तुझा योग हा, ¦प्राप्त खोटें ।

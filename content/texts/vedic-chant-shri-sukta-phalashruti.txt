@@ -6,7 +6,7 @@ layout: lines
 stanza-numbers: as-written
 credit: source rigveda | खिलसूक्त, नंतरच्या श्लोकांसह | Khila Sukta, with later verses
 lines: 49
-letters: 1957
+letters: 1961
 ---
 [note: फलश्रुति | Phalashruti]
 
@@ -111,8 +111,8 @@ Vishnupatnim Kshamam Devim Madhavim Madhavapriyam |
 Vishnoh Priyasakhimm Devim Namamyachyutavallabham ||
 
 [17]
-महालक्ष्मी च विद्महे विष्णुपत्नी च धीमही ।
-Mahalakshmi Cha Vidmahe Vishnupatni Cha Dhimahi |
+महालक्ष्म्यै च विद्महे विष्णुपत्न्यै च धीमहि ।
+Mahalakshmyai Cha Vidmahe Vishnupatnyai Cha Dhimahi |
 तन्नो लक्ष्मीः प्रचोदयात् ॥
 Tanno Lakshmih Prachodayat ||
 

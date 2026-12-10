@@ -4,7 +4,7 @@ title-en: Ananyata Maj Ghado Svanandarupin
 language: mr
 stanza-numbers: as-written
 lines: 104
-letters: 2329
+letters: 2327
 ---
 [1]
 अनन्यता मज घडो स्वानंदरूपीं ।
@@ -241,8 +241,8 @@ Jethen Pahon Tethen Raghobachen Than |
 Karin Chapaban Shobhatase || 2 ||
 
 [24]
-राम माझे मर्नीं राम माझे ध्यानीं ।
-Ram Majhe Marnin Ram Majhe Dhyanin |
+राम माझे मनीं राम माझे ध्यानीं ।
+Ram Majhe Manin Ram Majhe Dhyanin |
 शोभे सिंहासनीं राम माझा ॥ ३ ॥
 Shobhe Sinhasanin Ram Majha || 3 ||
 

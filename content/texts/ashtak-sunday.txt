@@ -3,7 +3,7 @@ title: रविवार – असंख्यात ते भक्त
 title-en: Sunday – Asankhyat Te Bhakta
 language: mr
 lines: 33
-letters: 827
+letters: 825
 ---
 [1]
 असंख्यात ते भक्त होऊनि गेले ।
@@ -30,8 +30,8 @@ Tujha Das Mi Vyartha Janmasi Aalon
 Sada Premarasi Taya Bhetalasi |
 तुझ्या दर्शनें स्पर्शनें पुण्यरासी ।
 Tujhya Darshanen Sparshanen Punyarasi |
-अहंता मर्नीं, ¦शब्दज्ञानें बुडालों ।
-Ahanta Marnin, ¦Shabdadnyanen Budalon |
+अहंता मनीं, ¦शब्दज्ञानें बुडालों ।
+Ahanta Manin, ¦Shabdadnyanen Budalon |
 तुझा दास मी व्यर्थ जन्मासि आलों
 Tujha Das Mi Vyartha Janmasi Aalon
 

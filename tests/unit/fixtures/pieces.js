@@ -878,7 +878,7 @@ window.CONTENT = {
       },
       "lines": [
        {
-        "mr": "जय जय श्री गणराज विद्या सुखदाता ।",
+        "mr": "जय जय श्री गणराज विद्यासुखदाता ।",
         "en": "Jai Jai Shri Ganraj Vidyasukhdata |"
        },
        {
@@ -928,7 +928,7 @@ window.CONTENT = {
         {
          "l": "s2l5",
          "rf": true,
-         "mr": "जय जय श्री गणराज विद्या सुखदाता ।",
+         "mr": "जय जय श्री गणराज विद्यासुखदाता ।",
          "en": "Jai Jai Shri Ganraj Vidyasukhdata |"
         },
         {
@@ -981,7 +981,7 @@ window.CONTENT = {
         {
          "l": "s2l12",
          "rf": true,
-         "mr": "जय जय श्री गणराज विद्या सुखदाता ।",
+         "mr": "जय जय श्री गणराज विद्यासुखदाता ।",
          "en": "Jai Jai Shri Ganraj Vidyasukhdata |"
         },
         {
@@ -1034,7 +1034,7 @@ window.CONTENT = {
         {
          "l": "s2l19",
          "rf": true,
-         "mr": "जय जय श्री गणराज विद्या सुखदाता ।",
+         "mr": "जय जय श्री गणराज विद्यासुखदाता ।",
          "en": "Jai Jai Shri Ganraj Vidyasukhdata |"
         },
         {
