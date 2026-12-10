@@ -3,7 +3,7 @@ title: शुक्रवार – उदासीन हा काळ
 title-en: Friday – Udasin Ha Kal
 language: mr
 lines: 17
-letters: 383
+letters: 381
 ---
 [1]
 उदासीन हा काळ जातो कळेना ।
@@ -26,8 +26,8 @@ Ghadinen Ghadi Chitta Kiti Dharaven |
 Raghunayaka Kay Kaisen Karaven ?
 
 [3]
-अवस्था मर्नीं होय नाना परींची ।
-Avastha Marnin Hoy Nana Parinchi |
+अवस्था मनीं होय नाना परींची ।
+Avastha Manin Hoy Nana Parinchi |
 किती काय सांगों गती अंतरींची ? ॥
 Kiti Kay Sangon Gati Antarinchi ? ||
 विवेकेंचि या मानसा आवरावें ।

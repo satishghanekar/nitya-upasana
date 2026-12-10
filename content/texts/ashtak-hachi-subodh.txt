@@ -4,7 +4,7 @@ title-en: Hachi Subodh Guruncha
 language: mr
 stanza-numbers: as-written
 lines: 28
-letters: 986
+letters: 984
 ---
 [1]
 नाम सदा बोलावें, ¦गावें भावें, ¦जनांसि सांगावें ।
@@ -57,8 +57,8 @@ Hachi Subodh Guruncha, ¦Khelaisa Prapanch Manava || 8 ||
 [9]
 दाता राम सुखाचा, ¦संसारा मान तूं प्रभूसेवा ।
 Data Ram Sukhacha, ¦Sansara Man Tun Prabhuseva |
-हाचि सुबोध गुरूंचा, ¦संतोषा सर्वदा मर्नीं ठेवा ॥ ९ ॥
-Hachi Subodh Guruncha, ¦Santosha Sarvada Marnin Theva || 9 ||
+हाचि सुबोध गुरूंचा, ¦संतोषा सर्वदा मनीं ठेवा ॥ ९ ॥
+Hachi Subodh Guruncha, ¦Santosha Sarvada Manin Theva || 9 ||
 
 [10]
 स्वार्थ खरा साधा रे, ¦नित्य तुम्ही नामगायनीं जागा ।

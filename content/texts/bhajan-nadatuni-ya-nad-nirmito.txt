@@ -4,7 +4,7 @@ title-en: Nadatuni Ya Nad Nirmito
 language: mr
 stanza-numbers: as-written
 lines: 119
-letters: 2138
+letters: 2139
 ---
 [1]
 नादातुनी या नाद निर्मितो
@@ -141,7 +141,7 @@ Shriram Jayaram Jayajay Ram ||
 Kartavyache Palan Ram
 श्रीराम जयराम जयजय राम
 Shriram Jayaram Jayajay Ram
-दु:ख निवारक आहे राम
+दुःख निवारक आहे राम
 Duhkh Nivarak Aahe Ram
 श्रीराम जयराम जयजय राम ॥
 Shriram Jayaram Jayajay Ram ||

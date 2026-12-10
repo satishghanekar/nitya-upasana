@@ -10,7 +10,7 @@ lines: 15
 letters: 488
 ---
 [dhrupad]
-जय जय श्री गणराज विद्या सुखदाता ।
+जय जय श्री गणराज विद्यासुखदाता ।
 Jai Jai Shri Ganraj Vidyasukhdata |
 धन्य तुम्हारा दर्शन मेरा मन रमता ।
 Dhanya Tumhara Darshan Mera Man Ramata |

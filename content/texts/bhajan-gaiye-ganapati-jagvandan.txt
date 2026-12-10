@@ -3,66 +3,56 @@ title: गाइये गणपति जगवंदन
 title-en: Gaiye Ganapati Jagavandan
 language: hi
 stanza-numbers: as-written
-refrain-blocks: 2
 credit: author tulsidas
 recording: [Jagjit Singh](https://www.youtube.com/watch?v=aASYnk-eaXI&t=15)
-lines: 22
-letters: 457
+lines: 19
+letters: 424
 ---
-[1]
-[lead]
+[once]
+[together]
 गाइये गणपति जगवंदन
 Gaiye Ganapati Jagavandan
-[chorus]
-गाइये गणपति जगवंदन ॥
-Gaiye Ganapati Jagavandan ||
+
+[1]
+[together]
+शंकर सुवन भवानी नंदन, ¦गाइये गणपति जगवंदन ॥
+Shankar Suvan Bhavani Nandan, ¦Gaiye Ganapati Jagavandan ||
 
 [2]
 [lead]
-शंकर सुवन भवानी नंदन
-Shankar Suvan Bhavani Nandan
+सिद्धि सदन गजवदन विनायक
+Siddhi Sadan Gajvadan Vinayak
 [chorus]
-शंकर सुवन भवानी नंदन
-Shankar Suvan Bhavani Nandan
+सिद्धि सदन गजवदन विनायक
+Siddhi Sadan Gajvadan Vinayak
+[lead]
+कृपा सिंधु सुंदर सब लायक
+Krupa Sindhu Sundar Sab Layak
+[chorus]
+कृपा सिंधु सुंदर सब लायक
+Krupa Sindhu Sundar Sab Layak
 [together]
-गाइये गणपति जगवंदन ॥
-Gaiye Ganapati Jagavandan ||
+शंकर सुवन भवानी नंदन, ¦गाइये गणपति जगवंदन ॥
+Shankar Suvan Bhavani Nandan, ¦Gaiye Ganapati Jagavandan ||
 
 [3]
 [lead]
-सिद्धि सदन गजवदन विनायक
-Siddhi Sadan Gajvadan Vinayak
+मोदक प्रिय मुद मंगल दाता
+Modak Priya Mud Mangal Data
 [chorus]
-सिद्धि सदन गजवदन विनायक
-Siddhi Sadan Gajvadan Vinayak
+मोदक प्रिय मुद मंगल दाता
+Modak Priya Mud Mangal Data
 [lead]
-कृपा सिंधु सुंदर सब लायक
-Krupa Sindhu Sundar Sab Layak
+विद्या वारिधि बुद्धि विधाता
+Vidya Varidhi Buddhi Vidhata
 [chorus]
-कृपा सिंधु सुंदर सब लायक
-Krupa Sindhu Sundar Sab Layak
+विद्या वारिधि बुद्धि विधाता
+Vidya Varidhi Buddhi Vidhata
 [together]
 शंकर सुवन भवानी नंदन, ¦गाइये गणपति जगवंदन ॥
 Shankar Suvan Bhavani Nandan, ¦Gaiye Ganapati Jagavandan ||
 
 [4]
-[lead]
-मोदक प्रिय मुद मंगल दाता
-Modak Priya Mud Mangal Data
-[chorus]
-मोदक प्रिय मुद मंगल दाता
-Modak Priya Mud Mangal Data
-[lead]
-विद्या वारिधि बुद्धि विधाता
-Vidya Varidhi Buddhi Vidhata
-[chorus]
-विद्या वारिधि बुद्धि विधाता
-Vidya Varidhi Buddhi Vidhata
-[together]
-शंकर सुवन भवानी नंदन, ¦गाइये गणपति जगवंदन ॥
-Shankar Suvan Bhavani Nandan, ¦Gaiye Ganapati Jagavandan ||
-
-[5]
 [lead]
 मांगत तुलसीदास कर जोरे
 Mangat Tulasidas Kar Jore
