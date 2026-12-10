@@ -95,7 +95,9 @@ export function compose(ids, lang, ordered) {
     .map(function (/** @type {any} */ g) {
       return g.pieces
         .map(function (/** @type {any} */ p) {
-          return w.renderPiece(p, C);
+          // a bhajan marked with who sings prints as printed bhajan books do, each line once and no one named
+          // (js/text/printed-once.js), in its place and with its number in this printout
+          return w.renderPiece(p.print ? Object.assign({}, p.print, { id: p.id, text: p.text, no: p.no }) : p, C);
         })
         .join("");
     })

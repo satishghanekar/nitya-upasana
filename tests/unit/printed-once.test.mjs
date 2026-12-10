@@ -1,0 +1,114 @@
+// A bhajan marked with who sings, as it is printed (js/text/printed-once.js): each line once, no one named, the refrain
+// at the top and the verses numbered, as an aarti is written. The app's printout and the printed book are both built
+// from it, so these tests are what keeps every word of a bhajan on paper.
+import { describe, expect, test } from "vitest";
+import { readFileSync, readdirSync } from "node:fs";
+import { parseText } from "../../js/text/format.js";
+import { marked, phrases, printedOnce } from "../../js/text/printed-once.js";
+
+const DIR = new URL("../../content/texts/", import.meta.url);
+const texts = readdirSync(DIR)
+  .filter((f) => f.endsWith(".txt"))
+  .map((f) => parseText(readFileSync(new URL(f, DIR), "utf8"), f));
+const bhajans = texts.filter(marked);
+
+const words = (p) => p.replace(/¦/g, "").replace(/\s+/g, " ").trim();
+/** a text's phrases in the order they are first sung, each once */
+const firstSung = (t) => [...new Set(t.blocks.flatMap((b) => b.lines.flatMap((l) => phrases(l.orig, "orig").map(words))))];
+
+const HEAD = "id: x\ntitle: क\ntitle-en: K\nlanguage: hi\n";
+const parse = (body, head = "") => parseText(HEAD + head + "---\n" + body);
+
+describe("every bhajan marked with who sings", () => {
+  test("there are some (the rest of this suite checks each)", () => {
+    expect(bhajans.length).toBeGreaterThan(0);
+  });
+  for (const t of bhajans)
+    describe(t.id, () => {
+      const p = printedOnce(t);
+      test("is written as an aarti: the refrain, then the verses numbered from 1, its refrain after every verse", () => {
+        expect(p.refrain).toBe("every-verse");
+        expect(p.blocks[0].kind).toBe("dhrupad");
+        expect(p.blocks.slice(1).map((b) => [b.kind, b.n])).toEqual(p.blocks.slice(1).map((_, i) => ["stanza", i + 1]));
+        expect(p.blocks.length).toBeGreaterThan(1);
+        expect(p.stanzaNumbers).toBeUndefined();
+      });
+      test("names no one", () => {
+        expect(marked(p)).toBe(false);
+      });
+      test("keeps every phrase, in the order it is first sung, and adds none", () => {
+        expect(firstSung(p)).toEqual(firstSung(t));
+      });
+      test("prints no line twice", () => {
+        const lines = p.blocks.flatMap((b) => b.lines.map((l) => words(l.orig.replace(/\s*[।॥]+\s*$/, ""))));
+        expect(lines.length).toBe(new Set(lines).size);
+      });
+      test("keeps each line's English beside it, phrase for phrase", () => {
+        for (const l of p.blocks.flatMap((b) => b.lines)) expect(phrases(l.en, "en").length, l.orig).toBe(phrases(l.orig, "orig").length);
+      });
+      test("ends each line with a danda and each block with a double one", () => {
+        for (const b of p.blocks)
+          b.lines.forEach((l, i) => {
+            const last = i === b.lines.length - 1;
+            expect(l.orig).toMatch(last ? / ॥$/ : / ।$/);
+            expect(l.en).toMatch(last ? / \|\|$/ : / \|$/);
+            expect(l.orig).not.toMatch(/,\s*[।॥]$/);
+          });
+      });
+    });
+});
+
+describe("the rule", () => {
+  test("a line sung by the lead, the chorus and everyone prints once; a block with nothing new is left out", () => {
+    const t = parse(
+      "[1]\n[lead]\nक ख\nKa Kha\n[chorus]\nक ख ॥\nKa Kha ||\n\n" +
+        "[2]\n[lead]\nग घ\nGa Gha\n[chorus]\nग घ\nGa Gha\n[together]\nक ख ॥\nKa Kha ||\n\n" +
+        "[3]\n[together]\nक ख\nKa Kha\nग घ ॥\nGa Gha ||\n",
+    );
+    const p = printedOnce(t);
+    expect(p.blocks.map((b) => b.lines.map((l) => l.orig))).toEqual([["क ख ॥"], ["ग घ ॥"]]);
+    expect(p.blocks.map((b) => b.lines.map((l) => l.en))).toEqual([["Ka Kha ||"], ["Ga Gha ||"]]);
+  });
+  test("a line that starts with phrases sung before keeps its new part, its English likewise", () => {
+    const t = parse("[1]\n[lead]\nक ख ॥\nKa Kha ||\n\n[2]\n[lead]\nग घ\nGa Gha\n[chorus]\nग घ, ¦च छ ॥\nGa Gha, ¦Cha Chha ||\n");
+    expect(printedOnce(t).blocks[1].lines.map((l) => [l.orig, l.en])).toEqual([
+      ["ग घ ।", "Ga Gha |"],
+      ["च छ ॥", "Cha Chha ||"],
+    ]);
+  });
+  test("once a line's new words start, the rest of it is printed as written, a phrase heard before included", () => {
+    const t = parse("[1]\n[lead]\nक ख, ग घ\nKa Kha, Ga Gha\n[chorus]\nच छ । ग घ ॥\nCha Chha | Ga Gha ||\n\n[2]\n[lead]\nज झ ॥\nJa Jha ||\n");
+    expect(printedOnce(t).blocks[0].lines.map((l) => l.orig)).toEqual(["क ख, ग घ ।", "च छ । ग घ ॥"]);
+  });
+  test("refrain-blocks: n makes the first n blocks the refrain", () => {
+    const t = parse("[1]\n[lead]\nक ख ॥\nKa Kha ||\n\n[2]\n[lead]\nग घ ॥\nGa Gha ||\n\n[3]\n[lead]\nच छ ॥\nCha Chha ||\n", "refrain-blocks: 2\n");
+    const p = printedOnce(t);
+    expect(p.blocks.map((b) => [b.kind, b.lines.map((l) => l.orig)])).toEqual([
+      ["dhrupad", ["क ख ।", "ग घ ॥"]],
+      ["stanza", ["च छ ॥"]],
+    ]);
+    expect(p.refrainBlocks).toBeUndefined();
+  });
+  test("a line ending with a comma ends with its danda alone", () => {
+    const t = parse("[1]\n[lead]\nक ख ॥\nKa Kha ||\n\n[2]\n[lead]\nग घ,\nGa Gha,\nच छ ॥\nCha Chha ||\n");
+    expect(printedOnce(t).blocks[1].lines.map((l) => [l.orig, l.en])).toEqual([
+      ["ग घ ।", "Ga Gha |"],
+      ["च छ ॥", "Cha Chha ||"],
+    ]);
+  });
+  test("a text not marked with who sings is printed as it is", () => {
+    const t = texts.find((x) => !marked(x));
+    expect(printedOnce(t)).toBe(t);
+  });
+});
+
+describe("the text files it reads", () => {
+  test("refrain-blocks is a whole number, for a text marked with who sings, leaving a verse after the refrain", () => {
+    expect(() => parse("[1]\n[lead]\nक ॥\nKa ||\n\n[2]\n[lead]\nख ॥\nKha ||\n", "refrain-blocks: two\n")).toThrow(/whole number/);
+    expect(() => parse("[1]\nक ॥\nKa ||\n\n[2]\nख ॥\nKha ||\n", "refrain-blocks: 1\n")).toThrow(/marked with who sings/);
+    expect(() => parse("[1]\n[lead]\nक ॥\nKa ||\n\n[2]\n[lead]\nख ॥\nKha ||\n", "refrain-blocks: 2\n")).toThrow(/no verse/);
+  });
+  test("a line of a text marked with who sings has as many phrases in English as in the original", () => {
+    expect(() => parse("[1]\n[lead]\nक, ख ॥\nKa Kha ||\n")).toThrow(/as many phrases/);
+  });
+});

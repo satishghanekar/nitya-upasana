@@ -242,37 +242,45 @@ async function printVande(page, prefs, layout = "as") {
   await page.emulateMedia({ media: "print" });
 }
 
-test("printed in the group view: the key, the chorus stepped in with its rule, together labelled @chromium-only", async ({ page }) => {
-  await printVande(page, SETUPS.marathi);
-  const pv = page.locator("#pv .pvs.pvwho");
-  await expect(pv).toHaveCount(1);
-  await expect(pv.locator(".pvwkey")).toHaveText("गायककोरससर्व");
-  const chorus = pv.locator(".pvl.pvw-chorus").first();
-  expect(await style(chorus, "border-inline-start-width")).toBe("2px");
-  expect(parseFloat(await style(chorus, "margin-inline-start"))).toBeGreaterThan(10);
-  expect(await style(pv.locator(".pvl.pvw-lead").first(), "border-inline-start-width")).toBe("0px");
-  const tog = pv.locator(".pvl.pvw-together .pvtog");
-  await expect(tog.first()).toHaveText("सर्व");
-  // only where together's turn starts: Vande's last stanza sings it six lines running, labelled once
-  expect(await tog.count()).toBe(1);
-  // every line of the text is printed, the labels aside
-  expect(await pv.locator(".pvl").count()).toBe(32);
-});
+// On paper a bhajan prints as printed bhajan books do (Satish, 2026-12-10; js/text/printed-once.js): each line once and
+// no one named, the refrain at the top and its cue after every verse, as an aarti prints, in whichever view the page is
+for (const sing of ["group", "solo"])
+  test(`printed in the ${sing} view: each line once, no one named, the refrain at the top and after every verse @chromium-only`, async ({ page }) => {
+    await printVande(page, { ...SETUPS.marathi, sing });
+    const pv = page.locator("#pv .pvs");
+    await expect(pv).toHaveCount(1);
+    // no key, no labels, no chorus line stepped in
+    await expect(page.locator("#pv .pvwkey, #pv .pvtog, #pv [class*='pvw-'], #pv .pvwcell")).toHaveCount(0);
+    // the refrain once, at the top
+    await expect(pv.locator(".pvref .pvl")).toHaveText(["वंदे गणपति विघ्नविनाशन, हे लंबोदर गजानना ॥"]);
+    // the three verses, each line once, numbered, each followed by the refrain's cue
+    const lines = await pv.locator(".pvl").allTextContents();
+    // (without the zero-width break marks, ¦ in the file)
+    expect(
+      lines.map((l) =>
+        l
+          .replace(/\u200b/g, "")
+          .replace(/\s+/g, " ")
+          .trim(),
+      ),
+    ).toEqual([
+      "वंदे गणपति विघ्नविनाशन, हे लंबोदर गजानना ॥",
+      "रिद्धि सिद्धि के दाता तुम हो, हे शशिशेखर नंदना ॥ १ ॥",
+      "जो ध्यावे वांछित फल पावे ।",
+      "अग्रदेव तुम्हें वंदना ॥ २ ॥",
+      "काम क्रोध मद लोभ आदि हरो ।",
+      "निर्विकार निर्मल मना ॥ ३ ॥",
+    ]);
+    await expect(pv.locator(".pvnote")).toHaveCount(3);
+  });
 
-test("printed side by side in the group view: the original's cell steps in on a chorus row @chromium-only", async ({ page }) => {
+test("printed side by side: each line once beside its English, no one named @chromium-only", async ({ page }) => {
   await printVande(page, SETUPS.both, "side");
-  const row = page.locator("#pv .pvs.pvwho tr.pvw-chorus").first();
-  await expect(row).toBeVisible();
-  const cell = row.locator("td").first().locator(".pvwcell");
-  expect(await style(cell, "border-inline-start-width")).toBe("2px");
-  expect(parseFloat(await style(cell, "margin-inline-start"))).toBeGreaterThan(10);
-  await expect(page.locator("#pv .pvwkey")).toHaveText("गायककोरससर्व");
-});
-
-test("printed in the solo view: as one person sings it @chromium-only", async ({ page }) => {
-  await printVande(page, { ...SETUPS.marathi, sing: "solo" });
-  await expect(page.locator("#pv .pvs")).toHaveCount(1);
-  await expect(page.locator("#pv .pvwho, #pv .pvwkey, #pv .pvtog, #pv .pvw-chorus")).toHaveCount(0);
+  await expect(page.locator("#pv .pvwkey, #pv .pvtog, #pv [class*='pvw-'], #pv .pvwcell")).toHaveCount(0);
+  const rows = await page.locator("#pv .pvs tr.pvrow").evaluateAll((rs) => rs.map((r) => r.textContent.replace(/\s+/g, " ").trim()));
+  expect(rows).toHaveLength(6);
+  expect(new Set(rows).size).toBe(6);
+  expect(rows[0]).toContain("Vande Ganapati Vighnavinashan, He Lambodar Gajanana");
 });
 
 // Pictures for a person to look at (not compared): WHO_SHOTS=<folder> npx playwright test who-sings

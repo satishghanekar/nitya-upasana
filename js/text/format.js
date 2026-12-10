@@ -37,11 +37,13 @@
  * @typedef {{
  *   id: string, title: string, titleEn: string, language: string, lines?: number, letters?: number,
  *   legacyId?: string, lineIds?: string, lineIdExceptions?: Record<string, string>,
- *   refrain: "every-verse" | "always" | "none", refrainFirst?: boolean, layout?: "prose" | "lines", stanzaNumbers?: "as-written", partName?: string,
+ *   refrain: "every-verse" | "always" | "none", refrainFirst?: boolean, layout?: "prose" | "lines", stanzaNumbers?: "as-written", refrainBlocks?: number, partName?: string,
  *   credit?: TextCredit, versionName?: string, recording?: string,
  *   blocks: Block[]
  * }} Text
  */
+
+import { phrases } from "./printed-once.js";
 
 // Header fields: [name in the file, property of Text, required]. Also the order formatText() writes them in.
 /** @type {[string, keyof Text, boolean][]} */
@@ -57,6 +59,8 @@ const FIELDS = [
   ["refrain-before-first", "refrainFirst", false],
   ["layout", "layout", false],
   ["stanza-numbers", "stanzaNumbers", false],
+  // a text marked with who sings, printed (js/text/printed-once.js): its refrain is its first n blocks, not just the first
+  ["refrain-blocks", "refrainBlocks", false],
   ["part-name", "partName", false],
   // who or what it comes from (CREDIT below): "author samarth-ramdas", "source rigveda | मण्डल ९ | Mandala 9"
   ["credit", "credit", false],
@@ -165,8 +169,9 @@ export function parseText(raw, name) {
       if (c && c[3]) cr.also = c[3];
       if (c && c[4]) cr.detail = { mr: c[4], en: c[5] };
       t[prop] = cr;
-    } else if (key === "lines" || key === "letters") {
-      if (!/^[1-9][0-9]*$/.test(val)) fail(at, key + " is a whole number (npm run texts writes it)");
+    } else if (key === "lines" || key === "letters" || key === "refrain-blocks") {
+      if (!/^[1-9][0-9]*$/.test(val))
+        fail(at, key === "refrain-blocks" ? "refrain-blocks is a whole number" : key + " is a whole number (npm run texts writes it)");
       t[prop] = Number(val);
     } else if (key === "refrain-before-first") {
       if (val !== "yes") fail(at, 'refrain-before-first can only be "yes"');
@@ -260,6 +265,16 @@ export function parseText(raw, name) {
   }
   close(rows.length);
   if (marked && unmarked) fail(file, "a text marked with who sings has [lead], [chorus] or [together] before the first line pair of every block");
+  // printed each phrase once (js/text/printed-once.js), the English line keeping the same phrases as the original
+  if (marked)
+    t.blocks.forEach(function (/** @type {Block} */ b) {
+      b.lines.forEach(function (l) {
+        if (phrases(l.orig, "orig").length !== phrases(l.en, "en").length)
+          fail(file, 'a line of a text marked with who sings has as many phrases (between commas) in English as in the original: "' + l.orig + '"');
+      });
+    });
+  if (t.refrainBlocks && !marked) fail(file, "refrain-blocks is for a text marked with who sings");
+  if (t.refrainBlocks && t.refrainBlocks >= t.blocks.length) fail(file, "refrain-blocks leaves no verse after the refrain");
 
   // How the blocks fit the refrain pattern
   /** @type {Block[]} */
