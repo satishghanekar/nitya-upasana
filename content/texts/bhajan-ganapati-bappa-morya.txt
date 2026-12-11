@@ -3,7 +3,6 @@ title: गणपती बाप्पा मोरया
 title-en: Ganapati Bappa Morya
 language: mr
 stanza-numbers: as-written
-refrain-lines: 1
 credit: source jagjit-singh-shri-ganesh
 recording: [Jagjit Singh](https://www.youtube.com/watch?v=2zOJ9aZR-08&t=10)
 lines: 18

@@ -115,13 +115,18 @@ export function createWriter(o) {
       .split(k === "en" ? /[|,]/ : /[।॥,]/)[0]
       .replace(/\s+/g, " ")
       .trim();
+    // a one-line dhrupad printed only after the verses (refrain-on-paper: after-verses, .rf-after): the whole line
+    if (sec && sec.classList.contains("rf-after")) return bar(k) + " " + esc(head) + " " + bar(k);
     if (head.length > 36) {
       var words = head.split(" ");
       head = words[0];
       for (var i = 1; i < words.length && (head + " " + words[i]).length <= 30; i++) head += " " + words[i];
     }
-    var bar = '<span class="pvbar">' + (k === "en" ? "||" : "॥") + "</span>";
-    return bar + " " + esc(head + " …") + " " + bar;
+    return bar(k) + " " + esc(head + " …") + " " + bar(k);
+  }
+  /** a double danda, gold @param {string} k */
+  function bar(k) {
+    return '<span class="pvbar">' + (k === "en" ? "||" : "॥") + "</span>";
   }
   // A "↻ dhrupad" marker (not a note of the text's own)
   /** @param {Element} u */
@@ -171,6 +176,8 @@ export function createWriter(o) {
     // in the page's order: [once] lines and [note]s before the dhrupad at the top come first (.items.lead)
     [].forEach.call(sec.querySelectorAll(".rftop, .items > .item, .items > .rmk"), function (/** @type {HTMLElement} */ u) {
       var role = "";
+      // (a one-line dhrupad printed only after the verses has no box at the top: refrain-on-paper, .rf-after)
+      if (u.classList.contains("rftop") && sec.classList.contains("rf-after")) return;
       if (u.classList.contains("rftop")) role = once ? "refrain" : "";
       else if (u.classList.contains("rmk") && u.classList.contains("nt")) {
         // a note of the text's own: "↻ ३ वेळा" (repeat the lines above) belongs to what is before it, a heading such
@@ -224,7 +231,7 @@ export function createWriter(o) {
   var DHRU_MARK = /(?:\s|&nbsp;)*(॥|\|\|)(?:\s|&nbsp;)*[^\s&;.॥|<>]{1,4}\.(?:\s|&nbsp;)*(?:॥|\|\|)\s*$/;
   // The lines of a part (a stanza, the dhrupad, a line said once) in a language: each as written, with the stanza
   // number the page adds; a dhrupad line inside a stanza only when the dhrupad is said after every verse
-  /** @param {HTMLElement} u @param {string} k @returns {{ html: string, rf: boolean }[]} */
+  /** @param {HTMLElement} u @param {string} k @returns {{ html: string, rf: boolean, all: boolean }[]} */
   function linesOf(u, k) {
     var v = u.querySelector(".verse");
     if (!v) return [];
@@ -240,11 +247,13 @@ export function createWriter(o) {
           // (|| Dhr. ||, or धृ in the letters it is shown in) as the aarti books write it (Satish, 2026-12-11)
           html: p.innerHTML.replace(DHRU_MARK, "&nbsp;$1"),
           rf: p.classList.contains("rf") || u.classList.contains("rf"),
+          // a bhajan's line sung by everyone (or the chorus, where Solo keeps them), red on paper (Satish, 2026-12-11)
+          all: !!p.getAttribute("data-who"),
         };
       });
   }
-  // A bhajan marked with who sings prints as printed bhajan books do, each line once and no one named: compose()
-  // builds it from its printed piece (js/text/printed-once.js), written as an aarti is, so nothing here is about who sings
+  // A bhajan marked with who sings prints whole, as its solo singer sings it: compose() builds it from its printed piece
+  // (js/text/printed-solo.js), so here only its lines sung by everyone are marked, printed red (linesOf, .pvall)
   // how a part prints: the dhrupad at the top and a [dhrupad bold] block bold, a repeated dhrupad lighter
   /** @param {HTMLElement} u */
   function look(u) {
@@ -273,7 +282,7 @@ export function createWriter(o) {
       // the dhrupad at the top: its lines in a box as wide as they are, the line beside it hugging them (.pvrefin)
       var top = u.classList.contains("rftop") ? st.appendChild(mk("div", "pvrefin")) : st;
       linesOf(u, k).forEach(function (l) {
-        var p = inLang("p", "pvl" + (l.rf ? " pvrf" : ""), k, l.html);
+        var p = inLang("p", "pvl" + (l.rf ? " pvrf" : "") + (l.all ? " pvall" : ""), k, l.html);
         glue(p);
         (l.rf && !look(u) ? rf : top).appendChild(p);
       });
@@ -414,7 +423,15 @@ export function createWriter(o) {
       var a = linesOf(u, "mr"),
         e = linesOf(u, "en");
       a.forEach(function (l, i) {
-        var tr = mk("tr", "pvrow" + look(u) + (l.rf ? " pvrf" : "") + (i === a.length - 1 ? " pvend" : "") + (u.classList.contains("rftop") ? " pvref" : ""));
+        var tr = mk(
+          "tr",
+          "pvrow" +
+            look(u) +
+            (l.rf ? " pvrf" : "") +
+            (l.all ? " pvall" : "") +
+            (i === a.length - 1 ? " pvend" : "") +
+            (u.classList.contains("rftop") ? " pvref" : ""),
+        );
         order.forEach(function (k, j) {
           var td = inLang("td", "", k, k === "en" ? (e[i] ? e[i].html : "") : l.html);
           glue(td);

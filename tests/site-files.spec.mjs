@@ -134,7 +134,7 @@ test("the scripts, styles and page stay within their size budget", () => {
   // mode, a recording played here, js/features/play.js, js/features/youtube.js and js/core/play-queue.js, and its words
   // in five languages, 469.8 KB then; 472.5 KB since 2026-11-27: Play in the app as a setting, off unless turned on, its
   // words in five languages, and pinch keeping a letter rather than a space, 471.35 KB then; 476 KB since 2026-12-09: a
-  // bhajan printed each line once, js/text/printed-once.js, as in Sankathara Chaturthi, 474.73 KB then on a Mac; 477 KB
+  // bhajan printed each line once, js/text/printed-once.js then, as in Sankathara Chaturthi, 474.73 KB then on a Mac; 477 KB
   // since 2026-12-11: the printout as the printed book, the dhrupad's opening words after each verse, 476.09 KB then)
   expect(gz([...parts.scripts, ...parts.modules]), "scripts, gzip bytes").toBeLessThanOrEqual(477_000);
   // (71 KB since 2026-11-02: every size of the menus and labels named, from one scale in css/01-theme.css; 72 KB since

@@ -42,7 +42,9 @@ for (const W of [
         // side by side, the dhrupad's cue after a verse: a cell per language, each centred in its own column and in
         // its own language (Satish, 2026-12-11)
         cues: [...pv.querySelectorAll(".pvt tr.pvcuerow")].map((tr) =>
-          [...tr.cells].map((td) => (css(td).textAlign === "center" ? "" : "not centred ") + (/…/.test(td.textContent || "") ? "" : "no words")).join(""),
+          [...tr.cells]
+            .map((td) => (css(td).textAlign === "center" ? "" : "not centred ") + (/…|॥|\|\|/.test(td.textContent || "") ? "" : "no words"))
+            .join(""),
         ),
       };
     });

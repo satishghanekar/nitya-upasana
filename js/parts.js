@@ -37,7 +37,7 @@ var SITE_PARTS = (function () {
     "text/load",
     "text/content",
     "text/format",
-    "text/printed-once",
+    "text/printed-solo",
     "text/outline",
     "store/db",
     "store/migrate",
