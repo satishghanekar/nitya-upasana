@@ -37,7 +37,7 @@
  * @typedef {{
  *   id: string, title: string, titleEn: string, language: string, lines?: number, letters?: number,
  *   legacyId?: string, lineIds?: string, lineIdExceptions?: Record<string, string>,
- *   refrain: "every-verse" | "always" | "none", refrainFirst?: boolean, layout?: "prose" | "lines", stanzaNumbers?: "as-written", refrainBlocks?: number, partName?: string,
+ *   refrain: "every-verse" | "always" | "none", refrainFirst?: boolean, layout?: "prose" | "lines", stanzaNumbers?: "as-written", refrainBlocks?: number, refrainLines?: number, partName?: string,
  *   credit?: TextCredit, versionName?: string, recording?: string,
  *   blocks: Block[]
  * }} Text
@@ -61,6 +61,8 @@ const FIELDS = [
   ["stanza-numbers", "stanzaNumbers", false],
   // a text marked with who sings, printed (js/text/printed-once.js): its refrain is its first n blocks, not just the first
   ["refrain-blocks", "refrainBlocks", false],
+  // or its first n lines, when the first block goes on with the first verse (वंदे गणपति विघ्नविनाशन)
+  ["refrain-lines", "refrainLines", false],
   ["part-name", "partName", false],
   // who or what it comes from (CREDIT below): "author samarth-ramdas", "source rigveda | मण्डल ९ | Mandala 9"
   ["credit", "credit", false],
@@ -169,9 +171,8 @@ export function parseText(raw, name) {
       if (c && c[3]) cr.also = c[3];
       if (c && c[4]) cr.detail = { mr: c[4], en: c[5] };
       t[prop] = cr;
-    } else if (key === "lines" || key === "letters" || key === "refrain-blocks") {
-      if (!/^[1-9][0-9]*$/.test(val))
-        fail(at, key === "refrain-blocks" ? "refrain-blocks is a whole number" : key + " is a whole number (npm run texts writes it)");
+    } else if (key === "lines" || key === "letters" || key === "refrain-blocks" || key === "refrain-lines") {
+      if (!/^[1-9][0-9]*$/.test(val)) fail(at, /^refrain-/.test(key) ? key + " is a whole number" : key + " is a whole number (npm run texts writes it)");
       t[prop] = Number(val);
     } else if (key === "refrain-before-first") {
       if (val !== "yes") fail(at, 'refrain-before-first can only be "yes"');
@@ -275,6 +276,14 @@ export function parseText(raw, name) {
     });
   if (t.refrainBlocks && !marked) fail(file, "refrain-blocks is for a text marked with who sings");
   if (t.refrainBlocks && t.refrainBlocks >= t.blocks.length) fail(file, "refrain-blocks leaves no verse after the refrain");
+  if (t.refrainLines && !marked) fail(file, "refrain-lines is for a text marked with who sings");
+  if (t.refrainLines && t.refrainBlocks) fail(file, "refrain-lines and refrain-blocks cannot go together");
+  if (t.refrainLines) {
+    var first = t.blocks.find(function (/** @type {Block} */ b) {
+      return b.kind !== "once";
+    });
+    if (!first || t.refrainLines >= first.lines.length) fail(file, "refrain-lines leaves no verse in the first block");
+  }
 
   // How the blocks fit the refrain pattern
   /** @type {Block[]} */
