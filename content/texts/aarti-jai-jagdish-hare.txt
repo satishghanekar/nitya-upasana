@@ -8,7 +8,7 @@ credit: author shardha-ram-phillauri
 lines: 30
 letters: 928
 ---
-[dhrupad]
+[1]
 ॐ जय जगदीश हरे, ¦स्वामी जय जगदीश हरे ।
 Om Jai Jagdish Hare, ¦Swami Jai Jagdish Hare |
 भक्तजनों के संकट, ¦दासजनों के संकट, ¦क्षण में दूर करे ।
@@ -16,7 +16,7 @@ Bhaktajanon Ke Sankat, ¦Daasjanon Ke Sankat, ¦Kshan Mein Door Kare |
 ॐ जय जगदीश हरे ॥
 Om Jai Jagdish Hare ||
 
-[1]
+[2]
 जो ध्यावे फल पावे, ¦दुःख बिनसे मन का, ¦स्वामी दुःख बिनसे मन का ।
 Jo Dhyave Phal Pave, ¦Dukh Binse Man Ka, ¦Swami Dukh Binse Man Ka |
 सुख सम्पति घर आवे, ¦सुख सम्पति घर आवे, ¦कष्ट मिटे तन का ।
@@ -24,7 +24,7 @@ Sukh Sampati Ghar Aave, ¦Sukh Sampati Ghar Aave, ¦Kasht Mite Tan Ka |
 ॐ जय जगदीश हरे ॥
 Om Jai Jagdish Hare ||
 
-[2]
+[3]
 मातपिता तुम मेरे, ¦शरण गहूँ किसकी, ¦स्वामी शरण गहूँ किसकी ।
 Matapita Tum Mere, ¦Sharan Gahoon Kiski, ¦Swami Sharan Gahoon Kiski |
 तुम बिन और न दूजा, ¦प्रभु बिन और न दूजा, ¦आस करूँ जिसकी ।
@@ -32,7 +32,7 @@ Tum Bin Aur Na Dooja, ¦Prabhu Bin Aur Na Dooja, ¦Aas Karoon Jiski |
 ॐ जय जगदीश हरे ॥
 Om Jai Jagdish Hare ||
 
-[3]
+[4]
 तुम पूरण परमात्मा, ¦तुम अन्तर्यामी, ¦स्वामी तुम अन्तर्यामी ।
 Tum Pooran Paramatma, ¦Tum Antaryami, ¦Swami Tum Antaryami |
 पार ब्रह्म परमेश्वर, ¦पार ब्रह्म परमेश्वर, ¦तुम सबके स्वामी ।
@@ -40,7 +40,7 @@ Paar Brahma Parmeshwar, ¦Paar Brahma Parmeshwar, ¦Tum Sabke Swami |
 ॐ जय जगदीश हरे ॥
 Om Jai Jagdish Hare ||
 
-[4]
+[5]
 तुम करुणा के सागर, ¦तुम पालन कर्ता, ¦स्वामी तुम पालन कर्ता ।
 Tum Karuna Ke Sagar, ¦Tum Paalan Karta, ¦Swami Tum Paalan Karta |
 मैं मूरख खल कामी, ¦मैं सेवक तुम स्वामी, ¦कृपा करो भर्ता ।
@@ -48,7 +48,7 @@ Main Moorakh Khal Kaami, ¦Main Sevak Tum Swami, ¦Krupa Karo Bharta |
 ॐ जय जगदीश हरे ॥
 Om Jai Jagdish Hare ||
 
-[5]
+[6]
 तुम हो एक अगोचर, ¦सबके प्राणपति, ¦स्वामी सबके प्राणपति ।
 Tum Ho Ek Agochar, ¦Sabke Pranpati, ¦Swami Sabke Pranpati |
 किस विधि मिलूँ दयामय, ¦किस विधि मिलूँ दयामय, ¦तुमको मैं कुमति ।
@@ -56,7 +56,7 @@ Kis Vidhi Miloon Dayamay, ¦Kis Vidhi Miloon Dayamay, ¦Tumko Main Kumati |
 ॐ जय जगदीश हरे ॥
 Om Jai Jagdish Hare ||
 
-[6]
+[7]
 दीनबन्धु दुःख हर्ता, ¦तुम रक्षक मेरे, ¦स्वामी तुम रक्षक मेरे ।
 Deenbandhu Dukh Harta, ¦Tum Rakshak Mere, ¦Swami Tum Rakshak Mere |
 अपने हाथ उठाओ, ¦अपने शरण लगाओ, ¦द्वार पड़ा तेरे ।
@@ -64,7 +64,7 @@ Apne Haath Uthao, ¦Apne Sharan Lagao, ¦Dwar Pada Tere |
 ॐ जय जगदीश हरे ॥
 Om Jai Jagdish Hare ||
 
-[7]
+[8]
 विषय विकार मिटाओ, ¦पाप हरो देवा, ¦स्वामी पाप हरो देवा ।
 Vishay Vikar Mitao, ¦Paap Haro Deva, ¦Swami Paap Haro Deva |
 श्रद्धा भक्ति बढ़ाओ, ¦श्रद्धा प्रेम बढ़ाओ, ¦सन्तन की सेवा ।
@@ -72,7 +72,7 @@ Shraddha Bhakti Badhao, ¦Shraddha Prem Badhao, ¦Santan Ki Seva |
 ॐ जय जगदीश हरे ॥
 Om Jai Jagdish Hare ||
 
-[8]
+[9]
 तन मन धन सब है तेरा, ¦स्वामी सब कुछ है तेरा ।
 Tan Man Dhan Sab Hai Tera, ¦Swami Sab Kuch Hai Tera |
 तेरा तुझको अर्पण, ¦तेरा तुझको अर्पण, ¦क्या लागे मेरा ।
@@ -80,7 +80,7 @@ Tera Tujhko Arpan, ¦Tera Tujhko Arpan, ¦Kya Laage Mera |
 ॐ जय जगदीश हरे ॥
 Om Jai Jagdish Hare ||
 
-[9]
+[10]
 श्री जगदीशजी की आरती जो कोई नर गावे, ¦स्वामी जो कोई नर गावे ।
 Shri Jagdishji Ki Aarti Jo Koi Nar Gave, ¦Swami Jo Koi Nar Gave |
 कहत शिवानन्द स्वामी, ¦मन वांछित फल पावे ।

@@ -6,7 +6,7 @@
 
 import { LEAD, P } from "../core/state.js";
 import { compose } from "./compose.js";
-import { DAYS, MONTHS, dv } from "../core/words.js";
+import { DAYS, MONTHS, dv, esc } from "../core/words.js";
 import { TAG_WORDS, tagFor } from "./select.js";
 import { menuWords } from "../core/strings.js";
 
@@ -69,7 +69,8 @@ export function createWriter(o) {
   // currentColor), never a background: Safari leaves backgrounds off the paper unless the reader asks for them
   /** @type {Record<string, string>} */
   var ORN = {
-    rule: '<svg viewBox="0 0 200 12" aria-hidden="true"><path d="M0 6H91M109 6H200" fill="none" stroke="currentColor" stroke-width="1"/><path d="M100 1.5 104.5 6 100 10.5 95.5 6z" fill="currentColor"/></svg>',
+    // two thin lines with a small lotus between them, as under a title in the printed book (Satish, 2026-12-11)
+    rule: '<svg viewBox="0 0 200 14" aria-hidden="true"><path d="M0 9H86M114 9H200" fill="none" stroke="currentColor" stroke-width=".8"/><path d="M100 2c3 3.5 3 6 0 9-3-3-3-5.5 0-9zM100 11c-3.5-.5-7-2.5-9-5.5 3.5.2 6.5 2 9 5.5zM100 11c3.5-.5 7-2.5 9-5.5-3.5.2-6.5 2-9 5.5z" fill="currentColor"/></svg>',
     end: '<svg viewBox="0 0 44 12" aria-hidden="true"><path d="M8 2 12 6 8 10 4 6zM22 1 27 6 22 11 17 6zM36 2 40 6 36 10 32 6z" fill="currentColor"/></svg>',
     lotus:
       '<svg viewBox="0 0 64 64" aria-hidden="true"><g fill="none" stroke="currentColor"><circle cx="32" cy="32" r="30" stroke-width="1.2"/><circle cx="32" cy="32" r="22" stroke-width=".8"/><path d="M32 12c6 10 6 14 0 20-6-6-6-10 0-20zM52 32c-10 6-14 6-20 0 6-6 10-6 20 0zM32 52c-6-10-6-14 0-20 6 6 6 10 0 20zM12 32c10-6 14-6 20 0-6 6-10 6-20 0z"/></g></svg>',
@@ -101,6 +102,31 @@ export function createWriter(o) {
   function note(host, k) {
     var h = part(host, k);
     return k === "en" ? h : h.replace(/^\s*↻\s*/, "");
+  }
+  // The dhrupad's cue after a stanza, as the printed book has it (Satish, 2026-12-11): its opening words and "…"
+  // between dandas, ॥ गणपती बाप्पा मोरया … ॥, in place of the word ध्रुपद; a long first phrase cut after whole words
+  /** @param {Element} host  the "↻ dhrupad" marker @param {string} k "mr" or "en" */
+  function cue(host, k) {
+    var sec = host.closest("section"),
+      first = sec && sec.querySelector(".rftop .verse > ." + k + " > p");
+    if (!first) return note(host, k);
+    var head = (first.textContent || "")
+      .replace(/[\u200b\u00ad]/g, "")
+      .split(k === "en" ? /[|,]/ : /[।॥,]/)[0]
+      .replace(/\s+/g, " ")
+      .trim();
+    if (head.length > 36) {
+      var words = head.split(" ");
+      head = words[0];
+      for (var i = 1; i < words.length && (head + " " + words[i]).length <= 30; i++) head += " " + words[i];
+    }
+    var bar = '<span class="pvbar">' + (k === "en" ? "||" : "॥") + "</span>";
+    return bar + " " + esc(head + " …") + " " + bar;
+  }
+  // A "↻ dhrupad" marker (not a note of the text's own)
+  /** @param {Element} u */
+  function isCue(u) {
+    return u.classList.contains("rmk") && !u.classList.contains("nt");
   }
   // An element's text in a language, marked with its language (lang, for the fonts: css/15-print.css)
   /** @param {string} tag @param {string} cls @param {string} k "mr" or "en" @param {string} html */
@@ -194,6 +220,8 @@ export function createWriter(o) {
     if (head.length || last) out.push((last ? [last] : []).concat(head));
     return out;
   }
+  // "॥ धृ. ॥" at a line's end: a danda, a short word with a full stop, a danda (in any letters, fixed spaces or not)
+  var DHRU_MARK = /(?:\s|&nbsp;)*(॥|\|\|)(?:\s|&nbsp;)*[^\s&;.॥|<>]{1,4}\.(?:\s|&nbsp;)*(?:॥|\|\|)\s*$/;
   // The lines of a part (a stanza, the dhrupad, a line said once) in a language: each as written, with the stanza
   // number the page adds; a dhrupad line inside a stanza only when the dhrupad is said after every verse
   /** @param {HTMLElement} u @param {string} k @returns {{ html: string, rf: boolean }[]} */
@@ -208,7 +236,9 @@ export function createWriter(o) {
       })
       .map(function (/** @type {HTMLElement} */ p) {
         return {
-          html: p.innerHTML,
+          // the dhrupad ends with a plain danda on paper: its box and the cues say it is the dhrupad, so no "॥ धृ. ॥"
+          // (|| Dhr. ||, or धृ in the letters it is shown in) as the aarti books write it (Satish, 2026-12-11)
+          html: p.innerHTML.replace(DHRU_MARK, "&nbsp;$1"),
           rf: p.classList.contains("rf") || u.classList.contains("rf"),
         };
       });
@@ -231,8 +261,11 @@ export function createWriter(o) {
       b = mk("div", "pvsc");
     row.appendChild(b);
     us.forEach(function (u) {
-      if (u.classList.contains("rmk")) return b.appendChild(inLang("p", "pvnote" + (u.classList.contains("nt") && isHeading(u) ? " pvhd" : ""), k, note(u, k)));
-      var lab = u.querySelector(".lab");
+      if (isCue(u)) return b.appendChild(inLang("p", "pvnote pvcue", k, cue(u, k)));
+      if (u.classList.contains("rmk")) return b.appendChild(inLang("p", "pvnote" + (isHeading(u) ? " pvhd" : ""), k, note(u, k)));
+      // (the dhrupad at the top has no "ध्रुपद (प्रत्येक कडव्यानंतर म्हणावे)" over it on paper: its box and the cues
+      // after the stanzas say it, Satish 2026-12-11; another part's label stays)
+      var lab = u.classList.contains("rftop") ? null : u.querySelector(".lab");
       if (lab) b.appendChild(inLang("p", "pvlab", k, part(lab, k)));
       var st = mk("div", "pvsz" + look(u) + (u.classList.contains("rftop") ? " pvref" : "") + (u.classList.contains("dh") ? " pvdh" : "")),
         // a stanza's own refrain lines (आरती ज्ञानराजा ॥ धृ. ॥) are printed as a dhrupad sung again: after the stanza
@@ -367,8 +400,16 @@ export function createWriter(o) {
       body.appendChild(tr);
     }
     us.forEach(function (u) {
-      if (u.classList.contains("rmk")) return across(u, u.classList.contains("nt") && isHeading(u) ? "pvnoterow pvhdrow" : "pvnoterow");
-      var lab = u.querySelector(".lab");
+      // the cue under each column, centred in it, each language's own (Satish, 2026-12-11)
+      if (isCue(u)) {
+        var ctr = mk("tr", "pvnoterow pvcuerow");
+        order.forEach(function (k) {
+          ctr.appendChild(inLang("td", "", k, cue(u, k)));
+        });
+        return body.appendChild(ctr);
+      }
+      if (u.classList.contains("rmk")) return across(u, isHeading(u) ? "pvnoterow pvhdrow" : "pvnoterow");
+      var lab = u.classList.contains("rftop") ? null : u.querySelector(".lab");
       if (lab) across(lab, "pvlabrow");
       var a = linesOf(u, "mr"),
         e = linesOf(u, "en");
@@ -664,6 +705,8 @@ export function createWriter(o) {
     into.innerHTML = "";
     into.setAttribute("data-lang", plang());
     into.setAttribute("data-mode", side ? "side" : "one");
+    // the page numbers' digits: the original's (Devanagari, or the letters it is shown in) when only it prints
+    into.setAttribute("data-digits", plang() === "mr" ? olang() : "en");
     // one text on its own prints as just that text: no contents (a routine's page 1 always prints); more than one, a
     // cover before the contents and a closing page after the texts, unless turned off in the pop-up
     var ex = extras ? extras() : null,

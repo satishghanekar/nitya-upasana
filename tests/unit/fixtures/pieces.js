@@ -2203,36 +2203,36 @@ window.CONTENT = {
        "lines": [
         {
          "l": "s8l13",
-         "mr": "हरे राम हरे रामराम राम हरे हरे ।",
+         "mr": "हरे राम हरे राम राम राम हरे हरे ।",
          "en": "Hare Ram Hare Ram Ram Ram Hare Hare |"
         },
         {
          "l": "s8l14",
-         "mr": "हरे कृष्ण हरे कृष्णकृष्ण कृष्ण हरे हरे ॥",
+         "mr": "हरे कृष्ण हरे कृष्ण कृष्ण कृष्ण हरे हरे ॥",
          "en": "Hare Krishna Hare Krishna Krishna Krishna Hare Hare ||"
         },
         {
          "l": "s8l15",
          "rf": true,
-         "mr": "हरे राम हरे रामराम राम हरे हरे ।",
+         "mr": "हरे राम हरे राम राम राम हरे हरे ।",
          "en": "Hare Ram Hare Ram Ram Ram Hare Hare |"
         },
         {
          "l": "s8l16",
          "rf": true,
-         "mr": "हरे कृष्ण हरे कृष्णकृष्ण कृष्ण हरे हरे ॥",
+         "mr": "हरे कृष्ण हरे कृष्ण कृष्ण कृष्ण हरे हरे ॥",
          "en": "Hare Krishna Hare Krishna Krishna Krishna Hare Hare ||"
         },
         {
          "l": "s8l17",
          "rf": true,
-         "mr": "हरे राम हरे रामराम राम हरे हरे ।",
+         "mr": "हरे राम हरे राम राम राम हरे हरे ।",
          "en": "Hare Ram Hare Ram Ram Ram Hare Hare |"
         },
         {
          "l": "s8l18",
          "rf": true,
-         "mr": "हरे कृष्ण हरे कृष्णकृष्ण कृष्ण हरे हरे ॥",
+         "mr": "हरे कृष्ण हरे कृष्ण कृष्ण कृष्ण हरे हरे ॥",
          "en": "Hare Krishna Hare Krishna Krishna Krishna Hare Hare ||"
         }
        ]
@@ -2415,7 +2415,6 @@ window.CONTENT = {
      },
      "items": [
       {
-       "kind": "dh",
        "lines": [
         {
          "l": "s10l1",

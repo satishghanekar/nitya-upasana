@@ -7,7 +7,7 @@ refrain-lines: 1
 credit: source jagjit-singh-shri-ganesh
 recording: [Jagjit Singh](https://www.youtube.com/watch?v=2zOJ9aZR-08&t=10)
 lines: 18
-letters: 547
+letters: 549
 ---
 [1]
 [lead]
@@ -21,8 +21,8 @@ Ganapati Bappa Morya, ¦Mangal Murti Morya ||
 
 [2]
 [lead]
-एकदंत जय मोरया, ¦गौरीसुत मोरया ।
-Ekdant Jay Morya, ¦Gaurisut Morya |
+एकदंत जय मोरया, ¦गौरीसुत जय मोरया ।
+Ekdant Jay Morya, ¦Gaurisut Jay Morya |
 जय लंबोदर मोरया, ¦अग्रदेव जय मोरया ।
 Jay Lambodar Morya, ¦Agradev Jay Morya |
 [together]

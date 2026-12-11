@@ -39,6 +39,11 @@ for (const W of [
         split: [...pv.querySelectorAll(".pvk:not(.pvflow), .pvt tr")].filter((k) => !/avoid/.test(css(k).breakInside || css(k).pageBreakInside)).length,
         // in one language each stanza is one inline box, which Safari never splits (a table row it does)
         boxes: [...pv.querySelectorAll(".pvcol > .pvst")].filter((k) => css(k).display !== "inline-block").length,
+        // side by side, the dhrupad's cue after a verse: a cell per language, each centred in its own column and in
+        // its own language (Satish, 2026-12-11)
+        cues: [...pv.querySelectorAll(".pvt tr.pvcuerow")].map((tr) =>
+          [...tr.cells].map((td) => (css(td).textAlign === "center" ? "" : "not centred ") + (/…/.test(td.textContent || "") ? "" : "no words")).join(""),
+        ),
       };
     });
     expect(got.shown, "the print view shows").toBe(true);
@@ -47,6 +52,13 @@ for (const W of [
     expect(got.wholes, "short texts kept as one inline box").toBe(got.shorts);
     expect(got.split, "blocks that may be split").toBe(0);
     expect(got.boxes, "stanzas Safari may split").toBe(0);
+    if (W.mode === "side") {
+      expect(got.cues.length, "dhrupad cues side by side").toBeGreaterThan(0);
+      expect(
+        got.cues.filter((c) => c !== ""),
+        "cues not centred in each column",
+      ).toEqual([]);
+    }
   });
 }
 
@@ -73,7 +85,12 @@ for (const W of [
     expect(got.credit).toContain("Nama (16th century) (also credited");
     if (W.pref === 0) expect(got.ghalinEnd).not.toContain("3 times");
     else expect(got.ghalinEnd).toContain("3 times");
-    // the first block: the dhrupad at the top, the first stanza and, with the dhrupad once, the one ↻ after it
-    expect(got.vitthalFirst.match(/↻/g) || []).toHaveLength(W.pref === 1 ? 1 : 0);
+    // the first block: the dhrupad at the top, the first stanza and, with the dhrupad once, the one cue after it: the
+    // dhrupad's opening words between dandas, as the printed book has it (Satish, 2026-12-11), no "Refrain" label
+    expect(got.vitthalFirst.match(/\|\| Yei O Vitthale Majhi Maauli Ye … \|\|/g) || []).toHaveLength(W.pref === 1 ? 1 : 0);
+    expect(got.vitthalFirst).not.toMatch(/↻|Refrain|sung after every verse/);
+    // and the dhrupad's box ends with a plain danda, no "|| Dhr. ||" (Satish, 2026-12-11)
+    expect(got.vitthalFirst).toContain("Yei O Vitthale Majhi Maauli Ye ||");
+    expect(got.vitthalFirst).not.toMatch(/Dhr\./);
   });
 }

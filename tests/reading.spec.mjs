@@ -185,6 +185,6 @@ for (const [ref, shown] of [
     if (shown) await expect(note).toBeVisible();
     else await expect(note).toBeHidden();
     // the repeats: all three Hare Rama lines with it after every verse, one with it once
-    const lines = page.locator("#a8 .verse .mr p", { hasText: "हरे राम हरे रामराम" });
+    const lines = page.locator("#a8 .verse .mr p", { hasText: "हरे राम हरे राम राम" });
     expect(await lines.evaluateAll((l) => l.filter((p) => p.getClientRects().length).length)).toBe(shown ? 1 : 3);
   });

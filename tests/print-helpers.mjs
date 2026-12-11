@@ -150,7 +150,10 @@ export async function addMarkers(page, when = "now") {
         s.appendChild(i);
         return s;
       };
+      // (a title's number is in the page but not on paper since the printout took the book's look, 2026-12-11: hidden by
+      // the print rules, which Chrome may not yet apply when it sends beforeprint)
       const shown = (n) => {
+        if (n.parentElement && n.parentElement.closest(".pvtitle .pvnum")) return false;
         for (let e = n.parentElement; e && e.id !== "pv"; e = e.parentElement) if (getComputedStyle(e).display === "none") return false;
         return true;
       };
@@ -294,9 +297,12 @@ export function checkPages(r) {
   const half = Object.keys(at).filter((k) => !(k.slice(0, -1) + (k.endsWith("s") ? "e" : "s") in at));
   expect(half, "blocks with only their start or end printed").toEqual([]);
   expect(Object.keys(at).length, "every block start and end printed").toBe(pv.blocks * 2);
-  // the page number on every page, between two dashes ("– 3 –", css/15-print.css)
-  const n = pdf.pages.length;
-  pdf.pages.forEach((t, i) => expect(t.replace(/\s/g, ""), `footer on page ${i + 1}`).toContain(`–${i + 1}–`));
+  // the page number on every page, between two dashes ("– 3 –", css/15-print.css), in the original's numerals when only
+  // it prints ("– ३ –", as the printed book; read here as digits: Devanagari, Gujarati, Telugu and Kannada's each start at
+  // a code ending in 6)
+  const n = pdf.pages.length,
+    digits = (t) => t.replace(/[\u0966-\u096f\u0ae6-\u0aef\u0c66-\u0c6f\u0ce6-\u0cef]/g, (d) => String((d.charCodeAt(0) - 6) % 16));
+  pdf.pages.forEach((t, i) => expect(digits(t.replace(/\s/g, "")), `footer on page ${i + 1}`).toContain(`–${i + 1}–`));
   // the left margin, on every page, wide enough to punch holes in (25mm, about an inch: css/15-print.css @page; Satish
   // 2026-11-18): no text closer to the paper's left edge
   const near = pdf.left.map((x, i) => (x < (25 / 25.4) * 72 - 1 ? `page ${i + 1}: ${(x / 72) * 25.4}mm` : "")).filter(Boolean);
@@ -327,11 +333,16 @@ export function checkPages(r) {
           .map((w) => squash(w).replace(/[.*+?^${}()|[\]\\]/g, "\\$&"))
           .join(other),
       );
-    const missing = pv.english.filter((l) => !flat.includes(squash(l)) && !(mode === "side" && words(l).test(flat)));
+    // (the dhrupad's "॥ धृ. ॥" / "|| Dhr. ||" is not printed: a plain danda ends it on paper, js/print/write.js DHRU_MARK)
+    const unmark = (l) => l.replace(/\s*(॥|\|\|)\s*[^\s.॥|]{1,4}\.\s*(?:॥|\|\|)\s*$/, " $1");
+    const missing = pv.english.map(unmark).filter((l) => !flat.includes(squash(l)) && !(mode === "side" && words(l).test(flat)));
     expect(missing, "English lines missing from the PDF").toEqual([]);
     // (in English letters as the texts have them: not with IAST, which prints other letters)
     if (r.source && !r.tr) {
-      const lost = pv.pieces.flatMap((id) => r.source[id] || []).filter((l) => !flat.includes(squash(l)) && !(mode === "side" && words(l).test(flat)));
+      const lost = pv.pieces
+        .flatMap((id) => r.source[id] || [])
+        .map(unmark)
+        .filter((l) => !flat.includes(squash(l)) && !(mode === "side" && words(l).test(flat)));
       expect(lost, "lines of the texts missing from the PDF").toEqual([]);
     }
   }
