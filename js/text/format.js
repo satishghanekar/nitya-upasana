@@ -37,7 +37,7 @@
  * @typedef {{
  *   id: string, title: string, titleEn: string, language: string, lines?: number, letters?: number,
  *   legacyId?: string, lineIds?: string, lineIdExceptions?: Record<string, string>,
- *   refrain: "every-verse" | "always" | "none", refrainFirst?: boolean, layout?: "prose" | "lines", stanzaNumbers?: "as-written", refrainBlocks?: number, refrainLines?: number, partName?: string,
+ *   refrain: "every-verse" | "always" | "none", refrainFirst?: boolean, layout?: "prose" | "lines", stanzaNumbers?: "as-written", refrainBlocks?: number, refrainLines?: number, solo?: "every-line", partName?: string,
  *   credit?: TextCredit, versionName?: string, recording?: string,
  *   blocks: Block[]
  * }} Text
@@ -63,6 +63,8 @@ const FIELDS = [
   ["refrain-blocks", "refrainBlocks", false],
   // or its first n lines, when the first block goes on with the first verse (वंदे गणपति विघ्नविनाशन)
   ["refrain-lines", "refrainLines", false],
+  // a text marked with who sings whose Solo shows every line, the chorus's too (Satish, 2026-12-10: वंदे गणपति only)
+  ["solo", "solo", false],
   ["part-name", "partName", false],
   // who or what it comes from (CREDIT below): "author samarth-ramdas", "source rigveda | मण्डल ९ | Mandala 9"
   ["credit", "credit", false],
@@ -151,6 +153,7 @@ export function parseText(raw, name) {
     if (key === "refrain" && REFRAINS.indexOf(val) < 0) fail(at, "refrain must be one of " + REFRAINS.join(", "));
     if (key === "layout" && val !== "prose" && val !== "lines") fail(at, 'layout can only be "prose" or "lines"');
     if (key === "stanza-numbers" && val !== "as-written") fail(at, 'stanza-numbers can only be "as-written"');
+    if (key === "solo" && val !== "every-line") fail(at, 'solo can only be "every-line"');
     // what the text's parts are called, in both languages, for Go to (js/text/outline.js): "अनुवाकः | Anuvaka"
     if (key === "version-name" && !/^[^|]*[^|\s] \| \S[^|]*$/.test(val)) fail(at, 'version-name is "name | English name", like "प्रचलित | Popular"');
     if (key === "part-name" && !/^[^|]*[^|\s] \| \S[^|]*$/.test(val)) fail(at, 'part-name is "name | English name", like "अनुवाकः | Anuvaka"');
@@ -277,6 +280,7 @@ export function parseText(raw, name) {
   if (t.refrainBlocks && !marked) fail(file, "refrain-blocks is for a text marked with who sings");
   if (t.refrainBlocks && t.refrainBlocks >= t.blocks.length) fail(file, "refrain-blocks leaves no verse after the refrain");
   if (t.refrainLines && !marked) fail(file, "refrain-lines is for a text marked with who sings");
+  if (t.solo && !marked) fail(file, "solo is for a text marked with who sings");
   if (t.refrainLines && t.refrainBlocks) fail(file, "refrain-lines and refrain-blocks cannot go together");
   if (t.refrainLines) {
     var first = t.blocks.find(function (/** @type {Block} */ b) {

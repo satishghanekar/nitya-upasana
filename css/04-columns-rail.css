@@ -436,5 +436,11 @@ html[data-lead="en"] [data-lang="both"] .sing .mr {
     inset-inline-end: -1.6em;
   }
 }
-/* Solo (Satish, 2026-12-10): every line as written, the chorus's answers included, with no marks: the text reads the
-   same as in Group, which marks the turns (it was the lead's and together's lines only, 2026-11-26) */
+/* Solo (Satish, 2026-11-26): one person sings the lead's lines and all together's, so the chorus's answers are left out
+   on the screen (Follow keeps its place on a line the page doesn't show, js/features/listen.js; print is its own).
+   A text with "solo: every-line" (.solo-all, Satish 2026-12-10: वंदे गणपति) keeps every line, unmarked. */
+@media screen {
+  [data-sing="solo"] .ash.who:not(.solo-all) .verse p[data-who="chorus"] {
+    display: none;
+  }
+}

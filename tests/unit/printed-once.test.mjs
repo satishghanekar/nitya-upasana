@@ -147,6 +147,12 @@ describe("the text files it reads", () => {
     expect(() => parse("[1]\nक ॥\nKa ||\n\n[2]\nख ॥\nKha ||\n", "refrain-blocks: 1\n")).toThrow(/marked with who sings/);
     expect(() => parse("[1]\n[lead]\nक ॥\nKa ||\n\n[2]\n[lead]\nख ॥\nKha ||\n", "refrain-blocks: 2\n")).toThrow(/no verse/);
   });
+  test("solo: every-line, only in a text marked with who sings", () => {
+    expect(parse("[1]\n[lead]\nक ॥\nKa ||\n", "solo: every-line\n").solo).toBe("every-line");
+    expect(() => parse("[1]\n[lead]\nक ॥\nKa ||\n", "solo: all\n")).toThrow(/every-line/);
+    expect(() => parse("[1]\nक ॥\nKa ||\n", "solo: every-line\n")).toThrow(/marked with who sings/);
+  });
+
   test("refrain-lines is a whole number, for a text marked with who sings, leaving a verse in the first block", () => {
     expect(() => parse("[1]\n[lead]\nक\nKa\nख ॥\nKha ||\n", "refrain-lines: one\n")).toThrow(/whole number/);
     expect(() => parse("[1]\nक\nKa\nख ॥\nKha ||\n", "refrain-lines: 1\n")).toThrow(/marked with who sings/);
