@@ -4,6 +4,7 @@ title-en: Vande Ganapati Vighnavinashan
 language: hi
 stanza-numbers: as-written
 refrain-lines: 1
+solo: every-line
 credit: source jagjit-singh-shri-ganesh
 recording: [Jagjit Singh](https://www.youtube.com/watch?v=mt-vSIgsaxU&t=15)
 lines: 17

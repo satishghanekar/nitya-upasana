@@ -2,7 +2,8 @@
 // [chorus] and [together] shows Solo | Group under its heading, and in the group view My part. Group: a stanza one
 // centred block, a chorus line stepped in with a rule, together labelled, a screen reader told who sings where each turn
 // starts; my part's lines full with a dot, the other part's muted. Solo: as one person sings it. A text without the
-// marks has none of it. Solo leaves the chorus's lines out (Satish, 2026-11-26).
+// marks has none of it. Solo leaves the chorus's lines out (Satish, 2026-11-26), except in वंदे गणपति, which has
+// "solo: every-line" (Satish, 2026-12-10: that bhajan only).
 import { test, expect } from "@playwright/test";
 import { openSite, readText, SETUPS, axeEveryTheme, noViolations, PREFS_KEY } from "./helpers.mjs";
 import { stubPrint } from "./print-helpers.mjs";
@@ -78,7 +79,7 @@ test("solo: every line as written, the chorus's too, with no marks and no part t
   await expect(page.locator("html")).toHaveAttribute("data-sing", "solo");
   await expect(sec.getByRole("button", { name: "सोलो" })).toHaveAttribute("aria-pressed", "true");
   await expect(sec.getByRole("group", { name: "माझा भाग" })).toBeHidden();
-  // every line shown, the chorus's too (Satish, 2026-12-10: the text reads the same as in Group), and
+  // every line shown, the chorus's too (solo: every-line; Satish, 2026-12-10: the text reads the same as in Group), and
   // none marked: no label, no rule
   await expect(line(page, "chorus")).toBeVisible();
   await expect(line(page, "lead")).toBeVisible();
@@ -91,6 +92,21 @@ test("solo: every line as written, the chorus's too, with no marks and no part t
   await sec.getByRole("button", { name: "समूह" }).click();
   await expect(line(page, "chorus")).toBeVisible();
   expect(await style(sec.locator(".items .verse").first(), "text-align")).toBe("center");
+});
+
+test("solo in any other marked bhajan: the chorus's lines left out, the lead's and together's shown @chromium-only", async ({ page }) => {
+  const MORYA = "bhajan-ganapati-bappa-morya";
+  await openSite(page, SETUPS["marathi-menus"]);
+  await readText(page, MORYA);
+  const sec = page.locator("#" + MORYA);
+  await expect(sec).not.toHaveClass(/solo-all/);
+  await sec.getByRole("button", { name: "सोलो" }).click();
+  const who = (w) => sec.locator(`.verse > .mr > p[data-who="${w}"]`);
+  await expect(who("chorus").first()).toBeHidden();
+  await expect(who("lead").first()).toBeVisible();
+  await expect(who("together").first()).toBeVisible();
+  await sec.getByRole("button", { name: "समूह" }).click();
+  await expect(who("chorus").first()).toBeVisible();
 });
 
 // The switch's words are the menu's (Satish, 2026-11-26: under English menus they read Marathi, the text's language):

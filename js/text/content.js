@@ -277,6 +277,8 @@ export function toPiece(t, n, ctx) {
   if (t.refrain === "always") p.cls = "norf";
   // stanza-numbers: as-written: the numbers are part of the text, so js/text/stanza-numbers.js adds none
   if (t.stanzaNumbers === "as-written") p.cls = (p.cls ? p.cls + " " : "") + "ownsn";
+  // solo: every-line: Solo leaves none of its lines out (css/04-columns-rail.css, "Who sings")
+  if (t.solo === "every-line") p.cls = (p.cls ? p.cls + " " : "") + "solo-all";
   // layout: lines is a Vedic chant too (its font, its references glued, its printout), set line by line as its booklet
   // is rather than run on (css/02-core.css, "Vedic chants line by line")
   if (t.layout === "prose" || t.layout === "lines") p.prose = true;
