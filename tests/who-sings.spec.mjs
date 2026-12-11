@@ -94,19 +94,21 @@ test("solo: every line as written, the chorus's too, with no marks and no part t
   expect(await style(sec.locator(".items .verse").first(), "text-align")).toBe("center");
 });
 
-test("solo in any other marked bhajan: the chorus's lines left out, the lead's and together's shown @chromium-only", async ({ page }) => {
-  const MORYA = "bhajan-ganapati-bappa-morya";
+// No other bhajan here has chorus lines today (Satish, 2026-12-11: Bappa Morya and Gaiye Ganapati each line once), so
+// वंदे गणपति is read as one without "solo: every-line" would be
+test("solo in a marked bhajan without solo: every-line: the chorus's lines left out, the lead's and together's shown @chromium-only", async ({ page }) => {
   await openSite(page, SETUPS["marathi-menus"]);
-  await readText(page, MORYA);
-  const sec = page.locator("#" + MORYA);
-  await expect(sec).not.toHaveClass(/solo-all/);
+  await readText(page, VANDE);
+  const sec = page.locator("#" + VANDE);
+  await expect(sec).toHaveClass(/solo-all/);
+  await sec.evaluate((e) => e.classList.remove("solo-all"));
   await sec.getByRole("button", { name: "सोलो" }).click();
-  const who = (w) => sec.locator(`.verse > .mr > p[data-who="${w}"]`);
-  await expect(who("chorus").first()).toBeHidden();
-  await expect(who("lead").first()).toBeVisible();
-  await expect(who("together").first()).toBeVisible();
+  await expect(line(page, "chorus")).toBeHidden();
+  await expect(line(page, "chorus", 0, "en")).toBeHidden();
+  await expect(line(page, "lead")).toBeVisible();
+  await expect(line(page, "together")).toBeVisible();
   await sec.getByRole("button", { name: "समूह" }).click();
-  await expect(who("chorus").first()).toBeVisible();
+  await expect(line(page, "chorus")).toBeVisible();
 });
 
 // The switch's words are the menu's (Satish, 2026-11-26: under English menus they read Marathi, the text's language):
