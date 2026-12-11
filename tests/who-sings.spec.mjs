@@ -38,7 +38,7 @@ test("group by default: the switch, a chorus line stepped in with its rule, toge
   // the English lines carry no second label
   expect(await style(line(page, "lead", 0, "en"), "content", "::before")).toBe("none");
   // only the words of the text are in the line (search, Follow, copying and print read them)
-  await expect(line(page, "lead")).toHaveText("वंदे गणपति विघ्नविनाशन, ​हे लंबोदर गजानना");
+  await expect(line(page, "lead")).toHaveText("वंदे गणपति विघ्नविनाशन, ​हे लंबोदर गजानना ।");
 });
 
 test("my part: its lines with a dot and named so, the other part's muted; tapped again, no part @chromium-only", async ({ page }) => {
@@ -70,7 +70,7 @@ test("my part: its lines with a dot and named so, the other part's muted; tapped
   await expect(page.locator("html")).not.toHaveAttribute("data-part", /./);
 });
 
-test("solo: the text as one person sings it, the chorus's lines left out, no part to choose @chromium-only", async ({ page }) => {
+test("solo: every line as written, the chorus's too, with no marks and no part to choose @chromium-only", async ({ page }) => {
   await openSite(page, SETUPS["marathi-menus"]);
   await readText(page, VANDE);
   const sec = page.locator("#" + VANDE);
@@ -78,12 +78,15 @@ test("solo: the text as one person sings it, the chorus's lines left out, no par
   await expect(page.locator("html")).toHaveAttribute("data-sing", "solo");
   await expect(sec.getByRole("button", { name: "सोलो" })).toHaveAttribute("aria-pressed", "true");
   await expect(sec.getByRole("group", { name: "माझा भाग" })).toBeHidden();
-  // the chorus's lines left out, in both languages; the lead's and together's shown, unlabelled
-  await expect(line(page, "chorus")).toBeHidden();
-  await expect(line(page, "chorus", 0, "en")).toBeHidden();
+  // every line shown, the chorus's too (Satish, 2026-12-10: the text reads the same as in Group), and
+  // none marked: no label, no rule
+  await expect(line(page, "chorus")).toBeVisible();
   await expect(line(page, "lead")).toBeVisible();
   await expect(line(page, "together")).toBeVisible();
-  expect(await style(line(page, "lead"), "content", "::before")).toBe("none");
+  const lines = sec.locator(".verse > .mr > p");
+  expect(await lines.evaluateAll((ps) => ps.filter((p) => getComputedStyle(p).display === "none").length)).toBe(0);
+  for (const who of ["lead", "chorus", "together"]) expect(await style(line(page, who), "content", "::before"), who).toBe("none");
+  expect(await style(line(page, "chorus"), "border-inline-start-style")).toBe("none");
   // back to Group: the chorus's lines again
   await sec.getByRole("button", { name: "समूह" }).click();
   await expect(line(page, "chorus")).toBeVisible();
@@ -265,7 +268,8 @@ for (const sing of ["group", "solo"])
       ),
     ).toEqual([
       "वंदे गणपति विघ्नविनाशन, हे लंबोदर गजानना ॥",
-      "रिद्धि सिद्धि के दाता तुम हो, हे शशिशेखर नंदना ॥ १ ॥",
+      "रिद्धि सिद्धि के दाता तुम हो ।",
+      "हे शशिशेखर नंदना ॥ १ ॥",
       "जो ध्यावे वांछित फल पावे ।",
       "अग्रदेव तुम्हें वंदना ॥ २ ॥",
       "काम क्रोध मद लोभ आदि हरो ।",
@@ -278,8 +282,8 @@ test("printed side by side: each line once beside its English, no one named @chr
   await printVande(page, SETUPS.both, "side");
   await expect(page.locator("#pv .pvwkey, #pv .pvtog, #pv [class*='pvw-'], #pv .pvwcell")).toHaveCount(0);
   const rows = await page.locator("#pv .pvs tr.pvrow").evaluateAll((rs) => rs.map((r) => r.textContent.replace(/\s+/g, " ").trim()));
-  expect(rows).toHaveLength(6);
-  expect(new Set(rows).size).toBe(6);
+  expect(rows).toHaveLength(7);
+  expect(new Set(rows).size).toBe(7);
   expect(rows[0]).toContain("Vande Ganapati Vighnavinashan, He Lambodar Gajanana");
 });
 

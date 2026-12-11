@@ -5,98 +5,102 @@ language: mr
 stanza-numbers: as-written
 credit: source jagjit-singh-shri-ganesh
 recording: [Jagjit Singh](https://www.youtube.com/watch?v=2zOJ9aZR-08&t=10)
-lines: 28
-letters: 845
+lines: 29
+letters: 877
 ---
 [1]
 [lead]
-गणपती बाप्पा मोरया, ¦मंगल मूर्ती मोरया
-Ganapati Bappa Morya, ¦Mangal Murti Morya
+गणपती बाप्पा मोरया, ¦मंगल मूर्ती मोरया ।
+Ganapati Bappa Morya, ¦Mangal Murti Morya |
 [chorus]
 गणपती बाप्पा मोरया, ¦मंगल मूर्ती मोरया ॥
 Ganapati Bappa Morya, ¦Mangal Murti Morya ||
 
 [2]
 [lead]
-सिद्धिविनायक मोरया, ¦गिरिजानंदन मोरया
-Siddhivinayak Morya, ¦Girijanandan Morya
+सिद्धिविनायक मोरया, ¦गिरिजानंदन मोरया ।
+Siddhivinayak Morya, ¦Girijanandan Morya |
 [chorus]
-सिद्धिविनायक मोरया, ¦गिरिजानंदन मोरया
-Siddhivinayak Morya, ¦Girijanandan Morya
+सिद्धिविनायक मोरया, ¦गिरिजानंदन मोरया ।
+Siddhivinayak Morya, ¦Girijanandan Morya |
 [together]
 गणपती बाप्पा मोरया, ¦मंगल मूर्ती मोरया ॥
 Ganapati Bappa Morya, ¦Mangal Murti Morya ||
 
 [3]
 [lead]
-एकदंत जय मोरया, ¦गौरीसुत मोरया
-Ekdant Jay Morya, ¦Gaurisut Morya
+एकदंत जय मोरया, ¦गौरीसुत मोरया ।
+Ekdant Jay Morya, ¦Gaurisut Morya |
 [chorus]
-एकदंत जय मोरया, ¦गौरीसुत मोरया
-Ekdant Jay Morya, ¦Gaurisut Morya
+एकदंत जय मोरया, ¦गौरीसुत मोरया ।
+Ekdant Jay Morya, ¦Gaurisut Morya |
 [lead]
-जय लंबोदर मोरया, ¦अग्रदेव जय मोरया
-Jay Lambodar Morya, ¦Agradev Jay Morya
+जय लंबोदर मोरया, ¦अग्रदेव जय मोरया ।
+Jay Lambodar Morya, ¦Agradev Jay Morya |
 [chorus]
-जय लंबोदर मोरया, ¦अग्रदेव जय मोरया
-Jay Lambodar Morya, ¦Agradev Jay Morya
+जय लंबोदर मोरया, ¦अग्रदेव जय मोरया ।
+Jay Lambodar Morya, ¦Agradev Jay Morya |
 [together]
 गणपती बाप्पा मोरया, ¦मंगल मूर्ती मोरया ॥
 Ganapati Bappa Morya, ¦Mangal Murti Morya ||
 
 [4]
 [lead]
-विघ्नविनाशक मोरया, ¦जय धुमेश्वर मोरया
-Vighnavinashak Morya, ¦Jay Dhumeshvar Morya
+विघ्नविनाशक मोरया, ¦जय धुमेश्वर मोरया ।
+Vighnavinashak Morya, ¦Jay Dhumeshvar Morya |
 [chorus]
-विघ्नविनाशक मोरया, ¦जय धुमेश्वर मोरया
-Vighnavinashak Morya, ¦Jay Dhumeshvar Morya
+विघ्नविनाशक मोरया, ¦जय धुमेश्वर मोरया ।
+Vighnavinashak Morya, ¦Jay Dhumeshvar Morya |
 [lead]
-गजानना जय मोरया, ¦विद्यावारिधी मोरया
-Gajanana Jay Morya, ¦Vidyavaridhi Morya
+गजानना जय मोरया, ¦विद्यावारिधी मोरया ।
+Gajanana Jay Morya, ¦Vidyavaridhi Morya |
 [chorus]
-गजानना जय मोरया, ¦विद्यावारिधी मोरया
-Gajanana Jay Morya, ¦Vidyavaridhi Morya
+गजानना जय मोरया, ¦विद्यावारिधी मोरया ।
+Gajanana Jay Morya, ¦Vidyavaridhi Morya |
 [together]
 गणपती बाप्पा मोरया, ¦मंगल मूर्ती मोरया ॥
 Ganapati Bappa Morya, ¦Mangal Murti Morya ||
 
 [5]
 [lead]
-सुखकर्ता जय मोरया, ¦दुःखहर्ता जय मोरया
-Sukhkarta Jay Morya, ¦Dukhharta Jay Morya
+सुखकर्ता जय मोरया, ¦दुःखहर्ता जय मोरया ।
+Sukhkarta Jay Morya, ¦Dukhharta Jay Morya |
 [chorus]
-सुखकर्ता जय मोरया, ¦दुःखहर्ता जय मोरया
-Sukhkarta Jay Morya, ¦Dukhharta Jay Morya
+सुखकर्ता जय मोरया, ¦दुःखहर्ता जय मोरया ।
+Sukhkarta Jay Morya, ¦Dukhharta Jay Morya |
 [lead]
-कृपासिंधु जय मोरया, ¦बुद्धिविधाता मोरया
-Krupasindhu Jay Morya, ¦Buddhividhata Morya
+कृपासिंधु जय मोरया, ¦बुद्धिविधाता मोरया ।
+Krupasindhu Jay Morya, ¦Buddhividhata Morya |
 [chorus]
-कृपासिंधु जय मोरया, ¦बुद्धिविधाता मोरया
-Krupasindhu Jay Morya, ¦Buddhividhata Morya
+कृपासिंधु जय मोरया, ¦बुद्धिविधाता मोरया ।
+Krupasindhu Jay Morya, ¦Buddhividhata Morya |
 [together]
 गणपती बाप्पा मोरया, ¦मंगल मूर्ती मोरया ॥
 Ganapati Bappa Morya, ¦Mangal Murti Morya ||
 
 [6]
 [lead]
-भवानीनंदन मोरया, ¦जय शिवनंदन मोरया
-Bhavaninandan Morya, ¦Jay Shivnandan Morya
+भवानीनंदन मोरया, ¦जय शिवनंदन मोरया ।
+Bhavaninandan Morya, ¦Jay Shivnandan Morya |
 [chorus]
-भवानीनंदन मोरया, ¦जय शिवनंदन मोरया
-Bhavaninandan Morya, ¦Jay Shivnandan Morya
+भवानीनंदन मोरया, ¦जय शिवनंदन मोरया ।
+Bhavaninandan Morya, ¦Jay Shivnandan Morya |
 [lead]
-जय मोदकप्रिय मोरया, ¦अष्टविनायक मोरया
-Jay Modakpriya Morya, ¦Ashtavinayak Morya
+जय मोदकप्रिय मोरया, ¦अष्टविनायक मोरया ।
+Jay Modakpriya Morya, ¦Ashtavinayak Morya |
 [chorus]
-जय मोदकप्रिय मोरया, ¦अष्टविनायक मोरया
-Jay Modakpriya Morya, ¦Ashtavinayak Morya
+जय मोदकप्रिय मोरया, ¦अष्टविनायक मोरया ।
+Jay Modakpriya Morya, ¦Ashtavinayak Morya |
+[lead]
+सिद्धिविनायक मोरया, ¦गिरिजानंदन मोरया ।
+Siddhivinayak Morya, ¦Girijanandan Morya |
+[chorus]
+सिद्धिविनायक मोरया, ¦गिरिजानंदन मोरया ।
+Siddhivinayak Morya, ¦Girijanandan Morya |
 [together]
-सिद्धिविनायक मोरया, ¦गिरिजानंदन मोरया
-Siddhivinayak Morya, ¦Girijanandan Morya
-गणपती बाप्पा मोरया, ¦मंगल मूर्ती मोरया
-Ganapati Bappa Morya, ¦Mangal Murti Morya
-गणपती बाप्पा मोरया, ¦मंगल मूर्ती मोरया
-Ganapati Bappa Morya, ¦Mangal Murti Morya
+गणपती बाप्पा मोरया, ¦मंगल मूर्ती मोरया ।
+Ganapati Bappa Morya, ¦Mangal Murti Morya |
+गणपती बाप्पा मोरया, ¦मंगल मूर्ती मोरया ।
+Ganapati Bappa Morya, ¦Mangal Murti Morya |
 गणपती बाप्पा मोरया, ¦मंगल मूर्ती मोरया ॥
 Ganapati Bappa Morya, ¦Mangal Murti Morya ||

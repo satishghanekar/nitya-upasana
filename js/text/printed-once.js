@@ -7,7 +7,9 @@
 // (tests/tools/book/build.mjs) print it as they print an aarti. One rule for both, so they never differ.
 //
 // The rule, phrase by phrase (a phrase: the words between commas, or between dandas inside a line):
-// - the refrain is the first block, or the first n with "refrain-blocks: n"; [once] blocks before it are an opening,
+// - the refrain is the first block, or the first n with "refrain-blocks: n", or the first block's first n lines with
+//   "refrain-lines: n", the rest of that block being the first verse (वंदे गणपति विघ्नविनाशन, then रिद्धि सिद्धि के
+//   दाता तुम हो in the same block); [once] blocks before it are an opening,
 //   printed once above the refrain (गाइये गणपति जगवंदन, before its dhrupad शंकर सुवन भवानी नंदन, गाइये गणपति जगवंदन);
 // - a line already sung (by the lead, then the chorus, then everyone, or a line that leads back to the refrain) is
 //   printed once, where it is first sung: a line whose phrases have all been sung before is left out, and a line that
@@ -124,9 +126,15 @@ export function printedOnce(t) {
     });
     if (ls.length) blocks.push({ kind: "once", lines: ls });
   });
-  blocks.push({ kind: "dhrupad", lines: once(t.blocks.slice(lead, lead + n)) });
+  /** @type {Block[]} */
+  var rest = t.blocks.slice(lead + n);
+  if (t.refrainLines) {
+    var b0 = t.blocks[lead];
+    blocks.push({ kind: "dhrupad", lines: once([Object.assign({}, b0, { lines: b0.lines.slice(0, t.refrainLines) })]) });
+    rest.unshift(Object.assign({}, b0, { lines: b0.lines.slice(t.refrainLines) }));
+  } else blocks.push({ kind: "dhrupad", lines: once(t.blocks.slice(lead, lead + n)) });
   var v = 0;
-  t.blocks.slice(lead + n).forEach(function (b) {
+  rest.forEach(function (b) {
     var ls = once([b]);
     if (ls.length) blocks.push({ kind: "stanza", n: ++v, lines: ls });
   });
@@ -135,5 +143,6 @@ export function printedOnce(t) {
   var out = Object.assign({}, t, { refrain: "every-verse", blocks: blocks });
   delete out.stanzaNumbers;
   delete out.refrainBlocks;
+  delete out.refrainLines;
   return /** @type {Text} */ (out);
 }

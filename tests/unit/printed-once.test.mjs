@@ -35,6 +35,22 @@ describe("every bhajan marked with who sings", () => {
         expect(p.blocks.length).toBeGreaterThan(d + 1);
         expect(p.stanzaNumbers).toBeUndefined();
       });
+      test("after its refrain, everyone sings together only the refrain's words (a new line is the lead's, then the chorus's)", () => {
+        let d = 0;
+        while (t.blocks[d].kind === "once") d++;
+        const n = d + (t.refrainBlocks || 1);
+        // its refrain: its first blocks, or the first block's first lines (refrain-lines)
+        const ref = t.refrainLines ? t.blocks[d].lines.slice(0, t.refrainLines) : t.blocks.slice(d, n).flatMap((b) => b.lines);
+        const after = t.refrainLines
+          ? t.blocks
+              .slice(d)
+              .flatMap((b) => b.lines)
+              .slice(t.refrainLines)
+          : t.blocks.slice(n).flatMap((b) => b.lines);
+        const refrain = new Set(ref.flatMap((l) => phrases(l.orig, "orig").map(words)));
+        const wrong = after.filter((l) => l.who === "together" && phrases(l.orig, "orig").some((x) => !refrain.has(words(x)))).map((l) => l.orig);
+        expect(wrong).toEqual([]);
+      });
       test("names no one", () => {
         expect(marked(p)).toBe(false);
       });
@@ -61,6 +77,19 @@ describe("every bhajan marked with who sings", () => {
 });
 
 describe("the rule", () => {
+  test("refrain-lines: n makes the first block's first n lines the refrain, and the rest of it the first verse", () => {
+    const t = parse(
+      "[1]\n[lead]\nक ख\nKa Kha\nग घ\nGa Gha\n[chorus]\nग घ\nGa Gha\nक ख ॥\nKa Kha ||\n\n[2]\n[lead]\nच छ ॥\nCha Chha ||\n",
+      "refrain-lines: 1\n",
+    );
+    const p = printedOnce(t);
+    expect(p.blocks.map((b) => [b.kind, b.n, b.lines.map((l) => l.orig)])).toEqual([
+      ["dhrupad", undefined, ["क ख ॥"]],
+      ["stanza", 1, ["ग घ ॥"]],
+      ["stanza", 2, ["च छ ॥"]],
+    ]);
+    expect(p.refrainLines).toBeUndefined();
+  });
   test("[once] blocks first are an opening, printed once above the refrain, ending with a single danda", () => {
     const t = parse("[once]\n[together]\nक ख\nKa Kha\n\n[1]\n[together]\nग घ, ¦क ख ॥\nGa Gha, ¦Ka Kha ||\n\n[2]\n[lead]\nच छ ॥\nCha Chha ||\n");
     expect(printedOnce(t).blocks.map((b) => [b.kind, b.lines.map((l) => l.orig)])).toEqual([
@@ -117,6 +146,12 @@ describe("the text files it reads", () => {
     expect(() => parse("[1]\n[lead]\nक ॥\nKa ||\n\n[2]\n[lead]\nख ॥\nKha ||\n", "refrain-blocks: two\n")).toThrow(/whole number/);
     expect(() => parse("[1]\nक ॥\nKa ||\n\n[2]\nख ॥\nKha ||\n", "refrain-blocks: 1\n")).toThrow(/marked with who sings/);
     expect(() => parse("[1]\n[lead]\nक ॥\nKa ||\n\n[2]\n[lead]\nख ॥\nKha ||\n", "refrain-blocks: 2\n")).toThrow(/no verse/);
+  });
+  test("refrain-lines is a whole number, for a text marked with who sings, leaving a verse in the first block", () => {
+    expect(() => parse("[1]\n[lead]\nक\nKa\nख ॥\nKha ||\n", "refrain-lines: one\n")).toThrow(/whole number/);
+    expect(() => parse("[1]\nक\nKa\nख ॥\nKha ||\n", "refrain-lines: 1\n")).toThrow(/marked with who sings/);
+    expect(() => parse("[1]\n[lead]\nक\nKa\nख ॥\nKha ||\n", "refrain-lines: 2\n")).toThrow(/no verse in the first block/);
+    expect(() => parse("[1]\n[lead]\nक\nKa\nख ॥\nKha ||\n\n[2]\n[lead]\nग ॥\nGa ||\n", "refrain-lines: 1\nrefrain-blocks: 1\n")).toThrow(/cannot go together/);
   });
   test("a line of a text marked with who sings has as many phrases in English as in the original", () => {
     expect(() => parse("[1]\n[lead]\nक, ख ॥\nKa Kha ||\n")).toThrow(/as many phrases/);
