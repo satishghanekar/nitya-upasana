@@ -1535,8 +1535,14 @@ test("the printout draws nothing with a background colour @chromium-only", async
   const { readFileSync } = await import("node:fs");
   const css = readFileSync(new URL("../css/15-print.css", import.meta.url), "utf8");
   const bgs = [...css.matchAll(/([^{}]+)\{[^}]*\bbackground(?:-color)?:\s*([^;]+);/g)].map((m) => m[1].trim().split("\n").pop().trim() + " → " + m[2]);
-  // the page's white, and the week grid's tinted heading row (a tint only: the grid's borders draw its lines)
-  expect(bgs).toEqual([":root[data-print] body → #fff !important", "#pv .pvgrid th → #f2efea"]);
+  // the page's white, the week grid's tinted heading row (a tint only: the grid's borders draw its lines), and the
+  // dhrupad's cream box as in the printed book (Satish, 2026-12-11): a tint only, its gold lines are borders
+  expect(bgs).toEqual([
+    ":root[data-print] body → #fff !important",
+    "#pv .pvgrid th → #f2efea",
+    "#pv .pvrefin → var(--book-cream)",
+    "#pv .pvt tr.pvref td → var(--book-cream)",
+  ]);
 });
 
 // The page's margins (Satish 2026-11-18): 17mm at the top, 19mm at the bottom (the page number in it), 25mm on the left

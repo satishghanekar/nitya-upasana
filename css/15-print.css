@@ -822,3 +822,120 @@
     font-size: 11pt;
   }
 }
+
+/* ==== The printed book's look (Satish, 2026-12-11: "make the app prints look similar to the book",
+   tests/tools/book/build.mjs in Sankathara Chaturthi): the dhrupad at the top between two gold lines on cream, its words
+   maroon; after every verse its opening words between gold dandas (js/print/write.js cue()); the title without its
+   number, a lotus between gold lines under it; the page numbers in the printout's own digits. Safari leaves the cream
+   off the paper (backgrounds), and prints no page numbers at all ==== */
+@media print {
+  #pv {
+    --book-gold: #8a6320;
+    --book-rule: #b98a3a;
+    --book-cream: #fbf3e2;
+  }
+  #pv .pvrefin {
+    padding: 1.5pt 12pt 2.5pt;
+    border-top: 0.8pt solid var(--book-rule);
+    border-bottom: 0.8pt solid var(--book-rule);
+    border-left: 0;
+    background: var(--book-cream);
+    /* stylelint-disable plugin/no-unsupported-browser-features -- where it is ignored, the box prints without its cream */
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+    /* stylelint-enable plugin/no-unsupported-browser-features */
+  }
+  #pv .pvref .pvl,
+  #pv .pvref .pvo,
+  #pv .pvref .pve {
+    color: var(--accent);
+  }
+  #pv .pvt tr.pvref td {
+    background: var(--book-cream);
+    color: var(--accent);
+    /* stylelint-disable plugin/no-unsupported-browser-features -- where it is ignored, the box prints without its cream */
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+    /* stylelint-enable plugin/no-unsupported-browser-features */
+  }
+  #pv .pvt tr.pvref td:first-child {
+    border-left: 0;
+  }
+  #pv .pvt tr:not(.pvref) + tr.pvref td,
+  #pv .pvt tr.pvref:first-child td {
+    border-top: 0.8pt solid var(--book-rule);
+  }
+  #pv .pvt tr.pvref.pvend td {
+    border-bottom: 0.8pt solid var(--book-rule);
+  }
+  /* inside its box the dhrupad needs less room than a block's first and last rows get: with the label row gone it is
+     the first row, and a text alone must not take a page more */
+  #pv .pvt tr.pvref:first-child td {
+    padding-top: 2pt;
+  }
+  #pv .pvt tr.pvref.pvend td {
+    padding-bottom: 3pt;
+  }
+  #pv .pvcue {
+    margin: 2pt 0 5pt;
+    color: var(--accent);
+    font-size: 11pt;
+  }
+  /* the lotus between its lines large enough to read as one (its rule a little wider than before, as tall as the room) */
+  #pv .pvtitle .pvorn-rule svg {
+    width: 30mm;
+    height: 1.9mm;
+  }
+  /* side by side: the dhrupad's lines and its cue centred in each language's column */
+  #pv .pvt tr:is(.pvref, .pvcuerow) td {
+    text-align: center;
+  }
+  #pv .pvt tr.pvcuerow td {
+    padding: 1pt 10pt 3pt;
+    color: var(--accent);
+    font-size: 10pt;
+  }
+  #pv .pvbar {
+    color: var(--book-gold);
+  }
+  #pv .pvtitle .pvnum {
+    display: none;
+  }
+  #pv :is(.pvorn-rule, .pvorn-end) {
+    color: var(--book-rule);
+  }
+  /* stylelint-disable plugin/no-unsupported-browser-features -- named pages: Safari and older browsers keep the digits */
+  #pv[data-digits="mr"] {
+    page: deva;
+  }
+  #pv[data-digits="kn"] {
+    page: kn;
+  }
+  #pv[data-digits="te"] {
+    page: te;
+  }
+  #pv[data-digits="gu"] {
+    page: gu;
+  }
+  /* stylelint-enable plugin/no-unsupported-browser-features */
+  @page deva {
+    @bottom-center {
+      content: "–  " counter(page, devanagari) "  –";
+    }
+  }
+  @page kn {
+    @bottom-center {
+      content: "–  " counter(page, kannada) "  –";
+    }
+  }
+  @page te {
+    @bottom-center {
+      content: "–  " counter(page, telugu) "  –";
+    }
+  }
+  @page gu {
+    @bottom-center {
+      content: "–  " counter(page, gujarati) "  –";
+    }
+  }
+}

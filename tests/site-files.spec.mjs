@@ -134,8 +134,9 @@ test("the scripts, styles and page stay within their size budget", () => {
   // mode, a recording played here, js/features/play.js, js/features/youtube.js and js/core/play-queue.js, and its words
   // in five languages, 469.8 KB then; 472.5 KB since 2026-11-27: Play in the app as a setting, off unless turned on, its
   // words in five languages, and pinch keeping a letter rather than a space, 471.35 KB then; 476 KB since 2026-12-09: a
-  // bhajan printed each line once, js/text/printed-once.js, as in Sankathara Chaturthi, 474.73 KB then on a Mac)
-  expect(gz([...parts.scripts, ...parts.modules]), "scripts, gzip bytes").toBeLessThanOrEqual(476_000);
+  // bhajan printed each line once, js/text/printed-once.js, as in Sankathara Chaturthi, 474.73 KB then on a Mac; 477 KB
+  // since 2026-12-11: the printout as the printed book, the dhrupad's opening words after each verse, 476.09 KB then)
+  expect(gz([...parts.scripts, ...parts.modules]), "scripts, gzip bytes").toBeLessThanOrEqual(477_000);
   // (71 KB since 2026-11-02: every size of the menus and labels named, from one scale in css/01-theme.css; 72 KB since
   // 2026-11-05: layout: lines, a Vedic chant line by line on screen and paper; 73 KB since 2026-11-06: Listen's button,
   // panel and marked line, 72.03 KB then; 73.5 KB since 2026-11-11: the Library's Book order | A–Z, 73.3 KB with it on a
@@ -166,8 +167,9 @@ test("the scripts, styles and page stay within their size budget", () => {
   // choices, the Reading sheet's rows and one row of icons under the heading, 97.07 KB then on a Mac;
   // 99 KB since 2026-11-26: the Listen card at the top of a text with a recording, 98.03 KB then on GitHub's; 99.5 KB
   // since 2026-12-11: Solo leaving the chorus's lines out again except in a text with "solo: every-line", 99.02 KB
-  // then on a Mac)
-  expect(gz(parts.css), "styles, gzip bytes").toBeLessThanOrEqual(99_500);
+  // then on a Mac; 100.5 KB since 2026-12-11: the printout as the printed book, its dhrupad box, cue and page numerals,
+  // 99.81 KB then)
+  expect(gz(parts.css), "styles, gzip bytes").toBeLessThanOrEqual(100_500);
   // (31 KB since 2026-11-09: About's Listen line with its chip icon and badge, and Help saying where it runs: 29.96 KB
   // then; 31.5 KB since 2026-11-12: Print in the Share menu on a phone beside its button in the top bar, and Help
   // saying so: 31.06 KB then; 32 KB since 2026-11-14: Go to's button and sheet, and Help on it: 31.56 KB then; 33 KB since

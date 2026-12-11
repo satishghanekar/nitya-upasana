@@ -6301,61 +6301,61 @@ Om Jai Jagdish Hare, Swami Jai Jagdish Hare |
 
 Bhaktajanon Ke Sankat, Daasjanon Ke Sankat, Kshan Mein Door Kare |
 
-Om Jai Jagdish Hare ||
+Om Jai Jagdish Hare || 1 ||
 
 Jo Dhyave Phal Pave, Dukh Binse Man Ka, Swami Dukh Binse Man Ka |
 
 Sukh Sampati Ghar Aave, Sukh Sampati Ghar Aave, Kasht Mite Tan Ka |
 
-Om Jai Jagdish Hare || 1 ||
+Om Jai Jagdish Hare || 2 ||
 
 Matapita Tum Mere, Sharan Gahoon Kiski, Swami Sharan Gahoon Kiski |
 
 Tum Bin Aur Na Dooja, Prabhu Bin Aur Na Dooja, Aas Karoon Jiski |
 
-Om Jai Jagdish Hare || 2 ||
+Om Jai Jagdish Hare || 3 ||
 
 Tum Pooran Paramatma, Tum Antaryami, Swami Tum Antaryami |
 
 Paar Brahma Parmeshwar, Paar Brahma Parmeshwar, Tum Sabke Swami |
 
-Om Jai Jagdish Hare || 3 ||
+Om Jai Jagdish Hare || 4 ||
 
 Tum Karuna Ke Sagar, Tum Paalan Karta, Swami Tum Paalan Karta |
 
 Main Moorakh Khal Kaami, Main Sevak Tum Swami, Krupa Karo Bharta |
 
-Om Jai Jagdish Hare || 4 ||
+Om Jai Jagdish Hare || 5 ||
 
 Tum Ho Ek Agochar, Sabke Pranpati, Swami Sabke Pranpati |
 
 Kis Vidhi Miloon Dayamay, Kis Vidhi Miloon Dayamay, Tumko Main Kumati |
 
-Om Jai Jagdish Hare || 5 ||
+Om Jai Jagdish Hare || 6 ||
 
 Deenbandhu Dukh Harta, Tum Rakshak Mere, Swami Tum Rakshak Mere |
 
 Apne Haath Uthao, Apne Sharan Lagao, Dwar Pada Tere |
 
-Om Jai Jagdish Hare || 6 ||
+Om Jai Jagdish Hare || 7 ||
 
 Vishay Vikar Mitao, Paap Haro Deva, Swami Paap Haro Deva |
 
 Shraddha Bhakti Badhao, Shraddha Prem Badhao, Santan Ki Seva |
 
-Om Jai Jagdish Hare || 7 ||
+Om Jai Jagdish Hare || 8 ||
 
 Tan Man Dhan Sab Hai Tera, Swami Sab Kuch Hai Tera |
 
 Tera Tujhko Arpan, Tera Tujhko Arpan, Kya Laage Mera |
 
-Om Jai Jagdish Hare || 8 ||
+Om Jai Jagdish Hare || 9 ||
 
 Shri Jagdishji Ki Aarti Jo Koi Nar Gave, Swami Jo Koi Nar Gave |
 
 Kahat Shivanand Swami, Man Vanchit Phal Pave |
 
-Om Jai Jagdish Hare || 9 ||
+Om Jai Jagdish Hare || 10 ||
 
 By Pt. Shardha Ram Phillauri ↗ (c. 1870)
 
@@ -9386,7 +9386,7 @@ Siddhivinayak Morya, Girijanandan Morya |
 
 Ganapati Bappa Morya, Mangal Murti Morya ||
 
-Ekdant Jay Morya, Gaurisut Morya |
+Ekdant Jay Morya, Gaurisut Jay Morya |
 
 Jay Lambodar Morya, Agradev Jay Morya |
 
@@ -9478,7 +9478,7 @@ Shankar Suvan Bhavani Nandan |
 
 Gaiye Ganapati Jagavandan ||
 
-Siddhi Sadan Gajvadan Vinayak |
+Siddhi Sadan Gajavadan Vinayak |
 
 Krupa Sindhu Sundar Sab Layak |
 
