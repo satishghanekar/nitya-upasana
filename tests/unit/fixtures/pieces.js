@@ -1753,6 +1753,7 @@ window.CONTENT = {
     },
     {
      "id": "a6",
+     "cls": "rf-after",
      "no": {
       "mr": "६.",
       "en": "6."

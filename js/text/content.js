@@ -14,7 +14,7 @@
 // - the credit links: [name](address) becomes a link that opens in a new tab, with its label and ↗.
 
 import { parseText, RECORDING, toHtml } from "./format.js";
-import { marked, printedOnce } from "./printed-once.js";
+import { marked, printedSolo } from "./printed-solo.js";
 import { LANGUAGES, pageFor, wikiLabel } from "../core/wiki.js";
 
 // The language the page is in: index.html's <html lang="mr"> (tests/unit/content.test.mjs checks they agree). A text
@@ -49,7 +49,7 @@ var SCRIPTS = LANGUAGES.filter(function (l) {
  *   ↻ ३ वेळा), which is part of the text and always shown, whatever the dhrupad setting
  * @typedef {{ id: string, text: string, lang?: string, cls?: string, prose?: true, no: Pair, title: Pair, tag: Pair,
  *   lead?: Item[], refrain?: { label: Pair, lines: Pair[] }, items: Item[], credit: string, listen?: string, partName?: Pair,
- *   ver?: string, print?: Piece }} Piece   print: a bhajan marked with who sings, as it is printed (js/text/printed-once.js)
+ *   ver?: string, print?: Piece }} Piece   print: a bhajan marked with who sings, as it is printed (js/text/printed-solo.js)
  *   lead: what comes before the dhrupad at the top (refrain), [once] lines and [note]s, shown above it; ver: in a text
  *   with versions, the file this one is from (its id is the text's, so the Library, sessions and Follow never see a
  *   difference)
@@ -279,6 +279,8 @@ export function toPiece(t, n, ctx) {
   if (t.stanzaNumbers === "as-written") p.cls = (p.cls ? p.cls + " " : "") + "ownsn";
   // solo: every-line: Solo leaves none of its lines out (css/04-columns-rail.css, "Who sings")
   if (t.solo === "every-line") p.cls = (p.cls ? p.cls + " " : "") + "solo-all";
+  // refrain-on-paper: after-verses: on paper no dhrupad box at the top, the whole line after each verse (js/print/write.js)
+  if (t.refrainOnPaper === "after-verses") p.cls = (p.cls ? p.cls + " " : "") + "rf-after";
   // layout: lines is a Vedic chant too (its font, its references glued, its printout), set line by line as its booklet
   // is rather than run on (css/02-core.css, "Vedic chants line by line")
   if (t.layout === "prose" || t.layout === "lines") p.prose = true;
@@ -417,13 +419,13 @@ export function buildContent(lib, files, more) {
     };
   }
   /**
-   * A bhajan marked with who sings also as it is printed, each line once (js/text/printed-once.js): the piece the
+   * A bhajan marked with who sings also as it is printed, as its solo singer sings it (js/text/printed-solo.js): the piece the
    * printout is built from (js/print/compose.js), with the reading piece's place in the page (its id, number and text)
    * @param {import("./format.js").Text} t @param {Piece} p
    */
   function printed(t, p) {
     if (!marked(t)) return;
-    p.print = Object.assign(toPiece(printedOnce(t), 0, ctx), { id: p.id, text: p.text, no: p.no });
+    p.print = Object.assign(toPiece(printedSolo(t), 0, ctx), { id: p.id, text: p.text, no: p.no });
   }
   var categories = lib.categories.map(function (c) {
     return {

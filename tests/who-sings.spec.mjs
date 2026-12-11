@@ -263,45 +263,38 @@ async function printVande(page, prefs, layout = "as") {
   await page.emulateMedia({ media: "print" });
 }
 
-// On paper a bhajan prints as printed bhajan books do (Satish, 2026-12-10; js/text/printed-once.js): each line once and
-// no one named, the refrain at the top and its cue after every verse, as an aarti prints, in whichever view the page is
+// On paper a bhajan prints whole, as its solo singer sings it (Satish, 2026-12-11; js/text/printed-solo.js): every verse
+// as written, numbered, no one named, no refrain box and no cues, the lines everyone sings red; in whichever view the
+// page is. वंदे गणपति has "solo: every-line", so every line of its file prints.
 for (const sing of ["group", "solo"])
-  test(`printed in the ${sing} view: each line once, no one named, the refrain at the top and after every verse @chromium-only`, async ({ page }) => {
+  test(`printed in the ${sing} view: whole, as the solo sings it, numbered, everyone's lines red @chromium-only`, async ({ page }) => {
     await printVande(page, { ...SETUPS.marathi, sing });
     const pv = page.locator("#pv .pvs");
     await expect(pv).toHaveCount(1);
-    // no key, no labels, no chorus line stepped in
-    await expect(page.locator("#pv .pvwkey, #pv .pvtog, #pv [class*='pvw-'], #pv .pvwcell")).toHaveCount(0);
-    // the refrain once, at the top
-    await expect(pv.locator(".pvref .pvl")).toHaveText(["वंदे गणपति विघ्नविनाशन, हे लंबोदर गजानना ॥"]);
-    // the three verses, each line once, numbered, each followed by the refrain's cue
-    const lines = await pv.locator(".pvl").allTextContents();
-    // (without the zero-width break marks, ¦ in the file)
-    expect(
-      lines.map((l) =>
-        l
-          .replace(/\u200b/g, "")
-          .replace(/\s+/g, " ")
-          .trim(),
-      ),
-    ).toEqual([
-      "वंदे गणपति विघ्नविनाशन, हे लंबोदर गजानना ॥",
-      "रिद्धि सिद्धि के दाता तुम हो ।",
-      "हे शशिशेखर नंदना ॥ १ ॥",
-      "जो ध्यावे वांछित फल पावे ।",
-      "अग्रदेव तुम्हें वंदना ॥ २ ॥",
-      "काम क्रोध मद लोभ आदि हरो ।",
-      "निर्विकार निर्मल मना ॥ ३ ॥",
-    ]);
-    await expect(pv.locator(".pvnote")).toHaveCount(3);
+    // no key, no labels, no chorus line stepped in, no refrain box, no cues
+    await expect(page.locator("#pv .pvwkey, #pv .pvtog, #pv [class*='pvw-'], #pv .pvwcell, #pv .pvref, #pv .pvnote")).toHaveCount(0);
+    const lines = (await pv.locator(".pvl").allTextContents()).map((l) =>
+      l
+        .replace(/\u200b/g, "")
+        .replace(/\s+/g, " ")
+        .trim(),
+    );
+    expect(lines[0]).toBe("वंदे गणपति विघ्नविनाशन, हे लंबोदर गजानना ।");
+    // the file's every line (solo: every-line), its verses numbered in order
+    expect(lines.length).toBe(17);
+    expect(lines.filter((l) => /॥ [१-९] ॥$/.test(l)).map((l) => l.slice(-3, -2))).toEqual(["१", "२", "३"]);
+    // (the ending, the last two lines everyone sings, is no verse: no number)
+    // everyone's lines (and the chorus's, kept here) red, the lead's not
+    const red = await pv.locator(".pvl.pvall").count();
+    expect(red).toBeGreaterThan(0);
+    expect(red).toBeLessThan(lines.length);
   });
 
-test("printed side by side: each line once beside its English, no one named @chromium-only", async ({ page }) => {
+test("printed side by side: whole beside its English, no one named @chromium-only", async ({ page }) => {
   await printVande(page, SETUPS.both, "side");
   await expect(page.locator("#pv .pvwkey, #pv .pvtog, #pv [class*='pvw-'], #pv .pvwcell")).toHaveCount(0);
   const rows = await page.locator("#pv .pvs tr.pvrow").evaluateAll((rs) => rs.map((r) => r.textContent.replace(/\s+/g, " ").trim()));
-  expect(rows).toHaveLength(7);
-  expect(new Set(rows).size).toBe(7);
+  expect(rows).toHaveLength(17);
   expect(rows[0]).toContain("Vande Ganapati Vighnavinashan, He Lambodar Gajanana");
 });
 

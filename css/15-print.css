@@ -939,3 +939,12 @@
     }
   }
 }
+
+/* ==== A bhajan as its solo singer sings it (Satish, 2026-12-11: "highlight the chorus part in red"): the lines everyone
+   sings in the refrain's red (js/print/write.js, .pvall) ==== */
+@media print {
+  #pv .pvall,
+  #pv .pvt tr.pvall td {
+    color: var(--accent);
+  }
+}

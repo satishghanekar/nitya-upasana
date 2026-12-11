@@ -37,13 +37,11 @@
  * @typedef {{
  *   id: string, title: string, titleEn: string, language: string, lines?: number, letters?: number,
  *   legacyId?: string, lineIds?: string, lineIdExceptions?: Record<string, string>,
- *   refrain: "every-verse" | "always" | "none", refrainFirst?: boolean, layout?: "prose" | "lines", stanzaNumbers?: "as-written", refrainBlocks?: number, refrainLines?: number, solo?: "every-line", partName?: string,
+ *   refrain: "every-verse" | "always" | "none", refrainFirst?: boolean, layout?: "prose" | "lines", stanzaNumbers?: "as-written", solo?: "every-line", refrainOnPaper?: "after-verses", partName?: string,
  *   credit?: TextCredit, versionName?: string, recording?: string,
  *   blocks: Block[]
  * }} Text
  */
-
-import { phrases } from "./printed-once.js";
 
 // Header fields: [name in the file, property of Text, required]. Also the order formatText() writes them in.
 /** @type {[string, keyof Text, boolean][]} */
@@ -59,12 +57,11 @@ const FIELDS = [
   ["refrain-before-first", "refrainFirst", false],
   ["layout", "layout", false],
   ["stanza-numbers", "stanzaNumbers", false],
-  // a text marked with who sings, printed (js/text/printed-once.js): its refrain is its first n blocks, not just the first
-  ["refrain-blocks", "refrainBlocks", false],
-  // or its first n lines, when the first block goes on with the first verse (वंदे गणपति विघ्नविनाशन)
-  ["refrain-lines", "refrainLines", false],
   // a text marked with who sings whose Solo shows every line, the chorus's too (Satish, 2026-12-10: वंदे गणपति only)
   ["solo", "solo", false],
+  // a one-line dhrupad that the first verse starts with (आरती ज्ञानराजा): on paper no box at the top, the whole line
+  // after each verse (Satish, 2026-12-11; js/print/write.js, the printed book)
+  ["refrain-on-paper", "refrainOnPaper", false],
   ["part-name", "partName", false],
   // who or what it comes from (CREDIT below): "author samarth-ramdas", "source rigveda | मण्डल ९ | Mandala 9"
   ["credit", "credit", false],
@@ -154,6 +151,7 @@ export function parseText(raw, name) {
     if (key === "layout" && val !== "prose" && val !== "lines") fail(at, 'layout can only be "prose" or "lines"');
     if (key === "stanza-numbers" && val !== "as-written") fail(at, 'stanza-numbers can only be "as-written"');
     if (key === "solo" && val !== "every-line") fail(at, 'solo can only be "every-line"');
+    if (key === "refrain-on-paper" && val !== "after-verses") fail(at, 'refrain-on-paper can only be "after-verses"');
     // what the text's parts are called, in both languages, for Go to (js/text/outline.js): "अनुवाकः | Anuvaka"
     if (key === "version-name" && !/^[^|]*[^|\s] \| \S[^|]*$/.test(val)) fail(at, 'version-name is "name | English name", like "प्रचलित | Popular"');
     if (key === "part-name" && !/^[^|]*[^|\s] \| \S[^|]*$/.test(val)) fail(at, 'part-name is "name | English name", like "अनुवाकः | Anuvaka"');
@@ -174,8 +172,8 @@ export function parseText(raw, name) {
       if (c && c[3]) cr.also = c[3];
       if (c && c[4]) cr.detail = { mr: c[4], en: c[5] };
       t[prop] = cr;
-    } else if (key === "lines" || key === "letters" || key === "refrain-blocks" || key === "refrain-lines") {
-      if (!/^[1-9][0-9]*$/.test(val)) fail(at, /^refrain-/.test(key) ? key + " is a whole number" : key + " is a whole number (npm run texts writes it)");
+    } else if (key === "lines" || key === "letters") {
+      if (!/^[1-9][0-9]*$/.test(val)) fail(at, key + " is a whole number (npm run texts writes it)");
       t[prop] = Number(val);
     } else if (key === "refrain-before-first") {
       if (val !== "yes") fail(at, 'refrain-before-first can only be "yes"');
@@ -269,25 +267,8 @@ export function parseText(raw, name) {
   }
   close(rows.length);
   if (marked && unmarked) fail(file, "a text marked with who sings has [lead], [chorus] or [together] before the first line pair of every block");
-  // printed each phrase once (js/text/printed-once.js), the English line keeping the same phrases as the original
-  if (marked)
-    t.blocks.forEach(function (/** @type {Block} */ b) {
-      b.lines.forEach(function (l) {
-        if (phrases(l.orig, "orig").length !== phrases(l.en, "en").length)
-          fail(file, 'a line of a text marked with who sings has as many phrases (between commas) in English as in the original: "' + l.orig + '"');
-      });
-    });
-  if (t.refrainBlocks && !marked) fail(file, "refrain-blocks is for a text marked with who sings");
-  if (t.refrainBlocks && t.refrainBlocks >= t.blocks.length) fail(file, "refrain-blocks leaves no verse after the refrain");
-  if (t.refrainLines && !marked) fail(file, "refrain-lines is for a text marked with who sings");
   if (t.solo && !marked) fail(file, "solo is for a text marked with who sings");
-  if (t.refrainLines && t.refrainBlocks) fail(file, "refrain-lines and refrain-blocks cannot go together");
-  if (t.refrainLines) {
-    var first = t.blocks.find(function (/** @type {Block} */ b) {
-      return b.kind !== "once";
-    });
-    if (!first || t.refrainLines >= first.lines.length) fail(file, "refrain-lines leaves no verse in the first block");
-  }
+  if (t.refrainOnPaper && t.refrain !== "every-verse") fail(file, "refrain-on-paper is for a text with refrain: every-verse");
 
   // How the blocks fit the refrain pattern
   /** @type {Block[]} */
