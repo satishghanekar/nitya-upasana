@@ -9,6 +9,7 @@ import { outline, placeAt, sessionOutline, verseAt, verseByNumber } from "../tex
 import { byId, onPiece, root } from "../core/page.js";
 import { goLine } from "./bars.js";
 import { jumpTo, ovDone, ovPush } from "./history.js";
+import { pageOpen } from "./overlays.js";
 import { runIds } from "./today-card.js";
 import { about, spanFor, spoken } from "./routine-time.js";
 import { menuWords } from "../core/strings.js";
@@ -208,9 +209,13 @@ export function whereMark(c, onText, l, title) {
   // the text being read is marked with who sings (js/features/who-sings.js): while the page scrolls, its singing choices
   // take the pill's place (in a session, Go to keeps its "५ / ८" at the end), and the Reading sheet shows them
   if (root.hasAttribute("data-who-here") !== !!(c && c.classList.contains("who"))) root.toggleAttribute("data-who-here");
-  // and once its heading has gone under the top bar: a computer, whose bars never tuck, then shows the singing pill
-  // under its top bar (css/07-bottom-bar-folds.css), the choices under the heading being out of sight
-  if (root.hasAttribute("data-who-pin") !== !!(c && onText && c.classList.contains("who"))) root.toggleAttribute("data-who-pin");
+  // and once the choices under its heading have gone under the pill (or the top bar), the pill shows them: before
+  // that they were there twice, the pill's over the text's own (Satish, 2026-12-12, an iPhone with the bars tucked
+  // and the heading still on screen). A computer, whose bars never tuck, shows the pill under its top bar then.
+  // (Measured against the pill's place, safe area and all; a text folded shut has no choices on screen.)
+  var sing = c && c.classList.contains("who") && !pageOpen() ? c.querySelector(":scope > .sing") : null,
+    gone = !!sing && sing.getBoundingClientRect().bottom < Math.max(64, byId("tuck").getBoundingClientRect().bottom);
+  if (root.hasAttribute("data-who-pin") !== gone) root.toggleAttribute("data-who-pin");
   var s = c ? session() : null,
     long = !!(c && outlines[c.id]),
     on = !!(c && onText && (long || s)),

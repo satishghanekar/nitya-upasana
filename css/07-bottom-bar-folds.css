@@ -1230,7 +1230,8 @@ html[data-asb="1"] {
 
 /* ==== Who sings while the page scrolls (Satish, 2026-11-24): in a text marked with who sings (data-who-here, set by
    js/features/where.js) the pill shown while the bars are tucked is its singing choices instead of its name (#tks):
-   one tap to switch, no menu. Each choice an icon, the chosen ones with their word too (Solo: one person; Group: three;
+   one tap to switch, no menu. Only once the choices under the heading have gone under it (data-who-pin): before
+   that the pill is what it is in any text, and the choices are not on the screen twice. Each choice an icon, the chosen ones with their word too (Solo: one person; Group: three;
    my part: the three with mine filled in; a rule on a round button bent into a "(", so none). In a session the Go to pill stays beside it,
    showing only "५ / ८" and its arrow. The same choices in the Reading sheet (.rs-who), for when the bars are back. ==== */
 #tks {
@@ -1248,10 +1249,10 @@ html[data-asb="1"] {
   font: 600 var(--fz-s) / 1.2 var(--body);
   pointer-events: auto;
 }
-html[data-who-here] #tks {
+html[data-who-here][data-who-pin] #tks {
   display: flex;
 }
-html[data-who-here] #tuck {
+html[data-who-here][data-who-pin] #tuck {
   gap: 6px;
 }
 #tks > div {
@@ -1301,10 +1302,10 @@ html[data-sing="solo"] #tks .sing-part {
   }
 }
 /* the text's name gives its place to the choices; in a session Go to keeps its count and arrow */
-html[data-who-here] #tkb:not([aria-haspopup]) {
+html[data-who-here][data-who-pin] #tkb:not([aria-haspopup]) {
   display: none;
 }
-html[data-who-here] #tkb[aria-haspopup] :is(#tkw, .wh-in, .wh-left, .wh-dot) {
+html[data-who-here][data-who-pin] #tkb[aria-haspopup] :is(#tkw, .wh-in, .wh-left, .wh-dot) {
   display: none;
 }
 html:not([data-who-here]) .rs-who,
@@ -1337,9 +1338,9 @@ html[data-sing="solo"] .rs-part {
 }
 
 /* ==== Who sings on a computer (the wide layout, data-rail): its bars never tuck, so the pill never showed there; once a
-   marked text's heading has gone under the top bar (data-who-pin, js/features/where.js) the singing pill shows under
-   the top bar, centred over the text's column (--L, --S, --W: css/04-columns-rail.css), on its band. Go to's pill
-   stays a phone's and a tablet's. ==== */
+   marked text's choices under its heading have gone under the top bar (data-who-pin, js/features/where.js) the
+   singing pill shows under the top bar, centred over the text's column (--L, --S, --W: css/04-columns-rail.css), on
+   its band. Go to's pill stays a phone's and a tablet's. ==== */
 @media screen and (min-width: 1024px) and (orientation: landscape) {
   html[data-rail="1"][data-who-here][data-who-pin]:not([data-home="1"], [data-tuck="1"]) #tuck {
     visibility: visible;
