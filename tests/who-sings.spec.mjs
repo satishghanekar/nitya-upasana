@@ -210,6 +210,34 @@ test("while the page scrolls, the pill is the singing choices: one tap to switch
   await expect(page.locator("#tkb")).toBeVisible();
 });
 
+// The bars tucked while the heading is still on screen (Satish, 2026-12-12, an iPhone): the choices under the heading
+// are in sight, so the pill is the text's name, as in any text, not the choices a second time; once they have gone
+// under the pill, the pill is the choices
+test("the singing choices are never on the screen twice: the pill shows them only once the heading's have gone under it @chromium-only", async ({ page }) => {
+  await openSite(page, SETUPS.marathi);
+  await readText(page, VANDE);
+  const own = page.locator(`#${VANDE} > .sing`);
+  // the text's own choices a little under the pill's place
+  await page.evaluate((id) => {
+    const s = document.querySelector("#" + id + " > .sing");
+    scrollBy(0, s.getBoundingClientRect().top - 150);
+  }, VANDE);
+  await page.evaluate(() => document.documentElement.setAttribute("data-tuck", "1"));
+  await expect(own).toBeInViewport();
+  await expect(page.locator("html")).not.toHaveAttribute("data-who-pin", "");
+  await expect(page.locator("#tks")).toBeHidden();
+  await expect(page.locator("#tkb")).toBeVisible();
+  // scrolled on, the text's own under the pill: the pill is the choices
+  await page.evaluate(() => scrollBy(0, 200));
+  await expect(page.locator("html")).toHaveAttribute("data-who-pin", "");
+  await expect(page.locator("#tks")).toBeVisible();
+  await expect(page.locator("#tkb")).toBeHidden();
+  // and back: the choices once more
+  await page.evaluate(() => scrollBy(0, -200));
+  await expect(page.locator("html")).not.toHaveAttribute("data-who-pin", "");
+  await expect(page.locator("#tks")).toBeHidden();
+});
+
 // A computer's bars never tuck: once the heading has gone under the top bar, the singing pill shows under it, over the
 // text's column
 test("on a computer the singing pill shows under the top bar once the heading has scrolled away @chromium-only", async ({ page }) => {
