@@ -2311,8 +2311,8 @@ window.CONTENT = {
         },
         {
          "l": "s9l4",
-         "mr": "माथे सिंदूर सोहे, ​मूसे की सवारी ॥",
-         "en": "Maathe Sindoor Sohe, ​Moose Ki Savaari ||"
+         "mr": "माथे सिंदूर सोहे, ​मूस की सवारी ॥",
+         "en": "Maathe Sindoor Sohe, ​Moos Ki Savaari ||"
         },
         {
          "l": "s9l5",

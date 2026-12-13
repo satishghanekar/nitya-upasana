@@ -8,7 +8,7 @@ refrain: every-verse
 refrain-before-first: yes
 credit: traditional
 lines: 10
-letters: 342
+letters: 341
 ---
 [dhrupad]
 जय गणेश जय गणेश, ¦जय गणेश देवा ।
@@ -19,8 +19,8 @@ Mata Jaaki Parvati, ¦Pita Mahadeva ||
 [1]
 एकदंत दयावंत, ¦चार भुजा धारी ।
 Ekadant Dayavant, ¦Chaar Bhuja Dhaari |
-माथे सिंदूर सोहे, ¦मूसे की सवारी ॥
-Maathe Sindoor Sohe, ¦Moose Ki Savaari ||
+माथे सिंदूर सोहे, ¦मूस की सवारी ॥
+Maathe Sindoor Sohe, ¦Moos Ki Savaari ||
 पान चढ़े फूल चढ़े, ¦और चढ़े मेवा ।
 Paan Chadhe Phool Chadhe, ¦Aur Chadhe Meva |
 लड्डुअन का भोग लगे, ¦संत करें सेवा ॥
