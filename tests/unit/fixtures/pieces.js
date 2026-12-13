@@ -882,8 +882,8 @@ window.CONTENT = {
         "en": "Jai Jai Shri Ganraj Vidyasukhdata |"
        },
        {
-        "mr": "धन्य तुम्हारा दर्शन मेरा मन रमता ।",
-        "en": "Dhanya Tumhara Darshan Mera Man Ramata |"
+        "mr": "धन्य तुम्हारो दर्शन मेरा मन रमता ।",
+        "en": "Dhanya Tumharo Darshan Mera Man Ramata |"
        },
        {
         "mr": "जय देव जय देव ॥ धृ. ॥",
@@ -934,8 +934,8 @@ window.CONTENT = {
         {
          "l": "s2l6",
          "rf": true,
-         "mr": "धन्य तुम्हारा दर्शन मेरा मन रमता ।",
-         "en": "Dhanya Tumhara Darshan Mera Man Ramata |"
+         "mr": "धन्य तुम्हारो दर्शन मेरा मन रमता ।",
+         "en": "Dhanya Tumharo Darshan Mera Man Ramata |"
         },
         {
          "l": "s2l7",
@@ -987,8 +987,8 @@ window.CONTENT = {
         {
          "l": "s2l13",
          "rf": true,
-         "mr": "धन्य तुम्हारा दर्शन मेरा मन रमता ।",
-         "en": "Dhanya Tumhara Darshan Mera Man Ramata |"
+         "mr": "धन्य तुम्हारो दर्शन मेरा मन रमता ।",
+         "en": "Dhanya Tumharo Darshan Mera Man Ramata |"
         },
         {
          "l": "s2l14",
@@ -1040,8 +1040,8 @@ window.CONTENT = {
         {
          "l": "s2l20",
          "rf": true,
-         "mr": "धन्य तुम्हारा दर्शन मेरा मन रमता ।",
-         "en": "Dhanya Tumhara Darshan Mera Man Ramata |"
+         "mr": "धन्य तुम्हारो दर्शन मेरा मन रमता ।",
+         "en": "Dhanya Tumharo Darshan Mera Man Ramata |"
         },
         {
          "l": "s2l21",

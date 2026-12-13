@@ -12,8 +12,8 @@ letters: 487
 [dhrupad]
 जय जय श्री गणराज विद्यासुखदाता ।
 Jai Jai Shri Ganraj Vidyasukhdata |
-धन्य तुम्हारा दर्शन मेरा मन रमता ।
-Dhanya Tumhara Darshan Mera Man Ramata |
+धन्य तुम्हारो दर्शन मेरा मन रमता ।
+Dhanya Tumharo Darshan Mera Man Ramata |
 जय देव जय देव ॥ धृ. ॥
 Jai Dev Jai Dev || Dhr. ||
 
