@@ -8,7 +8,7 @@ refrain: every-verse
 refrain-before-first: yes
 credit: traditional
 lines: 10
-letters: 341
+letters: 342
 ---
 [dhrupad]
 जय गणेश जय गणेश, ¦जय गणेश देवा ।
@@ -27,8 +27,8 @@ Paan Chadhe Phool Chadhe, ¦Aur Chadhe Meva |
 Ladduan Ka Bhog Lage, ¦Sant Kare Seva ||
 
 [2]
-अंधे को आँख देत, ¦कोढ़ी को काया ।
-Andhe Ko Aankh Det, ¦Kodhi Ko Kaaya |
+अंधन को आँख देत, ¦कोढ़िन को काया ।
+Andhan Ko Aankh Det, ¦Kodhin Ko Kaaya |
 बाँझन को पुत्र देत, ¦निर्धन को माया ॥
 Baanjhan Ko Putra Det, ¦Nirdhan Ko Maaya ||
 सूर श्याम शरण आए, ¦सफल कीजे सेवा ।

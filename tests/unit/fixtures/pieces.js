@@ -2353,8 +2353,8 @@ window.CONTENT = {
        "lines": [
         {
          "l": "s9l9",
-         "mr": "अंधे को आँख देत, ​कोढ़ी को काया ।",
-         "en": "Andhe Ko Aankh Det, ​Kodhi Ko Kaaya |"
+         "mr": "अंधन को आँख देत, ​कोढ़िन को काया ।",
+         "en": "Andhan Ko Aankh Det, ​Kodhin Ko Kaaya |"
         },
         {
          "l": "s9l10",
@@ -2590,8 +2590,8 @@ window.CONTENT = {
        "lines": [
         {
          "l": "s10l28",
-         "mr": "श्री जगदीशजी की आरती जो कोई नर गावे, ​स्वामी जो कोई नर गावे ।",
-         "en": "Shri Jagdishji Ki Aarti Jo Koi Nar Gave, ​Swami Jo Koi Nar Gave |"
+         "mr": "त्रिगुणस्वामी जी की आरती जो कोई नर गावे, ​स्वामी जो कोई नर गावे ।",
+         "en": "Trigunswami Ji Ki Aarti Jo Koi Nar Gave, ​Swami Jo Koi Nar Gave |"
         },
         {
          "l": "s10l29",
