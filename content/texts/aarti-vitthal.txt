@@ -6,10 +6,9 @@ legacy-id: a7
 line-ids: s7l
 line-id-exceptions: s7l4=s7l4r
 refrain: every-verse
-refrain-before-first: yes
 credit: author vishnudas-nama, also namdev
 lines: 17
-letters: 640
+letters: 594
 ---
 [dhrupad]
 येई ओ विठ्ठले माझी माऊली ये । येई ओ विठ्ठले माझी माऊली ये ॥ धृ. ॥
