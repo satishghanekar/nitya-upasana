@@ -47,11 +47,12 @@ describe("CONTENT from the text files", () => {
     const { version, who, ...ui } = C.ui; // eslint-disable-line no-unused-vars
     expect(ui).toStrictEqual(OLD.ui);
   });
-  // (60 <br>: the Vitthal Aarti's dhrupad breaks after its first half in English and at the top too, Satish 2026-10-23)
-  test("the marks that matter are all there: 60 <br>, 156 zero-width spaces, svara marks", () => {
+  // (48 <br> and 150 zero-width spaces since the Vitthal Aarti's dhrupad is one line, its two halves side by side,
+  // and opens its first verse too: Satish 2026-12-13, "put the refrain on 1 line"; 60 and 156 before)
+  test("the marks that matter are all there: 48 <br>, 150 zero-width spaces, svara marks", () => {
     const s = JSON.stringify(allLines(OLD_C));
-    expect(count(s, /<br>/g)).toBe(60);
-    expect(count(s, /​/g)).toBe(156);
+    expect(count(s, /<br>/g)).toBe(48);
+    expect(count(s, /​/g)).toBe(150);
     for (const m of [/॑/g, /॒/g, /᳚/g]) expect(count(s, m)).toBe(count(JSON.stringify(allLines(OLD)), m));
     expect(count(s, /॑/g)).toBeGreaterThan(0);
   });

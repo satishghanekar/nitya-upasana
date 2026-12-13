@@ -6190,10 +6190,11 @@ By Rama Janardan
 7. Viṭhṭhalācī Āratī
 Refrain (sung after every verse)
 
-yeī o viṭhṭhale mājhī māūlī ye |
-yeī o viṭhṭhale mājhī māūlī ye || dhṛ. ||
+yeī o viṭhṭhale mājhī māūlī ye | yeī o viṭhṭhale mājhī māūlī ye || dhṛ. ||
 
 ↻ Refrain
+
+yeī o viṭhṭhale mājhī māūlī ye | yeī o viṭhṭhale mājhī māūlī ye |
 
 niḍhaḷāvarī kara, niḍhaḷāvarī kara ṭhevunī vāṭa mī pāhe |
 
