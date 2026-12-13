@@ -12251,17 +12251,19 @@ By Rama Janardan
 विठ्ठलाची आरती
 ध्रुपद Refrain
 
-Yei O Vitthale Majhi Maauli Ye |
-Yei O Vitthale Majhi Maauli Ye || Dhr. ||
+Yei O Vitthale Majhi Maauli Ye | Yei O Vitthale Majhi Maauli Ye || Dhr. ||
 
-येई ओ विठ्ठले माझी माऊली ये ।​
-येई ओ विठ्ठले माझी माऊली ये ॥ धृ. ॥
+येई ओ विठ्ठले माझी माऊली ये । येई ओ विठ्ठले माझी माऊली ये ॥ धृ. ॥
 
 ↻ ध्रुपदRefrain
+
+Yei O Vitthale Majhi Maauli Ye | Yei O Vitthale Majhi Maauli Ye |
 
 Nidhalavari Kar, Nidhalavari Kar Thevuni Vaat Mi Pahe |
 
 Ho Deva Vaat Mi Pahe || 1 ||
+
+येई ओ विठ्ठले माझी माऊली ये । येई ओ विठ्ठले माझी माऊली ये ।
 
 निढळावरी कर, ​निढळावरी कर ठेवुनी वाट मी पाहे ।
 

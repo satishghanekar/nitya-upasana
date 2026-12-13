@@ -8,18 +8,20 @@ line-id-exceptions: s7l4=s7l4r
 refrain: every-verse
 refrain-before-first: yes
 credit: author vishnudas-nama, also namdev
-lines: 16
-letters: 596
+lines: 17
+letters: 640
 ---
 [dhrupad]
-येई ओ विठ्ठले माझी माऊली ये ।¦ // येई ओ विठ्ठले माझी माऊली ये ॥ धृ. ॥
-Yei O Vitthale Majhi Maauli Ye | // Yei O Vitthale Majhi Maauli Ye || Dhr. ||
+येई ओ विठ्ठले माझी माऊली ये । येई ओ विठ्ठले माझी माऊली ये ॥ धृ. ॥
+Yei O Vitthale Majhi Maauli Ye | Yei O Vitthale Majhi Maauli Ye || Dhr. ||
 
 [dhrupad repeated]
-येई ओ विठ्ठले माझी माऊली ये ।¦ // येई ओ विठ्ठले माझी माऊली ये ॥ धृ. ॥
-Yei O Vitthale Majhi Maauli Ye | // Yei O Vitthale Majhi Maauli Ye || Dhr. ||
+येई ओ विठ्ठले माझी माऊली ये । येई ओ विठ्ठले माझी माऊली ये ॥ धृ. ॥
+Yei O Vitthale Majhi Maauli Ye | Yei O Vitthale Majhi Maauli Ye || Dhr. ||
 
 [1]
+येई ओ विठ्ठले माझी माऊली ये । येई ओ विठ्ठले माझी माऊली ये ।
+Yei O Vitthale Majhi Maauli Ye | Yei O Vitthale Majhi Maauli Ye |
 निढळावरी कर, ¦निढळावरी कर ठेवुनी वाट मी पाहे ।
 Nidhalavari Kar, ¦Nidhalavari Kar Thevuni Vaat Mi Pahe |
 हो देवा वाट मी पाहे ॥

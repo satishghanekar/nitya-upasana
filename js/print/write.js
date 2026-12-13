@@ -227,8 +227,9 @@ export function createWriter(o) {
     if (head.length || last) out.push((last ? [last] : []).concat(head));
     return out;
   }
-  // "॥ धृ. ॥" at a line's end: a danda, a short word with a full stop, a danda (in any letters, fixed spaces or not)
-  var DHRU_MARK = /(?:\s|&nbsp;)*(॥|\|\|)(?:\s|&nbsp;)*[^\s&;.॥|<>]{1,4}\.(?:\s|&nbsp;)*(?:॥|\|\|)\s*$/;
+  // "॥ धृ. ॥" at a line's end: a danda, a short word with a full stop, a danda (in any letters, fixed spaces or not),
+  // inside the last half of a line kept whole (span.zs) too, as the Vitthal Aarti's one-line dhrupad is (2026-12-13)
+  var DHRU_MARK = /(?:\s|&nbsp;)*(॥|\|\|)(?:\s|&nbsp;)*[^\s&;.॥|<>]{1,4}\.(?:\s|&nbsp;)*(?:॥|\|\|)\s*((?:<\/span>)*)\s*$/;
   // The lines of a part (a stanza, the dhrupad, a line said once) in a language: each as written, with the stanza
   // number the page adds; a dhrupad line inside a stanza only when the dhrupad is said after every verse
   /** @param {HTMLElement} u @param {string} k @returns {{ html: string, rf: boolean, all: boolean }[]} */
@@ -245,7 +246,7 @@ export function createWriter(o) {
         return {
           // the dhrupad ends with a plain danda on paper: its box and the cues say it is the dhrupad, so no "॥ धृ. ॥"
           // (|| Dhr. ||, or धृ in the letters it is shown in) as the aarti books write it (Satish, 2026-12-11)
-          html: p.innerHTML.replace(DHRU_MARK, "&nbsp;$1"),
+          html: p.innerHTML.replace(DHRU_MARK, "&nbsp;$1$2"),
           rf: p.classList.contains("rf") || u.classList.contains("rf"),
           // a bhajan's line sung by everyone (or the chorus, where Solo keeps them), red on paper (Satish, 2026-12-11)
           all: !!p.getAttribute("data-who"),
