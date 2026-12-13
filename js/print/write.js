@@ -64,7 +64,7 @@ export function createWriter(o) {
     if (html !== undefined) e.innerHTML = html;
     return e;
   }
-  // The printout's ornaments, one set used everywhere (Satish 2026-11-17, "a book-like feel"): a rule with a diamond
+  // The printout's ornaments, one set used everywhere (Satish 2026-11-17, "a book-like feel"): a rule with a lotus
   // under a title, three diamonds where a text ends, a lotus on the cover. Drawn (SVG, in the accent colour through
   // currentColor), never a background: Safari leaves backgrounds off the paper unless the reader asks for them
   /** @type {Record<string, string>} */
