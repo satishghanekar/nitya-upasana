@@ -6,7 +6,7 @@ legacy-id: a10
 line-ids: s10l
 credit: author shardha-ram-phillauri
 lines: 30
-letters: 928
+letters: 932
 ---
 [1]
 ॐ जय जगदीश हरे, ¦स्वामी जय जगदीश हरे ।
@@ -81,8 +81,8 @@ Tera Tujhko Arpan, ¦Tera Tujhko Arpan, ¦Kya Laage Mera |
 Om Jai Jagdish Hare ||
 
 [10]
-श्री जगदीशजी की आरती जो कोई नर गावे, ¦स्वामी जो कोई नर गावे ।
-Shri Jagdishji Ki Aarti Jo Koi Nar Gave, ¦Swami Jo Koi Nar Gave |
+त्रिगुणस्वामी जी की आरती जो कोई नर गावे, ¦स्वामी जो कोई नर गावे ।
+Trigunswami Ji Ki Aarti Jo Koi Nar Gave, ¦Swami Jo Koi Nar Gave |
 कहत शिवानन्द स्वामी, ¦मन वांछित फल पावे ।
 Kahat Shivanand Swami, ¦Man Vanchit Phal Pave |
 ॐ जय जगदीश हरे ॥

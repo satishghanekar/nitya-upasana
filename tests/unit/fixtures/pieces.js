@@ -882,8 +882,8 @@ window.CONTENT = {
         "en": "Jai Jai Shri Ganraj Vidyasukhdata |"
        },
        {
-        "mr": "धन्य तुम्हारा दर्शन मेरा मन रमता ।",
-        "en": "Dhanya Tumhara Darshan Mera Man Ramata |"
+        "mr": "धन्य तुम्हारो दर्शन मेरा मन रमता ।",
+        "en": "Dhanya Tumharo Darshan Mera Man Ramata |"
        },
        {
         "mr": "जय देव जय देव ॥ धृ. ॥",
@@ -911,8 +911,8 @@ window.CONTENT = {
         },
         {
          "l": "s2l4",
-         "mr": "महिमा कहे न जाय लागत हूँ पाद को ॥",
-         "en": "Mahima Kahe Na Jay Lagat Hoon Paad Ko ||"
+         "mr": "महिमा कहे न जाय लागत हूँ पद को ॥",
+         "en": "Mahima Kahe Na Jay Lagat Hoon Pad Ko ||"
         }
        ]
       },
@@ -934,8 +934,8 @@ window.CONTENT = {
         {
          "l": "s2l6",
          "rf": true,
-         "mr": "धन्य तुम्हारा दर्शन मेरा मन रमता ।",
-         "en": "Dhanya Tumhara Darshan Mera Man Ramata |"
+         "mr": "धन्य तुम्हारो दर्शन मेरा मन रमता ।",
+         "en": "Dhanya Tumharo Darshan Mera Man Ramata |"
         },
         {
          "l": "s2l7",
@@ -987,8 +987,8 @@ window.CONTENT = {
         {
          "l": "s2l13",
          "rf": true,
-         "mr": "धन्य तुम्हारा दर्शन मेरा मन रमता ।",
-         "en": "Dhanya Tumhara Darshan Mera Man Ramata |"
+         "mr": "धन्य तुम्हारो दर्शन मेरा मन रमता ।",
+         "en": "Dhanya Tumharo Darshan Mera Man Ramata |"
         },
         {
          "l": "s2l14",
@@ -1040,8 +1040,8 @@ window.CONTENT = {
         {
          "l": "s2l20",
          "rf": true,
-         "mr": "धन्य तुम्हारा दर्शन मेरा मन रमता ।",
-         "en": "Dhanya Tumhara Darshan Mera Man Ramata |"
+         "mr": "धन्य तुम्हारो दर्शन मेरा मन रमता ।",
+         "en": "Dhanya Tumharo Darshan Mera Man Ramata |"
         },
         {
          "l": "s2l21",
@@ -2311,8 +2311,8 @@ window.CONTENT = {
         },
         {
          "l": "s9l4",
-         "mr": "माथे सिंदूर सोहे, ​मूसे की सवारी ॥",
-         "en": "Maathe Sindoor Sohe, ​Moose Ki Savaari ||"
+         "mr": "माथे सिंदूर सोहे, ​मूस की सवारी ॥",
+         "en": "Maathe Sindoor Sohe, ​Moos Ki Savaari ||"
         },
         {
          "l": "s9l5",
@@ -2353,8 +2353,8 @@ window.CONTENT = {
        "lines": [
         {
          "l": "s9l9",
-         "mr": "अंधे को आँख देत, ​कोढ़ी को काया ।",
-         "en": "Andhe Ko Aankh Det, ​Kodhi Ko Kaaya |"
+         "mr": "अंधन को आँख देत, ​कोढ़िन को काया ।",
+         "en": "Andhan Ko Aankh Det, ​Kodhin Ko Kaaya |"
         },
         {
          "l": "s9l10",
@@ -2590,8 +2590,8 @@ window.CONTENT = {
        "lines": [
         {
          "l": "s10l28",
-         "mr": "श्री जगदीशजी की आरती जो कोई नर गावे, ​स्वामी जो कोई नर गावे ।",
-         "en": "Shri Jagdishji Ki Aarti Jo Koi Nar Gave, ​Swami Jo Koi Nar Gave |"
+         "mr": "त्रिगुणस्वामी जी की आरती जो कोई नर गावे, ​स्वामी जो कोई नर गावे ।",
+         "en": "Trigunswami Ji Ki Aarti Jo Koi Nar Gave, ​Swami Jo Koi Nar Gave |"
         },
         {
          "l": "s10l29",

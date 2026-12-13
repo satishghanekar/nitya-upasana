@@ -11871,13 +11871,13 @@ By Samarth Ramdas ↗ (1608–1682)
 
 Jai Jai Shri Ganraj Vidyasukhdata |
 
-Dhanya Tumhara Darshan Mera Man Ramata |
+Dhanya Tumharo Darshan Mera Man Ramata |
 
 Jai Dev Jai Dev || Dhr. ||
 
 जय जय श्री गणराज विद्यासुखदाता ।
 
-धन्य तुम्हारा दर्शन मेरा मन रमता ।
+धन्य तुम्हारो दर्शन मेरा मन रमता ।
 
 जय देव जय देव ॥ धृ. ॥
 
@@ -11887,7 +11887,7 @@ Dundil Laal Biraje Sut Gaurihar Ko |
 
 Haath Liye Gud-Laddu Sai Survar Ko |
 
-Mahima Kahe Na Jay Lagat Hoon Paad Ko || 1 ||
+Mahima Kahe Na Jay Lagat Hoon Pad Ko || 1 ||
 
 शेंदुर लाल चढ़ायो अच्छा गजमुख को ।
 
@@ -11895,7 +11895,7 @@ Mahima Kahe Na Jay Lagat Hoon Paad Ko || 1 ||
 
 हाथ लिए गुड़-लड्डू साईं सुरवर को ।
 
-महिमा कहे न जाय लागत हूँ पाद को ॥ १ ॥
+महिमा कहे न जाय लागत हूँ पद को ॥ १ ॥
 
 ↻ ध्रुपदRefrain
 
@@ -12413,7 +12413,7 @@ Mata Jaaki Parvati, Pita Mahadeva ||
 
 Ekadant Dayavant, Chaar Bhuja Dhaari |
 
-Maathe Sindoor Sohe, Moose Ki Savaari ||
+Maathe Sindoor Sohe, Moos Ki Savaari ||
 
 Paan Chadhe Phool Chadhe, Aur Chadhe Meva |
 
@@ -12421,7 +12421,7 @@ Ladduan Ka Bhog Lage, Sant Kare Seva || 1 ||
 
 एकदंत दयावंत, ​चार भुजा धारी ।
 
-माथे सिंदूर सोहे, ​मूसे की सवारी ॥
+माथे सिंदूर सोहे, ​मूस की सवारी ॥
 
 पान चढ़े फूल चढ़े, ​और चढ़े मेवा ।
 
@@ -12429,7 +12429,7 @@ Ladduan Ka Bhog Lage, Sant Kare Seva || 1 ||
 
 ↻ ध्रुपदRefrain
 
-Andhe Ko Aankh Det, Kodhi Ko Kaaya |
+Andhan Ko Aankh Det, Kodhin Ko Kaaya |
 
 Baanjhan Ko Putra Det, Nirdhan Ko Maaya ||
 
@@ -12437,7 +12437,7 @@ Sur Shyam Sharan Aaye, Safal Kije Seva |
 
 Mata Jaaki Parvati, Pita Mahadeva || 2 ||
 
-अंधे को आँख देत, ​कोढ़ी को काया ।
+अंधन को आँख देत, ​कोढ़िन को काया ।
 
 बाँझन को पुत्र देत, ​निर्धन को माया ॥
 
@@ -12560,13 +12560,13 @@ Om Jai Jagdish Hare || 9 ||
 
 ॐ जय जगदीश हरे ॥ ९ ॥
 
-Shri Jagdishji Ki Aarti Jo Koi Nar Gave, Swami Jo Koi Nar Gave |
+Trigunswami Ji Ki Aarti Jo Koi Nar Gave, Swami Jo Koi Nar Gave |
 
 Kahat Shivanand Swami, Man Vanchit Phal Pave |
 
 Om Jai Jagdish Hare || 10 ||
 
-श्री जगदीशजी की आरती जो कोई नर गावे, ​स्वामी जो कोई नर गावे ।
+त्रिगुणस्वामी जी की आरती जो कोई नर गावे, ​स्वामी जो कोई नर गावे ।
 
 कहत शिवानन्द स्वामी, ​मन वांछित फल पावे ।
 
