@@ -7,7 +7,7 @@ line-ids: s2l
 refrain: every-verse
 credit: author gosavinandan
 lines: 15
-letters: 488
+letters: 487
 ---
 [dhrupad]
 जय जय श्री गणराज विद्यासुखदाता ।
@@ -24,8 +24,8 @@ Shendur Laal Chadhayo Achchha Gajmukh Ko |
 Dundil Laal Biraje Sut Gaurihar Ko |
 हाथ लिए गुड़-लड्डू साईं सुरवर को ।
 Haath Liye Gud-Laddu Sai Survar Ko |
-महिमा कहे न जाय लागत हूँ पाद को ॥
-Mahima Kahe Na Jay Lagat Hoon Paad Ko ||
+महिमा कहे न जाय लागत हूँ पद को ॥
+Mahima Kahe Na Jay Lagat Hoon Pad Ko ||
 
 [2]
 अष्टौ सिद्धि दासी संकट को बैरि ।

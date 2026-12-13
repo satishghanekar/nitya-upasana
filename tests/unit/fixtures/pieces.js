@@ -911,8 +911,8 @@ window.CONTENT = {
         },
         {
          "l": "s2l4",
-         "mr": "महिमा कहे न जाय लागत हूँ पाद को ॥",
-         "en": "Mahima Kahe Na Jay Lagat Hoon Paad Ko ||"
+         "mr": "महिमा कहे न जाय लागत हूँ पद को ॥",
+         "en": "Mahima Kahe Na Jay Lagat Hoon Pad Ko ||"
         }
        ]
       },
