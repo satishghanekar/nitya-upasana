@@ -24,6 +24,7 @@ describe("Help", () => {
     expect(help).toContain("A bhajan prints whole, as the solo singer sings it");
     expect(help).not.toContain("each line once, its refrain at the top");
     expect(help).toContain("The refrain (dhrupad) sits at the top in a box");
-    expect(help).toContain("a small lotus between two lines");
+    // (a lotus in Nitya Upasana; in Sankathara Chaturthi the Home button's Ganesha, as in its printed book)
+    expect(help).toMatch(/a small (lotus|Ganesha \(the Home button's\)) between two lines/);
   });
 });
