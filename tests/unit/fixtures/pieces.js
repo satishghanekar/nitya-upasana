@@ -1934,36 +1934,19 @@ window.CONTENT = {
      },
      "items": [
       {
-       "rmk": {
-        "mr": "↻ ध्रुपद",
-        "en": "Refrain"
-       }
-      },
-      {
-       "kind": "rf",
        "lines": [
         {
          "l": "s7l1",
-         "rf": true,
-         "mr": "येई ओ विठ्ठले माझी माऊली ये । येई ओ विठ्ठले माझी माऊली ये ॥ धृ. ॥",
-         "en": "Yei O Vitthale Majhi Maauli Ye | Yei O Vitthale Majhi Maauli Ye || Dhr. ||"
-        }
-       ]
-      },
-      {
-       "lines": [
-        {
-         "l": "s7l2",
          "mr": "येई ओ विठ्ठले माझी माऊली ये । येई ओ विठ्ठले माझी माऊली ये ।",
          "en": "Yei O Vitthale Majhi Maauli Ye | Yei O Vitthale Majhi Maauli Ye |"
         },
         {
-         "l": "s7l3",
+         "l": "s7l2",
          "mr": "निढळावरी कर, ​निढळावरी कर ठेवुनी वाट मी पाहे ।",
          "en": "Nidhalavari Kar, ​Nidhalavari Kar Thevuni Vaat Mi Pahe |"
         },
         {
-         "l": "s7l4r",
+         "l": "s7l3",
          "mr": "हो देवा वाट मी पाहे ॥",
          "en": "Ho Deva Vaat Mi Pahe ||"
         }
@@ -1979,7 +1962,7 @@ window.CONTENT = {
        "kind": "rf",
        "lines": [
         {
-         "l": "s7l5",
+         "l": "s7l4r",
          "rf": true,
          "mr": "येई ओ विठ्ठले माझी माऊली ये । येई ओ विठ्ठले माझी माऊली ये ॥ धृ. ॥",
          "en": "Yei O Vitthale Majhi Maauli Ye | Yei O Vitthale Majhi Maauli Ye || Dhr. ||"
@@ -1989,22 +1972,22 @@ window.CONTENT = {
       {
        "lines": [
         {
+         "l": "s7l5",
+         "mr": "आलिया गेलीया हातीं धाडी निरोप ।",
+         "en": "Aaliya Geliya Haati Dhadi Nirop |"
+        },
+        {
          "l": "s7l6",
          "mr": "आलिया गेलीया हातीं धाडी निरोप ।",
          "en": "Aaliya Geliya Haati Dhadi Nirop |"
         },
         {
          "l": "s7l7",
-         "mr": "आलिया गेलीया हातीं धाडी निरोप ।",
-         "en": "Aaliya Geliya Haati Dhadi Nirop |"
-        },
-        {
-         "l": "s7l8",
          "mr": "पंढरपुरी आहे, ​पंढरपुरी आहे माझा मायबाप ।",
          "en": "Pandharpuri Aahe, ​Pandharpuri Aahe Majha Maaybaap |"
         },
         {
-         "l": "s7l9",
+         "l": "s7l8",
          "mr": "हो माझा मायबाप ॥",
          "en": "Ho Majha Maaybaap ||"
         }
@@ -2020,7 +2003,7 @@ window.CONTENT = {
        "kind": "rf",
        "lines": [
         {
-         "l": "s7l10",
+         "l": "s7l9",
          "rf": true,
          "mr": "येई ओ विठ्ठले माझी माऊली ये । येई ओ विठ्ठले माझी माऊली ये ॥ धृ. ॥",
          "en": "Yei O Vitthale Majhi Maauli Ye | Yei O Vitthale Majhi Maauli Ye || Dhr. ||"
@@ -2030,22 +2013,22 @@ window.CONTENT = {
       {
        "lines": [
         {
+         "l": "s7l10",
+         "mr": "पिवळा पीतांबर कैसा गगनी झळकला ।",
+         "en": "Pivala Pitaambar Kaisa Gagani Jhalakala |"
+        },
+        {
          "l": "s7l11",
          "mr": "पिवळा पीतांबर कैसा गगनी झळकला ।",
          "en": "Pivala Pitaambar Kaisa Gagani Jhalakala |"
         },
         {
          "l": "s7l12",
-         "mr": "पिवळा पीतांबर कैसा गगनी झळकला ।",
-         "en": "Pivala Pitaambar Kaisa Gagani Jhalakala |"
-        },
-        {
-         "l": "s7l13",
          "mr": "गरुडावरी बैसोनी, ​गरुडावरी बैसोनी माझा कैवारी आला ।",
          "en": "Garudavari Baisoni, ​Garudavari Baisoni Majha Kaivari Aala |"
         },
         {
-         "l": "s7l14",
+         "l": "s7l13",
          "mr": "हो माझा कैवारी आला ॥",
          "en": "Ho Majha Kaivari Aala ||"
         }
@@ -2061,7 +2044,7 @@ window.CONTENT = {
        "kind": "rf",
        "lines": [
         {
-         "l": "s7l15",
+         "l": "s7l14",
          "rf": true,
          "mr": "येई ओ विठ्ठले माझी माऊली ये । येई ओ विठ्ठले माझी माऊली ये ॥ धृ. ॥",
          "en": "Yei O Vitthale Majhi Maauli Ye | Yei O Vitthale Majhi Maauli Ye || Dhr. ||"
@@ -2071,22 +2054,22 @@ window.CONTENT = {
       {
        "lines": [
         {
+         "l": "s7l15",
+         "mr": "विठोबाचे राज्य आम्हां नित्य दिपवाळी ।",
+         "en": "Vithobache Raajya Aamha Nitya Dipavali |"
+        },
+        {
          "l": "s7l16",
          "mr": "विठोबाचे राज्य आम्हां नित्य दिपवाळी ।",
          "en": "Vithobache Raajya Aamha Nitya Dipavali |"
         },
         {
          "l": "s7l17",
-         "mr": "विठोबाचे राज्य आम्हां नित्य दिपवाळी ।",
-         "en": "Vithobache Raajya Aamha Nitya Dipavali |"
-        },
-        {
-         "l": "s7l18",
          "mr": "विष्णुदास नामा, ​विष्णुदास नामा जीवेभावे ओवाळी ।",
          "en": "Vishnudas Naama, ​Vishnudas Naama Jivebhave Owaali |"
         },
         {
-         "l": "s7l19",
+         "l": "s7l18",
          "mr": "हो जीवेभावे ओवाळी ॥",
          "en": "Ho Jivebhave Owaali ||"
         }
@@ -2102,7 +2085,7 @@ window.CONTENT = {
        "kind": "rf",
        "lines": [
         {
-         "l": "s7l20",
+         "l": "s7l19",
          "rf": true,
          "mr": "येई ओ विठ्ठले माझी माऊली ये । येई ओ विठ्ठले माझी माऊली ये ॥ धृ. ॥",
          "en": "Yei O Vitthale Majhi Maauli Ye | Yei O Vitthale Majhi Maauli Ye || Dhr. ||"

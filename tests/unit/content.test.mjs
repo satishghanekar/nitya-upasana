@@ -398,3 +398,14 @@ test("no line has a sign that breaks its display: ं or ः after a kampa numer
       }
   }
 });
+
+// The Vitthal Aarti's first verse opens with the refrain, twice on one line (Satish 2026-12-13), so no ↻ refrain is
+// shown before it ("there should not be refrain symbol before first para"); its lines keep their ids from before
+test("the Vitthal Aarti: verse 1 opens with the refrain, with no refrain shown before it", () => {
+  const raw = readFileSync(new URL("../../content/texts/aarti-vitthal.txt", import.meta.url), "utf8");
+  expect(raw).not.toMatch(/^refrain-before-first:/m);
+  const t = parseText(raw, "aarti-vitthal.txt");
+  expect(t.refrainFirst).toBeFalsy();
+  const v1 = t.blocks.find((b) => b.kind === "stanza" && b.n === 1);
+  expect(v1?.lines[0].orig).toMatch(/^येई ओ विठ्ठले माझी माऊली ये । येई ओ विठ्ठले/);
+});
