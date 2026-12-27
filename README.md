@@ -4,7 +4,7 @@ A small web app for daily upasana (worship): Vedic chants, aartis, stotras and a
 
 **Live site:** https://nitya-upasana.pages.dev
 
-Everything runs on the phone or computer. Nothing is sent anywhere, there is no account or server, and the site works offline once opened. It can be added to a phone's Home Screen and then opens like an app.
+Everything runs on the phone or computer. People, settings and location stay on the device; only visits are counted (Cloudflare Web Analytics). There is no account or server of its own, and the site works offline once opened. It can be added to a phone's Home Screen and then opens like an app.
 
 ## What the site does
 

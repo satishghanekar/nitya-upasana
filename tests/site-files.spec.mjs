@@ -189,12 +189,14 @@ test("the scripts, styles and page stay within their size budget", () => {
 // The Content-Security-Policy in _headers (Cloudflare Pages sends it; tests/serve.mjs too, so every test runs under it):
 // files from this site only, and never an inline script; WebAssembly may be compiled, for the chanting model
 // (vendor/onnxruntime/, CLAUDE.md), and beside 'self' only YouTube's player for Play mode (Satish, 2026-11-26:
-// js/features/youtube.js): its script from www.youtube.com and the player on youtube-nocookie.com
+// js/features/youtube.js), its script from www.youtube.com and the player on youtube-nocookie.com, and Cloudflare Web
+// Analytics, which counts visits (2026-12-26)
 test("every file carries the Content-Security-Policy: this site only, no inline scripts", async ({ request }) => {
   for (const path of ["./", "sw.js", "js/main.js"]) {
     const csp = (await request.get(path)).headers()["content-security-policy"] || "";
     expect(csp, path).toContain("default-src 'self'");
-    expect(csp, path).toMatch(/script-src 'self' 'wasm-unsafe-eval' https:\/\/www\.youtube\.com(;|$)/);
+    expect(csp, path).toMatch(/script-src 'self' 'wasm-unsafe-eval' https:\/\/www\.youtube\.com https:\/\/static\.cloudflareinsights\.com(;|$)/);
+    expect(csp, path).toMatch(/connect-src 'self' https:\/\/cloudflareinsights\.com(;|$)/);
     expect(csp, path).toMatch(/frame-src 'self' blob: https:\/\/www\.youtube-nocookie\.com(;|$)/);
   }
 });

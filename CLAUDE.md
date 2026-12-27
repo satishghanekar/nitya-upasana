@@ -41,7 +41,8 @@ documents, dotfiles and `tests/`): never commit anything private. A new document
   Comments are wrapped by hand at about 120. Anything written into HTML goes
   through `esc()` (`js/core/words.js`).
 - No inline `<script>` and no `on…=` attributes: the Content-Security-Policy in `_headers` blocks them (the tests run
-  under it, `tests/serve.mjs`). Anything the page loads comes from this site (YouTube's player for Play mode apart, above).
+  under it, `tests/serve.mjs`). Anything the page loads comes from this site (YouTube's player for Play mode apart, above,
+  and Cloudflare Web Analytics, which Cloudflare Pages adds to the page itself: `_headers`).
 - No `console.log`. `console.warn` / `console.error` only where a failure is caught and the site carries on (the tests
   fail on any console error).
 - Comments say why, in plain English, as the existing ones do.
