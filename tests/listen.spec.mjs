@@ -144,6 +144,11 @@ test("an aarti's dhrupad sung after a stanza: the mark goes to the dhrupad shown
   // (Satish, 2026-11-11: the mark stayed on the stanza's last line while the dhrupad was sung)
   // (the dhrupad after every stanza, as Follow shows it while it listens: tested above)
   await openSite(page, SETUPS["marathi-every-verse"], { hash: "#aarti-sukhkarta" });
+  // (counted from before the first line is marked: the lines that fade, checked at the end)
+  await page.evaluate(() => {
+    window.faded = 0;
+    document.addEventListener("transitionrun", (e) => e.propertyName === "opacity" && e.target.matches(".verse p") && window.faded++);
+  });
   const r = await page.evaluate(async () => {
     const p = window.CONTENT.categories.flatMap((c) => c.pieces).find((x) => x.text === "aarti-sukhkarta");
     const lines = p.items.flatMap((i) => i.lines || []);
@@ -181,6 +186,9 @@ test("an aarti's dhrupad sung after a stanza: the mark goes to the dhrupad shown
   expect(said.sr).toMatch(/^Following \S/);
   expect(Number(look.on)).toBe(1);
   expect(Number(look.other)).toBeLessThan(0.7);
+  // at once, never faded: every line of a text fading together was too much to draw beside the model on an iPhone,
+  // which showed lines blank (2026-12-27)
+  expect(await page.evaluate(() => window.faded)).toBe(0);
 });
 
 test("every text's lines, as Listen counts them, are the lines the page shows, in order @chromium-only", async ({ page }) => {
