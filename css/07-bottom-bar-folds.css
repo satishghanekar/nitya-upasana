@@ -948,19 +948,15 @@ html[data-asb="1"] {
   }
 }
 /* Spotlight (Satish, 2026-11-11, in place of a filled band with a bar): the line in the accent colour, the rest of the
-   text followed stepping back, so the place shows from a step away without a box around it; back as it was at Stop */
+   text followed stepping back, so the place shows from a step away without a box around it; back as it was at Stop.
+   At once, never faded (2026-12-27): a fade ran on every line of the text together (99 in the Ram Raksha, 277 in the Shri
+   Rudra), each drawn as a layer of its own, while the model hears on the same GPU; an iPhone showed lines blank */
 .lsn-text .verse p {
   opacity: 0.5;
-  transition: opacity 0.4s;
 }
 .lsn-text .verse p.lsn {
   opacity: 1;
   color: var(--accent);
-}
-@media (prefers-reduced-motion: reduce) {
-  .lsn-text .verse p {
-    transition: none;
-  }
 }
 /* high contrast: every line kept at full contrast, the accent colour alone marking the line */
 [data-hc="1"] .lsn-text .verse p {
