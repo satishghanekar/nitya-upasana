@@ -897,3 +897,66 @@ test("About → Follow: Keep on this phone and Free memory ask first, and the me
   expect(await page.evaluate(() => caches.has("nitya-listen"))).toBe(false);
   expect(errors).toEqual([]);
 });
+
+// ==== A microphone that is on but sends no sound (Satish, 2027-01-01) ====
+
+// The first `n` microphones the page opens send only silence (as an iPhone's did, its orange dot on, after the app was
+// put away while Follow listened); after that, Chromium's fake one (a beep). Each opened is kept for the test to read
+const SILENT_MIC = (n) => {
+  window.__streams = [];
+  const gum = navigator.mediaDevices.getUserMedia.bind(navigator.mediaDevices);
+  navigator.mediaDevices.getUserMedia = (c) => {
+    if (window.__streams.length < n) {
+      const s = new AudioContext().createMediaStreamDestination().stream;
+      window.__streams.push(s);
+      return Promise.resolve(s);
+    }
+    return gum(c).then((s) => (window.__streams.push(s), s));
+  };
+};
+
+const liveMics = (page) => page.evaluate(() => window.__streams.filter((s) => s.getTracks().some((t) => t.readyState === "live")).length);
+
+test("a microphone that sends no sound is opened again by itself, and Follow goes on listening to the new one @chromium-only", async ({ page }) => {
+  test.setTimeout(300_000);
+  const errors = [];
+  await page.addInitScript(SILENT_MIC, 1);
+  await openSite(page, SETUPS.english, { errors });
+  const panel = page.locator("#lsn");
+  await page.locator("#lsb").click();
+  await panel.getByRole("button", { name: "Download" }).click();
+  await expect(panel.getByRole("status")).toHaveText("Listening…", { timeout: 240_000 });
+  // opened a second time within a few seconds, the silent one let go; the wave moves with the new one's beep
+  await expect.poll(() => page.evaluate(() => window.__streams.length), { timeout: 15_000 }).toBe(2);
+  await expect.poll(() => liveMics(page)).toBe(1);
+  await expect.poll(() => panel.evaluate((e) => Number(e.style.getPropertyValue("--lsnlv")) > 0), { timeout: 15_000 }).toBe(true);
+  await page.waitForTimeout(6000);
+  await expect(panel.getByRole("status")).toHaveText("Listening…");
+  expect(await page.evaluate(() => window.__streams.length)).toBe(2);
+  await panel.getByRole("button", { name: "Stop" }).click();
+  await expect(panel).toBeHidden();
+  expect(await liveMics(page)).toBe(0);
+  expect(errors).toEqual([]);
+});
+
+test("a microphone that still sends no sound once opened again: Follow stops, says so and offers to restart the app @chromium-only", async ({ page }) => {
+  test.setTimeout(300_000);
+  const errors = [];
+  await page.addInitScript(SILENT_MIC, 99);
+  await openSite(page, SETUPS.english, { errors });
+  const panel = page.locator("#lsn");
+  await page.locator("#lsb").click();
+  await panel.getByRole("button", { name: "Download" }).click();
+  await expect(panel.getByRole("status")).toHaveText("Listening…", { timeout: 240_000 });
+  await expect(panel.getByRole("status")).toHaveText(
+    "The microphone is sending no sound. Tap Restart. If it happens again, close the app fully (swipe it away) and open it again.",
+    { timeout: 20_000 },
+  );
+  await expect(page.locator("#lsb")).toHaveAttribute("aria-pressed", "false");
+  await expect(panel.getByRole("button", { name: "Restart" })).toBeVisible();
+  expect(await page.evaluate(() => window.__streams.length)).toBe(2);
+  expect(await liveMics(page)).toBe(0);
+  await panel.getByRole("button", { name: "Close" }).click();
+  await expect(panel).toBeHidden();
+  expect(errors).toEqual([]);
+});

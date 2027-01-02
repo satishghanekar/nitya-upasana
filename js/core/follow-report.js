@@ -17,7 +17,7 @@ var LOST_MOST = 10,
  * One time Follow listened, as it was counted (js/features/follow-report.js)
  * @typedef {{ at: string, tz: string, app: string, mode: "gpu" | "cpu", model: string, ort: string, ms: number,
  *   ready: number, downloaded: boolean, first: number, heard: number[], failed: number, quiet: number, levels: number[],
- *   near: number, search: number, lost: { text: string, line: number }[], toText: number, back: number, forward: number,
+ *   reopened: number, near: number, search: number, lost: { text: string, line: number }[], toText: number, back: number, forward: number,
  *   paces: number[], hand: number, end: string,
  *   texts: Record<string, { ms: number, heard: number, found: number }> }} Raw
  */
@@ -26,7 +26,7 @@ var LOST_MOST = 10,
  * The account kept: the same, with the lists made into the numbers that tell
  * @typedef {{ at: string, tz: string, app: string, mode: "gpu" | "cpu", model: string, ort: string, ms: number,
  *   ready: number, downloaded: boolean, first: number, n: number, typical: number, slow: number, failed: number,
- *   quiet: number, level: number, near: number, search: number, lost: { text: string, line: number }[], toText: number,
+ *   quiet: number, level: number, reopened?: number, near: number, search: number, lost: { text: string, line: number }[], toText: number,
  *   back: number, forward: number, pace: number, paceLo: number, paceHi: number, hand: number, end: string,
  *   texts: { id: string, ms: number, heard: number, found: number }[] }} Account
  */
@@ -78,6 +78,7 @@ export function summarize(r) {
     failed: r.failed,
     quiet: r.quiet,
     level: round(quantile(r.levels, 0.5), 3),
+    reopened: r.reopened || 0,
     near: r.near,
     search: r.search,
     lost: r.lost.slice(0, LOST_MOST),
@@ -147,7 +148,15 @@ function timeLines(a, i) {
       i + 1 + ") " + when(a) + ", " + span(a.ms) + ", " + (a.mode === "gpu" ? "fast mode (GPU)" : "standard mode (CPU)") + ", app " + a.app,
       "Start: model ready " + secs(a.ready) + (a.downloaded ? " (downloaded first)" : "") + ", first place found " + (a.first >= 0 ? secs(a.first) : "never"),
       "Speed: " + a.n + " hearings, " + a.typical + " ms typical, " + a.slow + " ms slowest 5%, " + a.failed + " failed",
-      "Sound: chanting " + pct(a.n, a.n + a.quiet) + ", quiet " + pct(a.quiet, a.n + a.quiet) + ", level " + a.level + " typical",
+      "Sound: chanting " +
+        pct(a.n, a.n + a.quiet) +
+        ", quiet " +
+        pct(a.quiet, a.n + a.quiet) +
+        ", level " +
+        a.level +
+        " typical" +
+        // (accounts kept before this was counted have none)
+        (a.reopened ? ", microphone sent no sound and was opened again" : ""),
       "Found: " + pct(places, a.n) + " of hearings (" + pct(a.near, a.n) + " near the mark, " + pct(a.search, a.n) + " by search)",
       "Lost: " +
         times(a.lost.length, "time", "times") +

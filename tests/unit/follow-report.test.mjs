@@ -17,6 +17,7 @@ const raw = (o = {}) => ({
   heard: [80, 84, 90, 141, 70, 84, 86, 300, 84, 84],
   failed: 0,
   quiet: 5,
+  reopened: 0,
   levels: [0.041, 0.05, 0.03],
   near: 6,
   search: 2,
@@ -80,5 +81,13 @@ describe("Follow's report", () => {
     expect(t).toContain("first place found never");
     expect(t).toContain("Found: 0% of hearings");
     expect(t).toContain("Lost: 0 times");
+  });
+  test("a microphone that sent no sound and was opened again is said; an account kept before it was counted is not", () => {
+    const deaf = reportText([summarize(raw({ heard: [], levels: [], quiet: 60, reopened: 1, end: "the microphone sending no sound" }))], {}, "1");
+    expect(deaf).toContain("Sound: chanting 0%, quiet 100%, level 0 typical, microphone sent no sound and was opened again");
+    expect(deaf).toContain("ended with the microphone sending no sound");
+    const old = summarize(raw({}));
+    delete old.reopened;
+    expect(reportText([old], {}, "1")).toContain("Sound: chanting 67%, quiet 33%, level 0.041 typical\n");
   });
 });

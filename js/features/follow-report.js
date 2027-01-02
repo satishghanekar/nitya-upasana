@@ -69,6 +69,7 @@ export function start(mode, model, downloading) {
     failed: 0,
     quiet: 0,
     levels: [],
+    reopened: 0,
     near: 0,
     search: 0,
     lost: [],
@@ -117,6 +118,11 @@ export function hearing(ms, level, text) {
 /** A window too quiet to hear */
 export function quiet() {
   if (cur) cur.quiet++;
+}
+
+/** The microphone sent no sound for a while and was opened again (js/features/listen.js DEAF) */
+export function reopened() {
+  if (cur) cur.reopened++;
 }
 
 /** A hearing that failed */
