@@ -17,7 +17,7 @@ var LOST_MOST = 10,
  * One time Follow listened, as it was counted (js/features/follow-report.js)
  * @typedef {{ at: string, tz: string, app: string, mode: "gpu" | "cpu", model: string, ort: string, ms: number,
  *   ready: number, downloaded: boolean, first: number, heard: number[], failed: number, quiet: number, levels: number[],
- *   reopened: number, near: number, search: number, lost: { text: string, line: number }[], toText: number, back: number, forward: number,
+ *   reopened: number, mic: string, deaf: string, revived: boolean, loud: number, peak: number, browser: string, near: number, search: number, lost: { text: string, line: number }[], toText: number, back: number, forward: number,
  *   paces: number[], hand: number, end: string,
  *   texts: Record<string, { ms: number, heard: number, found: number }> }} Raw
  */
@@ -26,7 +26,8 @@ var LOST_MOST = 10,
  * The account kept: the same, with the lists made into the numbers that tell
  * @typedef {{ at: string, tz: string, app: string, mode: "gpu" | "cpu", model: string, ort: string, ms: number,
  *   ready: number, downloaded: boolean, first: number, n: number, typical: number, slow: number, failed: number,
- *   quiet: number, level: number, reopened?: number, near: number, search: number, lost: { text: string, line: number }[], toText: number,
+ *   quiet: number, level: number, reopened?: number, mic?: string, deaf?: string,
+ *   revived?: boolean, loud?: number, peak?: number, browser?: string, near: number, search: number, lost: { text: string, line: number }[], toText: number,
  *   back: number, forward: number, pace: number, paceLo: number, paceHi: number, hand: number, end: string,
  *   texts: { id: string, ms: number, heard: number, found: number }[] }} Account
  */
@@ -79,6 +80,13 @@ export function summarize(r) {
     quiet: r.quiet,
     level: round(quantile(r.levels, 0.5), 3),
     reopened: r.reopened || 0,
+    mic: r.mic || "",
+    deaf: r.deaf || "",
+    revived: !!r.revived,
+    loud: round(r.loud || 0, 4),
+    // (the largest sample: 0 exactly is a microphone sending digital silence)
+    peak: r.peak ? Math.max(0.000001, round(r.peak, 6)) : 0,
+    browser: r.browser || "",
     near: r.near,
     search: r.search,
     lost: r.lost.slice(0, LOST_MOST),
@@ -145,7 +153,17 @@ function when(a) {
 function timeLines(a, i) {
   var places = a.near + a.search,
     out = [
-      i + 1 + ") " + when(a) + ", " + span(a.ms) + ", " + (a.mode === "gpu" ? "fast mode (GPU)" : "standard mode (CPU)") + ", app " + a.app,
+      i +
+        1 +
+        ") " +
+        when(a) +
+        ", " +
+        span(a.ms) +
+        ", " +
+        (a.mode === "gpu" ? "fast mode (GPU)" : "standard mode (CPU)") +
+        ", app " +
+        a.app +
+        (a.browser ? ", " + a.browser : ""),
       "Start: model ready " + secs(a.ready) + (a.downloaded ? " (downloaded first)" : "") + ", first place found " + (a.first >= 0 ? secs(a.first) : "never"),
       "Speed: " + a.n + " hearings, " + a.typical + " ms typical, " + a.slow + " ms slowest 5%, " + a.failed + " failed",
       "Sound: chanting " +
@@ -155,6 +173,7 @@ function timeLines(a, i) {
         ", level " +
         a.level +
         " typical" +
+        (a.loud !== undefined && a.mic ? ", loudest from the microphone " + a.loud + " (largest sample " + a.peak + ")" : "") +
         // (accounts kept before this was counted have none)
         (a.reopened ? ", microphone sent no sound and was opened again" : ""),
       "Found: " + pct(places, a.n) + " of hearings (" + pct(a.near, a.n) + " near the mark, " + pct(a.search, a.n) + " by search)",
@@ -172,8 +191,17 @@ function timeLines(a, i) {
       "Jumps: " + a.toText + " to another text, " + a.back + " back, " + a.forward + " forward",
       "Pace: " + a.pace + " letters a second (" + a.paceLo + " to " + a.paceHi + ")",
       "Reader: scrolled by hand " + times(a.hand, "time", "times") + ", ended with " + a.end,
+      // (accounts kept before the microphone was told have none)
+      a.mic || a.reopened
+        ? "Microphone: " +
+          (a.mic || "not told") +
+          (a.reopened ? "; it sent no sound (" + (a.deaf || "not told") + ") and was opened again: " + (a.revived ? "sound came back" : "still no sound") : "")
+        : "",
       "Model: " + a.model + (a.ort ? ", ONNX Runtime " + a.ort : ""),
     ];
+  out = out.filter(function (x) {
+    return x;
+  });
   if (a.texts.length)
     out.push(
       "Texts: " +

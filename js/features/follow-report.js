@@ -70,6 +70,14 @@ export function start(mode, model, downloading) {
     quiet: 0,
     levels: [],
     reopened: 0,
+    mic: "",
+    loud: 0,
+    peak: 0,
+    browser: ((navigator.userAgent.match(/Version\/([\d.]+)/) || navigator.userAgent.match(/Chrome\/([\d.]+)/) || [])[0] || "")
+      .replace("Version/", "Safari ")
+      .replace("/", " "),
+    deaf: "",
+    revived: false,
     near: 0,
     search: 0,
     lost: [],
@@ -120,9 +128,29 @@ export function quiet() {
   if (cur) cur.quiet++;
 }
 
-/** The microphone sent no sound for a while and was opened again (js/features/listen.js DEAF) */
-export function reopened() {
-  if (cur) cur.reopened++;
+/** The microphone sent no sound for a while and was opened again (js/features/listen.js DEAF) @param {string} state
+ * how the microphone was when it sent nothing */
+export function reopened(state) {
+  if (!cur) return;
+  cur.reopened++;
+  cur.deaf = state;
+}
+
+/** A piece of sound as the microphone sent it: its RMS and its largest sample @param {number} rms @param {number} peak */
+export function raw(rms, peak) {
+  if (!cur) return;
+  if (rms > cur.loud) cur.loud = rms;
+  if (peak > cur.peak) cur.peak = peak;
+}
+
+/** The microphone opened again sent sound */
+export function revived() {
+  if (cur) cur.revived = true;
+}
+
+/** How the microphone and the sound met when it was opened (the last time) @param {string} state */
+export function mic(state) {
+  if (cur) cur.mic = state;
 }
 
 /** A hearing that failed */

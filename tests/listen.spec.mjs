@@ -904,8 +904,10 @@ test("About → Follow: Keep on this phone and Free memory ask first, and the me
 // put away while Follow listened); after that, Chromium's fake one (a beep). Each opened is kept for the test to read
 const SILENT_MIC = (n) => {
   window.__streams = [];
+  window.__asked = [];
   const gum = navigator.mediaDevices.getUserMedia.bind(navigator.mediaDevices);
   navigator.mediaDevices.getUserMedia = (c) => {
+    window.__asked.push(c.audio === true ? "phone's way" : "as it is");
     if (window.__streams.length < n) {
       const s = new AudioContext().createMediaStreamDestination().stream;
       window.__streams.push(s);
@@ -933,9 +935,22 @@ test("a microphone that sends no sound is opened again by itself, and Follow goe
   await page.waitForTimeout(6000);
   await expect(panel.getByRole("status")).toHaveText("Listening…");
   expect(await page.evaluate(() => window.__streams.length)).toBe(2);
+  // (Satish's iPhone, 2027-01-01: the microphone asked for as it is sent only silence, Voice Memos heard it) opened
+  // again the phone's way, with echo and noise taken out, and, as that one sends sound, asked for so next time too
+  expect(await page.evaluate(() => window.__asked)).toEqual(["as it is", "phone's way"]);
   await panel.getByRole("button", { name: "Stop" }).click();
   await expect(panel).toBeHidden();
   expect(await liveMics(page)).toBe(0);
+  await page.locator("#lsb").click();
+  await expect(panel.getByRole("status")).toHaveText("Listening…", { timeout: 60_000 });
+  expect(await page.evaluate(() => window.__asked)).toEqual(["as it is", "phone's way", "phone's way"]);
+  await panel.getByRole("button", { name: "Stop" }).click();
+  // Follow's report tells how the microphone was when it sent nothing, and that the new one brought the sound back
+  const kept = JSON.parse(await page.evaluate(() => localStorage.getItem("nitya-follow-report") || "[]"));
+  if (kept.length) {
+    expect(kept[kept.length - 1].deaf).toContain("as it is");
+    expect(kept[kept.length - 1].revived).toBe(true);
+  }
   expect(errors).toEqual([]);
 });
 
@@ -956,6 +971,8 @@ test("a microphone that still sends no sound once opened again: Follow stops, sa
   await expect(panel.getByRole("button", { name: "Restart" })).toBeVisible();
   expect(await page.evaluate(() => window.__streams.length)).toBe(2);
   expect(await liveMics(page)).toBe(0);
+  // (the phone's way didn't help either: the next start asks for it as it is again)
+  expect(await page.evaluate(() => localStorage.getItem("nitya-mic-plain"))).toBe(null);
   await panel.getByRole("button", { name: "Close" }).click();
   await expect(panel).toBeHidden();
   expect(errors).toEqual([]);
