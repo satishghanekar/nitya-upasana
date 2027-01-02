@@ -91,6 +91,9 @@ var // seconds of sound heard each time (about 30 letters, enough to tell the pl
   DEAF = 4,
   // the microphone asked for as the phone sets it (plainMic()): since when
   PLAIN = "nitya-mic-plain",
+  // for how many days (Satish's iPhone, 2027-01-01: the raw microphone silent again and again in the Home Screen app,
+  // the phone's way heard at once), then as it is again, in case the phone was put right
+  PLAIN_DAYS = 7,
   DEAD = 1e-4;
 // The panel while listening, a pill (Satish, 2026-11-11, in place of a card with a dot and Stop in words): a sound wave
 // that moves with what the microphone hears, the text's name as its heading shows it, and a round stop button, named
@@ -365,11 +368,11 @@ function microphone() {
 /** Whether this phone's microphone is asked for as the phone sets it (echo and noise taken out, evened), not as it is:
  * on Satish's iPhone (iOS 27.3, 2027-01-01) the microphone asked for as it is sent only silence, even after the phone
  * was restarted, while Voice Memos heard it. So a microphone opened again (reopen()) is asked for the phone's way, and
- * if that one sends sound, it is asked for so from then on, for a day (localStorage PLAIN, the time), then as it is
+ * if that one sends sound, it is asked for so from then on, for PLAIN_DAYS (localStorage PLAIN, the time), then as it is
  * again, in case the phone was put right */
 function plainMic() {
   try {
-    return Date.now() - Number(localStorage.getItem(PLAIN) || 0) < 86400000;
+    return Date.now() - Number(localStorage.getItem(PLAIN) || 0) < PLAIN_DAYS * 86400000;
   } catch (e) {
     return false;
   }
@@ -479,7 +482,7 @@ async function wire(r, ctx, s) {
   node.connect(ctx.destination);
   soundAt = performance.now();
   // (Follow's report: how the microphone and the sound met, to tell why one sent no sound)
-  followed.mic(micState(ctx, s));
+  followed.mic(micState(ctx, s) + (plainMic() ? ", asked for the phone's way" : ", asked for as it is"));
   return true;
 }
 
@@ -673,7 +676,13 @@ async function hear(r) {
   var used = 0,
     hearings = 0,
     fails = 0;
-  while (live(r) && r.ctx) {
+  while (live(r)) {
+    // (the microphone being opened again, reopen(): no sound context until it is on; the hearing waits for it, and
+    // must not end, as it did in 1.92.9, where Follow then never heard the microphone that came back)
+    if (!r.ctx || !r.node) {
+      await sleep(100);
+      continue;
+    }
     var rate = r.ctx.sampleRate,
       m = models.current();
     if (!m) throw new Error("the model was let go while listening");
