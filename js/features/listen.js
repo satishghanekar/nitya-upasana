@@ -104,6 +104,8 @@ var levelAt = 0;
 /** when the microphone last sent anything but silence (performance.now()), or the run started listening, or the
  * microphone was opened again (DEAF) */
 var soundAt = 0;
+/** when the microphone last sent anything but silence, and only that (Follow's report: whether one opened again did) */
+var heardAt = 0;
 
 /**
  * One start of Follow, from the tap to its end: what it holds, let go together by end(). phase: ask (the download
@@ -111,7 +113,7 @@ var soundAt = 0;
  * reopened: when the microphone was opened again (DEAF, performance.now()); revived: it sent sound after that;
  * wasPlain: it had been asked for the phone's way already (plainMic()).
  * @typedef {{ phase: "ask" | "load" | "run", ctx: AudioContext | null, stream: MediaStream | null,
- *   node: AudioWorkletNode | null, ticker: any, wake: any, reopened?: number, revived?: boolean, wasPlain?: boolean }} Run
+ *   node: AudioWorkletNode | null, ticker: any, wake: any, reopened?: number, revived?: boolean, wasPlain?: boolean, ear?: AnalyserNode | null }} Run
  * @type {Run | null} the run in charge, or null when Follow is off */
 var run = null;
 /** @type {HTMLButtonElement} */ var btn;
@@ -436,7 +438,7 @@ function end(r, why) {
   if (r.ctx) r.ctx.close().catch(function () {});
   if (r.wake) r.wake.release().catch(function () {});
   clearInterval(r.ticker);
-  r.stream = r.node = r.ctx = r.wake = null;
+  r.stream = r.node = r.ctx = r.wake = r.ear = null;
   mark = null;
   before = null;
   pace = PACE.start;
@@ -468,13 +470,27 @@ async function wire(r, ctx, s) {
   node.port.onmessage = function (e) {
     if (live(r) && r.node === node) push(e.data);
   };
-  ctx.createMediaStreamSource(s).connect(node);
+  var src = ctx.createMediaStreamSource(s);
+  src.connect(node);
+  // (a second ear on the same sound, apart from the tap, for Follow's report: when the tap gets only silence, whether
+  // the browser's own analyser hears anything tells the tap from the microphone)
+  src.connect((r.ear = ctx.createAnalyser()));
   // (the tap writes nothing out; joined to the speakers only so that every browser runs it)
   node.connect(ctx.destination);
   soundAt = performance.now();
   // (Follow's report: how the microphone and the sound met, to tell why one sent no sound)
   followed.mic(micState(ctx, s));
   return true;
+}
+
+/** What the analyser beside the tap hears now (the largest sample of its last moment), for Follow's report @param {Run} r */
+function earState(r) {
+  if (!r.ear) return "";
+  var b = new Float32Array(r.ear.fftSize),
+    most = 0;
+  r.ear.getFloatTimeDomainData(b);
+  for (var i = 0; i < b.length; i++) most = Math.max(most, Math.abs(b[i]));
+  return ", analyser's largest sample " + (most ? Math.max(0.000001, Math.round(most * 1e6) / 1e6) : 0);
 }
 
 /** The microphone and the sound context as Follow's report tells them: which microphone (the phone's own, or another:
@@ -556,7 +572,7 @@ function watchdog(r) {
     return;
   }
   if (r.phase === "run" && performance.now() - soundAt > DEAF * 1000) deaf(r);
-  else if (r.reopened && !r.revived && soundAt > r.reopened) {
+  else if (r.reopened && !r.revived && heardAt > r.reopened) {
     r.revived = true;
     followed.revived();
   }
@@ -573,6 +589,7 @@ function deaf(r) {
       localStorage.removeItem(PLAIN);
     } catch (e) {}
   var w = menuWords("listen");
+  followed.stillDeaf(micState(r.ctx, r.stream) + earState(r));
   end(r, "the microphone sending no sound");
   panel(esc(w.noSound), { yes: w.restart, onYes: restart, no: w.close });
 }
@@ -582,7 +599,7 @@ function deaf(r) {
  * more (or never opens), the watchdog ends the run @param {Run} r */
 function reopen(r) {
   r.reopened = soundAt = performance.now();
-  followed.reopened(micState(r.ctx, r.stream) + (plainMic() ? ", as the phone sets it" : ", as it is"));
+  followed.reopened(micState(r.ctx, r.stream) + earState(r) + (plainMic() ? ", as the phone sets it" : ", as it is"));
   // (the new one asked for the phone's way; kept so only if it sends sound, watchdog())
   var was = plainMic();
   try {
@@ -592,7 +609,7 @@ function reopen(r) {
   if (r.stream) stopTracks(r.stream);
   if (r.node) r.node.port.onmessage = null;
   if (r.ctx) r.ctx.close().catch(function () {});
-  r.stream = r.node = r.ctx = null;
+  r.stream = r.node = r.ctx = r.ear = null;
   microphone()
     .then(function (s) {
       if (!live(r)) {
@@ -626,7 +643,7 @@ function push(chunk) {
   }
   got += chunk.length;
   var now = performance.now();
-  if (peak > DEAD) soundAt = now;
+  if (peak > DEAD) soundAt = heardAt = now;
   // (Follow's report: the loudest the microphone ever sent, before any test of quiet, so a report tells silence from
   // sound the model never heard)
   if (chunk.length) followed.raw(Math.sqrt(power / chunk.length), peak);
