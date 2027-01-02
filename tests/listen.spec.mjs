@@ -947,10 +947,10 @@ test("a microphone that sends no sound is opened again by itself, and Follow goe
   await panel.getByRole("button", { name: "Stop" }).click();
   // Follow's report tells how the microphone was when it sent nothing, and that the new one brought the sound back
   const kept = JSON.parse(await page.evaluate(() => localStorage.getItem("nitya-follow-report") || "[]"));
-  if (kept.length) {
-    expect(kept[kept.length - 1].deaf).toContain("as it is");
-    expect(kept[kept.length - 1].revived).toBe(true);
-  }
+  const deafTime = kept.find((a) => a.reopened);
+  expect(deafTime.deaf).toContain("as it is");
+  expect(deafTime.deaf).toContain("analyser's largest sample 0");
+  expect(deafTime.revived).toBe(true);
   expect(errors).toEqual([]);
 });
 
@@ -973,6 +973,11 @@ test("a microphone that still sends no sound once opened again: Follow stops, sa
   expect(await liveMics(page)).toBe(0);
   // (the phone's way didn't help either: the next start asks for it as it is again)
   expect(await page.evaluate(() => localStorage.getItem("nitya-mic-plain"))).toBe(null);
+  // kept in Follow's report though it lasted only seconds: how the microphone was, the first time and after it was
+  // opened again (the report is what tells why)
+  const kept = JSON.parse(await page.evaluate(() => localStorage.getItem("nitya-follow-report") || "[]"));
+  expect(kept[0]).toMatchObject({ reopened: 1, revived: false, end: "the microphone sending no sound", peak: 0 });
+  expect(kept[0].after).toContain("analyser's largest sample 0");
   await panel.getByRole("button", { name: "Close" }).click();
   await expect(panel).toBeHidden();
   expect(errors).toEqual([]);

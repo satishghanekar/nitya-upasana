@@ -77,6 +77,7 @@ export function start(mode, model, downloading) {
       .replace("Version/", "Safari ")
       .replace("/", " "),
     deaf: "",
+    after: "",
     revived: false,
     near: 0,
     search: 0,
@@ -143,6 +144,11 @@ export function raw(rms, peak) {
   if (peak > cur.peak) cur.peak = peak;
 }
 
+/** The microphone opened again still sent nothing: how it was then @param {string} state */
+export function stillDeaf(state) {
+  if (cur) cur.after = state;
+}
+
 /** The microphone opened again sent sound */
 export function revived() {
   if (cur) cur.revived = true;
@@ -206,7 +212,9 @@ export function end(why) {
   on = "";
   if (!r.ready) return;
   r.ms = now - t0 - r.ready;
-  if (r.ms < LEAST_MS) return;
+  // (a time the microphone sent no sound is kept however short: it ends within seconds, and it is what the report is
+  // most needed for)
+  if (r.ms < LEAST_MS && !r.reopened) return;
   r.end = why;
   var all = [summarize(r)].concat(stored()).slice(0, KEEP);
   try {

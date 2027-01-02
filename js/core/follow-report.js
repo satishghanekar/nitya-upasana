@@ -17,7 +17,7 @@ var LOST_MOST = 10,
  * One time Follow listened, as it was counted (js/features/follow-report.js)
  * @typedef {{ at: string, tz: string, app: string, mode: "gpu" | "cpu", model: string, ort: string, ms: number,
  *   ready: number, downloaded: boolean, first: number, heard: number[], failed: number, quiet: number, levels: number[],
- *   reopened: number, mic: string, deaf: string, revived: boolean, loud: number, peak: number, browser: string, near: number, search: number, lost: { text: string, line: number }[], toText: number, back: number, forward: number,
+ *   reopened: number, mic: string, deaf: string, after: string, revived: boolean, loud: number, peak: number, browser: string, near: number, search: number, lost: { text: string, line: number }[], toText: number, back: number, forward: number,
  *   paces: number[], hand: number, end: string,
  *   texts: Record<string, { ms: number, heard: number, found: number }> }} Raw
  */
@@ -26,7 +26,7 @@ var LOST_MOST = 10,
  * The account kept: the same, with the lists made into the numbers that tell
  * @typedef {{ at: string, tz: string, app: string, mode: "gpu" | "cpu", model: string, ort: string, ms: number,
  *   ready: number, downloaded: boolean, first: number, n: number, typical: number, slow: number, failed: number,
- *   quiet: number, level: number, reopened?: number, mic?: string, deaf?: string,
+ *   quiet: number, level: number, reopened?: number, mic?: string, deaf?: string, after?: string,
  *   revived?: boolean, loud?: number, peak?: number, browser?: string, near: number, search: number, lost: { text: string, line: number }[], toText: number,
  *   back: number, forward: number, pace: number, paceLo: number, paceHi: number, hand: number, end: string,
  *   texts: { id: string, ms: number, heard: number, found: number }[] }} Account
@@ -82,6 +82,7 @@ export function summarize(r) {
     reopened: r.reopened || 0,
     mic: r.mic || "",
     deaf: r.deaf || "",
+    after: r.after || "",
     revived: !!r.revived,
     loud: round(r.loud || 0, 4),
     // (the largest sample: 0 exactly is a microphone sending digital silence)
@@ -195,7 +196,12 @@ function timeLines(a, i) {
       a.mic || a.reopened
         ? "Microphone: " +
           (a.mic || "not told") +
-          (a.reopened ? "; it sent no sound (" + (a.deaf || "not told") + ") and was opened again: " + (a.revived ? "sound came back" : "still no sound") : "")
+          (a.reopened
+            ? "; it sent no sound (" +
+              (a.deaf || "not told") +
+              ") and was opened again: " +
+              (a.revived ? "sound came back" : "still no sound" + (a.after ? " (" + a.after + ")" : ""))
+            : "")
         : "",
       "Model: " + a.model + (a.ort ? ", ONNX Runtime " + a.ort : ""),
     ];
