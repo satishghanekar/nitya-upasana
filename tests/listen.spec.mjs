@@ -901,7 +901,8 @@ test("About → Follow: Keep on this phone and Free memory ask first, and the me
 // ==== A microphone that is on but sends no sound (Satish, 2027-01-01) ====
 
 // The first `n` microphones the page opens send only silence (as an iPhone's did, its orange dot on, after the app was
-// put away while Follow listened); after that, Chromium's fake one (a beep). Each opened is kept for the test to read
+// put away while Follow listened); after that, Chromium's fake one (a beep), slow to open. Each opened is kept for the
+// test to read
 const SILENT_MIC = (n) => {
   window.__streams = [];
   window.__asked = [];
@@ -913,7 +914,8 @@ const SILENT_MIC = (n) => {
       window.__streams.push(s);
       return Promise.resolve(s);
     }
-    return gum(c).then((s) => (window.__streams.push(s), s));
+    // (slow to open, as an iPhone's is: the hearing must wait for it, not give up)
+    return new Promise((ok) => setTimeout(ok, 600)).then(() => gum(c)).then((s) => (window.__streams.push(s), s));
   };
 };
 
@@ -951,6 +953,9 @@ test("a microphone that sends no sound is opened again by itself, and Follow goe
   expect(deafTime.deaf).toContain("as it is");
   expect(deafTime.deaf).toContain("analyser's largest sample 0");
   expect(deafTime.revived).toBe(true);
+  // and it is heard: the hearing goes on with the microphone opened again (in 1.92.9 it had ended, never to hear it)
+  expect(deafTime.n).toBeGreaterThan(0);
+  expect(deafTime.mic).toContain("asked for the phone's way");
   expect(errors).toEqual([]);
 });
 
