@@ -90,4 +90,34 @@ describe("Follow's report", () => {
     delete old.reopened;
     expect(reportText([old], {}, "1")).toContain("Sound: chanting 67%, quiet 33%, level 0.041 typical\n");
   });
+  test("how the microphone met the sound, the loudest it sent and the browser are told; older accounts have no Microphone line", () => {
+    const t = reportText(
+      [
+        summarize(
+          raw({
+            heard: [],
+            levels: [],
+            quiet: 60,
+            reopened: 1,
+            mic: "the phone's microphone, microphone 48000 Hz, sound 48000 Hz running, not muted, live",
+            deaf: "the phone's microphone, sound 48000 Hz running, muted, live",
+            revived: false,
+            loud: 0,
+            peak: 0,
+            browser: "Safari 27.3.1",
+          }),
+        ),
+      ],
+      {},
+      "1",
+    );
+    expect(t).toContain(", app 1.79.0, Safari 27.3.1");
+    expect(t).toContain("level 0 typical, loudest from the microphone 0 (largest sample 0)");
+    expect(t).toContain(
+      "Microphone: the phone's microphone, microphone 48000 Hz, sound 48000 Hz running, not muted, live; it sent no sound (the phone's microphone, sound 48000 Hz running, muted, live) and was opened again: still no sound",
+    );
+    const old = summarize(raw({}));
+    ["mic", "deaf", "revived", "loud", "peak", "browser"].forEach((k) => delete old[k]);
+    expect(reportText([old], {}, "1")).not.toContain("Microphone:");
+  });
 });

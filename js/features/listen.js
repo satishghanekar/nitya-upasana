@@ -82,13 +82,16 @@ var // seconds of sound heard each time (about 30 letters, enough to tell the pl
   TAIL = 2.5,
   // the app opened again by Follow (restart()): it offers to start once the page is back
   AGAIN = "nitya-follow-again",
-  // seconds with nothing at all from the microphone (no sound, or only digital silence, every sample below DEAD) before
+  // seconds with nothing at all from the microphone (no sound, or next to none, every sample below DEAD) before
   // it is opened again, and then, if it still sends nothing, before Follow stops and says so. On an iPhone (Satish,
   // 2027-01-01, the Home Screen app) the microphone was on, with its orange dot, yet sent only silence after the app had
   // been put away while Follow listened, and Follow said Listening… for as long as it was left. A real microphone
-  // always hears a little, even in a quiet room (about 0.001 as the sound's RMS)
+  // always hears a little, even in a quiet room (about 0.001 as the sound's RMS, its samples up to a few times that);
+  // DEAD is 80 dB below full scale, under any microphone's own hiss
   DEAF = 4,
-  DEAD = 1e-6;
+  // the microphone asked for as the phone sets it (plainMic()): since when
+  PLAIN = "nitya-mic-plain",
+  DEAD = 1e-4;
 // The panel while listening, a pill (Satish, 2026-11-11, in place of a card with a dot and Stop in words): a sound wave
 // that moves with what the microphone hears, the text's name as its heading shows it, and a round stop button, named
 // Stop for screen readers (css/07-bottom-bar-folds.css)
@@ -105,9 +108,10 @@ var soundAt = 0;
 /**
  * One start of Follow, from the tap to its end: what it holds, let go together by end(). phase: ask (the download
  * question, or Start), load (downloading and starting), run (listening).
- * reopened: the microphone opened again once (DEAF).
+ * reopened: when the microphone was opened again (DEAF, performance.now()); revived: it sent sound after that;
+ * wasPlain: it had been asked for the phone's way already (plainMic()).
  * @typedef {{ phase: "ask" | "load" | "run", ctx: AudioContext | null, stream: MediaStream | null,
- *   node: AudioWorkletNode | null, ticker: any, wake: any, reopened?: boolean }} Run
+ *   node: AudioWorkletNode | null, ticker: any, wake: any, reopened?: number, revived?: boolean, wasPlain?: boolean }} Run
  * @type {Run | null} the run in charge, or null when Follow is off */
 var run = null;
 /** @type {HTMLButtonElement} */ var btn;
@@ -346,12 +350,27 @@ function begin() {
 /** The microphone, as Follow hears it: the sound as it is, nothing taken out or evened */
 function microphone() {
   return navigator.mediaDevices.getUserMedia({
-    audio: {
-      echoCancellation: false,
-      noiseSuppression: false,
-      autoGainControl: false,
-    },
+    audio: plainMic()
+      ? true
+      : {
+          echoCancellation: false,
+          noiseSuppression: false,
+          autoGainControl: false,
+        },
   });
+}
+
+/** Whether this phone's microphone is asked for as the phone sets it (echo and noise taken out, evened), not as it is:
+ * on Satish's iPhone (iOS 27.3, 2027-01-01) the microphone asked for as it is sent only silence, even after the phone
+ * was restarted, while Voice Memos heard it. So a microphone opened again (reopen()) is asked for the phone's way, and
+ * if that one sends sound, it is asked for so from then on, for a day (localStorage PLAIN, the time), then as it is
+ * again, in case the phone was put right */
+function plainMic() {
+  try {
+    return Date.now() - Number(localStorage.getItem(PLAIN) || 0) < 86400000;
+  } catch (e) {
+    return false;
+  }
 }
 
 /** A run that could not go on: ended, and the panel says why (the app opened again, if the model can't go on in this
@@ -453,11 +472,46 @@ async function wire(r, ctx, s) {
   // (the tap writes nothing out; joined to the speakers only so that every browser runs it)
   node.connect(ctx.destination);
   soundAt = performance.now();
+  // (Follow's report: how the microphone and the sound met, to tell why one sent no sound)
+  followed.mic(micState(ctx, s));
   return true;
+}
+
+/** The microphone and the sound context as Follow's report tells them: which microphone (the phone's own, or another:
+ * a headset, Bluetooth, a car; never its name), its rate and the sound's, and whether the phone muted it
+ * @param {AudioContext | null} ctx @param {MediaStream | null} s */
+function micState(ctx, s) {
+  var t = s && s.getAudioTracks()[0],
+    /** @type {any} */ set = t && t.getSettings ? t.getSettings() : {},
+    label = (t && t.label) || "";
+  return [
+    !label
+      ? "microphone unnamed"
+      : /iphone|ipad|built-in|internal|default|fake/i.test(label)
+        ? "the phone's microphone"
+        : "another microphone (headset, Bluetooth or car)",
+    set.sampleRate ? "microphone " + set.sampleRate + " Hz" : "",
+    ctx ? "sound " + ctx.sampleRate + " Hz " + ctx.state : "",
+    t ? (t.muted ? "muted" : "not muted") + ", " + t.readyState : "no track",
+  ]
+    .filter(function (x) {
+      return x;
+    })
+    .join(", ");
 }
 
 /** The microphone heard, once the model is ready @param {Run} r @param {AudioContext} ctx @param {MediaStream} s */
 async function listen(r, ctx, s) {
+  // the sound context was made in the tap, before the microphone was on; a phone that changed its sound's rate when
+  // the microphone opened (a Bluetooth headset, a car) may give that context only silence from it (a guess, for
+  // Satish's iPhone, 2027-01-01): then it is made again at the microphone's rate (Safari lets a page that records
+  // start sound without a tap)
+  var t = s.getAudioTracks()[0],
+    /** @type {any} */ set = t && t.getSettings ? t.getSettings() : {};
+  if (set.sampleRate && set.sampleRate !== ctx.sampleRate) {
+    ctx.close().catch(function () {});
+    ctx = r.ctx = new AudioContext({ sampleRate: set.sampleRate });
+  }
   if (!(await wire(r, ctx, s))) return;
   r.phase = "run";
   followed.ready();
@@ -502,6 +556,10 @@ function watchdog(r) {
     return;
   }
   if (r.phase === "run" && performance.now() - soundAt > DEAF * 1000) deaf(r);
+  else if (r.reopened && !r.revived && soundAt > r.reopened) {
+    r.revived = true;
+    followed.revived();
+  }
   tick();
 }
 
@@ -509,6 +567,11 @@ function watchdog(r) {
  * stops and says so, with Restart (the app opened again), rather than say Listening… while it hears nothing @param {Run} r */
 function deaf(r) {
   if (!r.reopened) return reopen(r);
+  // (asked for the phone's way didn't help either: as it was before)
+  if (!r.wasPlain)
+    try {
+      localStorage.removeItem(PLAIN);
+    } catch (e) {}
   var w = menuWords("listen");
   end(r, "the microphone sending no sound");
   panel(esc(w.noSound), { yes: w.restart, onYes: restart, no: w.close });
@@ -518,15 +581,18 @@ function deaf(r) {
  * microphone is on (Safari lets a page that records start sound without a tap). If it sends nothing within DEAF seconds
  * more (or never opens), the watchdog ends the run @param {Run} r */
 function reopen(r) {
-  r.reopened = true;
-  soundAt = performance.now();
-  followed.reopened();
+  r.reopened = soundAt = performance.now();
+  followed.reopened(micState(r.ctx, r.stream) + (plainMic() ? ", as the phone sets it" : ", as it is"));
+  // (the new one asked for the phone's way; kept so only if it sends sound, watchdog())
+  var was = plainMic();
+  try {
+    localStorage.setItem(PLAIN, String(Date.now()));
+  } catch (e) {}
+  r.wasPlain = was;
   if (r.stream) stopTracks(r.stream);
   if (r.node) r.node.port.onmessage = null;
   if (r.ctx) r.ctx.close().catch(function () {});
-  r.stream = r.node = null;
-  /** @type {any} */ var win = window,
-    ctx = (r.ctx = new (win.AudioContext || win.webkitAudioContext)());
+  r.stream = r.node = r.ctx = null;
   microphone()
     .then(function (s) {
       if (!live(r)) {
@@ -534,6 +600,11 @@ function reopen(r) {
         return false;
       }
       r.stream = s;
+      // (the sound context made only now, after the microphone is on: a phone that changed its sound's rate or route
+      // when the microphone opened, as a Bluetooth headset does, gives a context made before it only silence, a guess
+      // for Satish's iPhone, 2027-01-01)
+      /** @type {any} */ var win = window,
+        ctx = (r.ctx = new (win.AudioContext || win.webkitAudioContext)());
       return wire(r, ctx, s);
     })
     .catch(function (e) {
@@ -556,6 +627,9 @@ function push(chunk) {
   got += chunk.length;
   var now = performance.now();
   if (peak > DEAD) soundAt = now;
+  // (Follow's report: the loudest the microphone ever sent, before any test of quiet, so a report tells silence from
+  // sound the model never heard)
+  if (chunk.length) followed.raw(Math.sqrt(power / chunk.length), peak);
   // the wave in the panel, a few times a second (--lsnlv, 0 to 1)
   if (now - levelAt < LEVEL_EVERY || !chunk.length) return;
   levelAt = now;
