@@ -526,6 +526,8 @@ export default {
     // answering; Restart opens the app again, which then offers Start
     gpuFailed: "Fast mode did not work on this phone. Restart the app to carry on in standard mode.",
     stuck: "Follow stopped answering. Restart the app to start it again.",
+    // the microphone on, yet sending no sound even once opened again (js/features/listen.js deaf()); with Restart
+    noSound: "The microphone is sending no sound. Tap Restart. If it happens again, close the app fully (swipe it away) and open it again.",
     restart: "Restart",
     again: "Follow is ready to start.",
     start: "Start",

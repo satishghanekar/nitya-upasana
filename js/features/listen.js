@@ -81,7 +81,14 @@ var // seconds of sound heard each time (about 30 letters, enough to tell the pl
   // 4.4, the jump into SJ's group chanting in 11 s instead of 25, and steady chanting followed as before (97–100%)
   TAIL = 2.5,
   // the app opened again by Follow (restart()): it offers to start once the page is back
-  AGAIN = "nitya-follow-again";
+  AGAIN = "nitya-follow-again",
+  // seconds with nothing at all from the microphone (no sound, or only digital silence, every sample below DEAD) before
+  // it is opened again, and then, if it still sends nothing, before Follow stops and says so. On an iPhone (Satish,
+  // 2027-01-01, the Home Screen app) the microphone was on, with its orange dot, yet sent only silence after the app had
+  // been put away while Follow listened, and Follow said Listening… for as long as it was left. A real microphone
+  // always hears a little, even in a quiet room (about 0.001 as the sound's RMS)
+  DEAF = 4,
+  DEAD = 1e-6;
 // The panel while listening, a pill (Satish, 2026-11-11, in place of a card with a dot and Stop in words): a sound wave
 // that moves with what the microphone hears, the text's name as its heading shows it, and a round stop button, named
 // Stop for screen readers (css/07-bottom-bar-folds.css)
@@ -91,12 +98,16 @@ var WAVE = '<span class="lsn-wave" aria-hidden="true"><i></i><i></i><i></i><i></
   LEVEL_EVERY = 90,
   LEVEL_FULL = 0.12;
 var levelAt = 0;
+/** when the microphone last sent anything but silence (performance.now()), or the run started listening, or the
+ * microphone was opened again (DEAF) */
+var soundAt = 0;
 
 /**
  * One start of Follow, from the tap to its end: what it holds, let go together by end(). phase: ask (the download
  * question, or Start), load (downloading and starting), run (listening).
+ * reopened: the microphone opened again once (DEAF).
  * @typedef {{ phase: "ask" | "load" | "run", ctx: AudioContext | null, stream: MediaStream | null,
- *   node: AudioWorkletNode | null, ticker: any, wake: any }} Run
+ *   node: AudioWorkletNode | null, ticker: any, wake: any, reopened?: boolean }} Run
  * @type {Run | null} the run in charge, or null when Follow is off */
 var run = null;
 /** @type {HTMLButtonElement} */ var btn;
@@ -298,20 +309,12 @@ function begin() {
   var w = menuWords("listen"),
     /** @type {any} */ win = window,
     ctx = (r.ctx = new (win.AudioContext || win.webkitAudioContext)()),
-    mic = navigator.mediaDevices
-      .getUserMedia({
-        audio: {
-          echoCancellation: false,
-          noiseSuppression: false,
-          autoGainControl: false,
-        },
-      })
-      .then(function (s) {
-        // (held on the run at once, so its end stops it; a run already ended stops it here)
-        if (live(r)) r.stream = s;
-        else stopTracks(s);
-        return s;
-      });
+    mic = microphone().then(function (s) {
+      // (held on the run at once, so its end stops it; a run already ended stops it here)
+      if (live(r)) r.stream = s;
+      else stopTracks(s);
+      return s;
+    });
   r.phase = "load";
   models.use(true);
   var h = models.chosen(),
@@ -338,6 +341,17 @@ function begin() {
     .catch(function (e) {
       failed(r, e);
     });
+}
+
+/** The microphone, as Follow hears it: the sound as it is, nothing taken out or evened */
+function microphone() {
+  return navigator.mediaDevices.getUserMedia({
+    audio: {
+      echoCancellation: false,
+      noiseSuppression: false,
+      autoGainControl: false,
+    },
+  });
 }
 
 /** A run that could not go on: ended, and the panel says why (the app opened again, if the model can't go on in this
@@ -422,21 +436,29 @@ function end(r, why) {
 
 // ==== Listening ====
 
-/** The microphone heard, once the model is ready @param {Run} r @param {AudioContext} ctx @param {MediaStream} s */
-async function listen(r, ctx, s) {
+/** The microphone's sound led into the tap (js/worklets/listen-tap.js), whose pieces fill the ring; whether the run is
+ * still in charge once it is @param {Run} r @param {AudioContext} ctx @param {MediaStream} s */
+async function wire(r, ctx, s) {
   await ctx.resume();
   await ctx.audioWorklet.addModule(new URL(models.TAP, document.baseURI).href);
   // (Stop may have been tapped meanwhile)
-  if (!live(r)) return;
+  if (!live(r)) return false;
   ring = new Float32Array(Math.round(ctx.sampleRate * WINDOW));
   got = 0;
   var node = (r.node = new AudioWorkletNode(ctx, "listen-tap"));
   node.port.onmessage = function (e) {
-    if (live(r)) push(e.data);
+    if (live(r) && r.node === node) push(e.data);
   };
   ctx.createMediaStreamSource(s).connect(node);
   // (the tap writes nothing out; joined to the speakers only so that every browser runs it)
   node.connect(ctx.destination);
+  soundAt = performance.now();
+  return true;
+}
+
+/** The microphone heard, once the model is ready @param {Run} r @param {AudioContext} ctx @param {MediaStream} s */
+async function listen(r, ctx, s) {
+  if (!(await wire(r, ctx, s))) return;
   r.phase = "run";
   followed.ready();
   // the dhrupad after every stanza while it listens, whatever the reader shows (Satish, 2026-11-11: with it shown once,
@@ -479,19 +501,62 @@ function watchdog(r) {
     panel(esc(w.idle(num(IDLE))), { no: w.close });
     return;
   }
+  if (r.phase === "run" && performance.now() - soundAt > DEAF * 1000) deaf(r);
   tick();
+}
+
+/** Nothing from the microphone for DEAF seconds: opened again, once, with its sound; if it still sends nothing, Follow
+ * stops and says so, with Restart (the app opened again), rather than say Listening… while it hears nothing @param {Run} r */
+function deaf(r) {
+  if (!r.reopened) return reopen(r);
+  var w = menuWords("listen");
+  end(r, "the microphone sending no sound");
+  panel(esc(w.noSound), { yes: w.restart, onYes: restart, no: w.close });
+}
+
+/** The microphone and its sound let go and opened afresh, on the same run: a new sound context too, started once the
+ * microphone is on (Safari lets a page that records start sound without a tap). If it sends nothing within DEAF seconds
+ * more (or never opens), the watchdog ends the run @param {Run} r */
+function reopen(r) {
+  r.reopened = true;
+  soundAt = performance.now();
+  followed.reopened();
+  if (r.stream) stopTracks(r.stream);
+  if (r.node) r.node.port.onmessage = null;
+  if (r.ctx) r.ctx.close().catch(function () {});
+  r.stream = r.node = null;
+  /** @type {any} */ var win = window,
+    ctx = (r.ctx = new (win.AudioContext || win.webkitAudioContext)());
+  microphone()
+    .then(function (s) {
+      if (!live(r)) {
+        stopTracks(s);
+        return false;
+      }
+      r.stream = s;
+      return wire(r, ctx, s);
+    })
+    .catch(function (e) {
+      if (!live(r)) return;
+      console.warn("Listen: the microphone could not be opened again:", e);
+      // (the next watchdog round ends the run and says so)
+      soundAt = 0;
+    });
 }
 
 /** @param {Float32Array} chunk */
 function push(chunk) {
-  var power = 0;
+  var power = 0,
+    peak = 0;
   for (var i = 0; i < chunk.length; i++) {
     ring[(got + i) % ring.length] = chunk[i];
     power += chunk[i] * chunk[i];
+    peak = Math.max(peak, Math.abs(chunk[i]));
   }
   got += chunk.length;
-  // the wave in the panel, a few times a second (--lsnlv, 0 to 1)
   var now = performance.now();
+  if (peak > DEAD) soundAt = now;
+  // the wave in the panel, a few times a second (--lsnlv, 0 to 1)
   if (now - levelAt < LEVEL_EVERY || !chunk.length) return;
   levelAt = now;
   bar.style.setProperty("--lsnlv", Math.min(1, Math.sqrt(power / chunk.length) / LEVEL_FULL).toFixed(2));
@@ -521,6 +586,8 @@ async function hear(r) {
     var rate = r.ctx.sampleRate,
       m = models.current();
     if (!m) throw new Error("the model was let go while listening");
+    // (the microphone opened again: its ring starts afresh)
+    if (got < used) used = 0;
     // at first, 2 seconds; then EVERY seconds of new sound at least
     if (got - used < rate * (used ? EVERY : 2)) {
       await sleep(100);
